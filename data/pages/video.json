@@ -1,0 +1,119 @@
+{
+  "heading": "Interventi e incontri",
+  "intro": "Discorsi, interviste e presentazioni pubbliche, in ordine cronologico quando la data è disponibile. Clicca su un video per guardarlo qui.",
+  "sections": [
+    {
+      "title": "Puglia / Bollenti Spiriti",
+      "period": "2010–2016",
+      "videos": [
+        {
+          "id": "CxQNOBtoyJ8",
+          "title": "Il keynote di Annibale D'Elia al Working Capital Tour Bari 2010 (I parte)",
+          "meta": "Bari · 14 luglio 2010 · I parte",
+          "thumbnail": "hqdefault"
+        },
+        {
+          "id": "Fav9Xf9SWuQ",
+          "title": "Ospite di Puglia Eccellente",
+          "meta": "Puglia Eccellente · 2011",
+          "thumbnail": "sddefault",
+          "video_title": "Pugliaeccellente.com ospite: Annibale D'Elia"
+        },
+        {
+          "id": "OXiEMQ4CjCM",
+          "title": "«I dinosauri e i nuovi»",
+          "meta": "TEDxCastelDelMonte · 2012",
+          "thumbnail": "maxresdefault",
+          "video_title": "I dinosauri e i nuovi"
+        },
+        {
+          "id": "InL-Gq1w4hU",
+          "title": "«7 appunti su giovani, sud e innovazione»",
+          "meta": "TEDxLecce",
+          "thumbnail": "maxresdefault",
+          "video_title": "7 appunti su giovani, sud e innovazione"
+        },
+        {
+          "id": "LpyFpG7EY0g",
+          "title": "«Il Buon Governo e il bene comune»",
+          "meta": "Teatro dal Verme · 28 maggio 2014",
+          "thumbnail": "sddefault",
+          "video_title": "Il Buon Governo e il bene comune"
+        },
+        {
+          "id": "kRArNqBj-xA",
+          "title": "«RoomArt», design in discarica",
+          "meta": "Principi Attivi 2012 · Gioia del Colle, 20 settembre 2014",
+          "thumbnail": "sddefault",
+          "video_title": "RoomArt, design in discarica"
+        },
+        {
+          "id": "biA7kw5F5s0",
+          "title": "Intervista",
+          "meta": "Giornate di Bertinoro 2014 · AICCON",
+          "thumbnail": "maxresdefault",
+          "video_title": "Intervista, Giornate di Bertinoro 2014"
+        },
+        {
+          "id": "t25fkmysQZo",
+          "title": "«Siamo noi»",
+          "meta": "Bollenti Spiriti · 18 dicembre 2014",
+          "thumbnail": "hqdefault",
+          "video_title": "Siamo noi"
+        },
+        {
+          "id": "DZJi7uaUdss",
+          "title": "«Politiche pubbliche per supereroi»",
+          "meta": "XYZ Talk · La Scuola Open Source · luglio 2016",
+          "thumbnail": "sddefault",
+          "video_title": "Politiche pubbliche per supereroi, XYZ Talk"
+        }
+      ]
+    },
+    {
+      "title": "Roma / Agenzia Italiana per la Gioventù",
+      "period": "2016",
+      "videos": [
+        {
+          "id": "TIlr6d757o4",
+          "title": "TF Talks 5 - Intervento di Annibale D'Elia",
+          "meta": "TF Talks 5 · Tool Fair, Roma · 6 ottobre 2016",
+          "thumbnail": "maxresdefault"
+        }
+      ]
+    },
+    {
+      "title": "Milano / Comune di Milano",
+      "period": "2017–2025",
+      "videos": [
+        {
+          "id": "BP9R-EP-M9w",
+          "title": "«Innesco»",
+          "meta": "Arti e mestieri della partecipazione generativa",
+          "thumbnail": "maxresdefault",
+          "video_title": "Innesco, arti e mestieri della partecipazione generativa"
+        },
+        {
+          "id": "bxKzkheqyTo",
+          "title": "Intervista integrale",
+          "meta": "Convegno DI-SEGNO PUBBLICO",
+          "thumbnail": "maxresdefault",
+          "video_title": "Intervista integrale, convegno DI-SEGNO PUBBLICO"
+        }
+      ]
+    },
+    {
+      "title": "Altri interventi",
+      "period": "",
+      "videos": [
+        {
+          "id": "AlK4u7Fl2R8",
+          "title": "«I luoghi tra innovazione sociale e mutamento»",
+          "meta": "Corso Giovanni Laino · pubblicato il 24 ottobre 2026",
+          "thumbnail": "maxresdefault",
+          "video_title": "I luoghi tra innovazione sociale e mutamento"
+        }
+      ]
+    }
+  ]
+}

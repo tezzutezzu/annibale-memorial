@@ -4,60 +4,175 @@
 # change how the site is built: every save is a normal Git commit on `main`,
 # and GitHub Pages republishes the site a minute or two later.
 #
-# The pages are hand-written HTML, so each one opens in a source editor.
-# See the "Modificare il sito con il CMS" section in README.md.
+# Frontespizio, video, playlist e crediti sono moduli sui file data/pages/*.json;
+# ricordi.html e i dati dei ricordi si aprono nell'editor del codice.
+# Vedi la sezione "Modificare i testi con il CMS" in README.md.
 
 media:
   - name: site-images
     label: Immagini del sito
     icon: Image01
     input: assets
-    output: /assets
+    output: assets
     categories: [image]
   - name: memory-photos
     label: Foto dei ricordi
     icon: Image02
     input: data/media
-    output: /data/media
+    output: data/media
     categories: [image]
     maxsize: 15MB
 
 content:
   - name: pages
     label: Pagine
-    description: "I file HTML del sito. Si modificano direttamente: cambiare solo il testo, non la struttura."
+    description: "I testi delle pagine. La struttura e la grafica restano nel codice."
     type: group
     items:
       - name: frontispiece
-        label: Frontespizio (index.html)
+        label: Frontespizio
         type: file
-        path: index.html
-        format: code
+        path: data/pages/frontespizio.json
         operations: false
+        fields:
+          - name: kicker
+            label: Sopratitolo
+            type: string
+          - name: title_first
+            label: Titolo, prima riga
+            type: string
+          - name: title_second
+            label: Titolo, seconda riga
+            type: string
+          - name: quote
+            label: Pensiero
+            type: rich-text
+            options:
+              format: html
+          - name: cta_label
+            label: Testo del pulsante
+            type: string
+          - name: photo
+            label: Fotografia (JPG)
+            type: image
+            options:
+              media: site-images
+          - name: photo_webp
+            label: Fotografia (WebP)
+            type: image
+            options:
+              media: site-images
+          - name: photo_alt
+            label: Descrizione della fotografia
+            type: string
+
       - name: memories-page
-        label: Ricordi (ricordi.html)
+        label: Ricordi (pagina)
         type: file
         path: ricordi.html
         format: code
         operations: false
+
       - name: videos-page
-        label: Video (video.html)
+        label: Video
         type: file
-        path: video.html
-        format: code
+        path: data/pages/video.json
         operations: false
+        fields:
+          - name: heading
+            label: Titolo della pagina
+            type: string
+          - name: intro
+            label: Introduzione
+            type: text
+          - name: sections
+            label: Sezioni
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Titolo della sezione
+                type: string
+              - name: period
+                label: Periodo (facoltativo)
+                type: string
+                description: "Solo l'anno o gli anni, senza parentesi: 2010–2016."
+              - name: videos
+                label: Video
+                type: object
+                list: true
+                fields:
+                  - name: id
+                    label: Codice YouTube
+                    type: string
+                    pattern:
+                      regex: '^[A-Za-z0-9_-]{11}$'
+                      message: "Le 11 lettere e cifre dopo `v=` nell'indirizzo YouTube."
+                  - name: title
+                    label: Titolo della scheda
+                    type: string
+                  - name: meta
+                    label: Riga sotto il titolo
+                    type: string
+                  - name: video_title
+                    label: Titolo per il player (facoltativo)
+                    type: string
+                    description: "Se è vuoto si usa il titolo della scheda."
+                  - name: thumbnail
+                    label: Anteprima
+                    type: select
+                    default: hqdefault
+                    options:
+                      values: [hqdefault, sddefault, maxresdefault]
+
       - name: playlist-page
-        label: Playlist (playlist.html)
+        label: Playlist
         type: file
-        path: playlist.html
-        format: code
+        path: data/pages/playlist.json
         operations: false
+        fields:
+          - name: heading
+            label: Titolo della pagina
+            type: string
+          - name: intro
+            label: Introduzione
+            type: text
+          - name: spotify_playlist_url
+            label: Indirizzo della playlist su Spotify
+            type: string
+          - name: tracks
+            label: Brani
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Titolo
+                type: string
+              - name: artist
+                label: Artista
+                type: string
+              - name: track
+                label: Codice del brano su Spotify
+                type: string
+                pattern:
+                  regex: '^[A-Za-z0-9]{22}$'
+                  message: "Il codice di 22 caratteri che compare in open.spotify.com/track/…"
+              - name: duration
+                label: Durata (es. 5:36)
+                type: string
+
       - name: credits-page
-        label: Crediti (credits.html)
+        label: Crediti
         type: file
-        path: credits.html
-        format: code
+        path: data/pages/credits.json
         operations: false
+        fields:
+          - name: heading
+            label: Titolo
+            type: string
+          - name: intro
+            label: Testo
+            type: text
 
   - name: memories-data
     label: Ricordi (dati)
@@ -76,3 +191,7 @@ content:
         path: data/excluded.json
         format: code
         operations: false
+
+settings:
+  content:
+    merge: true

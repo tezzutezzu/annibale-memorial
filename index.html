@@ -9,7 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/site-theme.css">
 </head>
-<body class="page--frontespizio">
+<body class="page--frontespizio" data-content-page="frontespizio">
 
     <div class="page">
 
@@ -28,8 +28,8 @@
                     <div class="cover-grid">
                         <figure class="cover-photo">
                             <picture>
-                                <source srcset="assets/home.webp" type="image/webp">
-                                <img src="assets/home.jpg" width="1079" height="1080" decoding="async"
+                                <source id="frontispiece-photo-webp" srcset="assets/home.webp" type="image/webp">
+                                <img id="frontispiece-photo" src="assets/home.jpg" width="1079" height="1080" decoding="async"
                                      alt="Annibale D'Elia sorride accanto ad altre persone durante un incontro">
                             </picture>
                         </figure>
@@ -49,7 +49,7 @@
 
                             <div class="cover-cta">
                                 <a id="frontispiece-enter" href="ricordi.html">
-                                    Entra
+                                    <span id="frontispiece-enter-label">Entra</span>
                                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
                                          stroke="currentColor" aria-hidden="true">
                                         <path stroke-linecap="butt" stroke-linejoin="miter" stroke-width="2" d="M4 12h16M13 5l7 7-7 7" />
@@ -62,5 +62,8 @@
             </section>
         </main>
     </div>
+    <!-- I testi qui sopra sono la copia iniziale: il contenuto modificabile
+         sta in data/pages/frontespizio.json e viene applicato da page-content.js. -->
+    <script src="assets/page-content.js" defer></script>
 </body>
 </html>

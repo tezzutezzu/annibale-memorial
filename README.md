@@ -167,7 +167,10 @@ credits.html              ← la pagina dei crediti
 assets/site-theme.css     ← colori, caratteri e impaginazione del sito
 assets/x-pattern.svg      ← il motivo a X dello sfondo
 assets/menu.js            ← il menu delle sezioni su schermo stretto
+assets/page-content.js    ← riempie le pagine con i testi di data/pages/
 assets/home.jpg / .webp   ← la foto del frontespizio
+data/pages/               ← i testi modificabili dal CMS (frontespizio, video,
+                            playlist, crediti)
 data/posts.jsonl          ← i testi dei messaggi
 data/media/               ← tutte le foto (una cartella per ricordo)
 data/posts.csv            ← la stessa roba in forma di foglio di calcolo
@@ -204,6 +207,15 @@ Se non funziona lo stesso, usa un altro numero, ad esempio
 Le foto sono state salvate in `data/media/`. Se il file manca, quella foto non è
 mai stata scaricata e ormai il collegamento a Facebook è scaduto: si può
 recuperare solo rifacendo la raccolta (vedi sotto).
+
+**I video o la playlist sono vuoti.**
+Quelle pagine leggono gli elenchi da `data/pages/*.json`. Se i file non vengono
+caricati — doppio clic sull'HTML invece che dal server, oppure server spento — gli
+elenchi restano vuoti. Aprire il sito dal server (punto 1) e ricaricare.
+
+**Ho cambiato un testo dal CMS ma il sito mostra ancora quello vecchio.**
+GitHub Pages impiega qualche minuto a ripubblicare dopo il commit. Controllare la
+cronologia del repository su GitHub e ricaricare con <kbd>Cmd</kbd>+<kbd>R</kbd>.
 
 **Il testo esce dallo schermo, o la pagina è tutta bianca e senza stile.**
 Manca la connessione a internet. La pagina si apre, ma senza l'impaginazione che
@@ -356,9 +368,9 @@ tornano.
 > importare. Per un'anteprima la strada è l'importazione (vedi sopra), non la
 > rimozione.
 
-## 8. Modificare il sito con il CMS
+## 8. Modificare i testi con il CMS
 
-Le pagine si possono modificare anche senza Terminale, dal browser, con
+I testi delle pagine si possono modificare dal browser, senza Terminale, con
 [Pages CMS](https://app.pagescms.org). Il CMS non tiene una copia dei contenuti:
 legge e scrive direttamente i file di questa cartella su GitHub. Ogni salvataggio
 è un commit sul ramo `main`; GitHub Pages ripubblica il sito poco dopo.
@@ -375,19 +387,37 @@ oppure usare i ruoli di Pages CMS Pro (invito via email).
 
 ### Cosa si può modificare
 
-- **Pagine**: frontespizio, ricordi, video, playlist e crediti. Sono file HTML:
-  il CMS apre l'editor del codice, non un modulo con i campi. Conviene cambiare
-  solo il testo tra i tag, senza toccare la struttura.
+- **Frontespizio**: sopratitolo, titolo, pensiero, testo del pulsante e foto.
+  Il pensiero ha un editor con testo formattato (per esempio il grassetto su
+  «bollenti spiriti»).
+- **Video**: introduzione, sezioni e schede. Per ogni video si modificano titolo,
+  riga sotto il titolo, codice YouTube e anteprima; le sezioni e i video si
+  possono aggiungere, togliere e riordinare.
+- **Playlist**: introduzione, indirizzo Spotify e brani (titolo, artista, codice
+  del brano, durata), nell'ordine in cui compaiono.
+- **Crediti**: titolo e testo.
+- **Ricordi (pagina)**: resta un file HTML e si modifica nell'editor del codice;
+  i ricordi veri e propri stanno in **Ricordi (dati)**.
 - **Ricordi (dati)**: `data/posts.jsonl` (i messaggi e i riferimenti alle foto)
   e `data/excluded.json` (i ricordi tolti di proposito). `data/posts.csv` non è
   nel CMS perché è solo una copia ricalcolata dagli strumenti.
 - **Immagini del sito** (`assets/`) e **Foto dei ricordi** (`data/media/`): si
-  possono caricare, sostituire e scaricare. Caricare una foto non la aggiunge a
-  un ricordo: il collegamento va aggiunto in `data/posts.jsonl`.
+  possono caricare, sostituire e scaricare.
 
-Non c'è un'anteprima delle pagine HTML dentro il CMS. Dopo aver salvato, aspettare
+I testi di frontespizio, video, playlist e crediti stanno in `data/pages/*.json`.
+La pagina li legge con `assets/page-content.js`: la struttura e la grafica
+restano nell'HTML, cambiano solo le parole e gli elenchi. Caricare una foto in
+**Foto dei ricordi** non la aggiunge a un ricordo: il collegamento va aggiunto in
+`data/posts.jsonl`.
+
+Non c'è un'anteprima delle pagine dentro il CMS. Dopo aver salvato, aspettare
 qualche minuto e controllare il sito vero; ogni salvataggio resta nella
 cronologia di GitHub e si può annullare da lì.
+
+> Anche il frontespizio, i video, la playlist e i crediti ora leggono i testi da
+> `data/pages/`: aperti con un doppio clic sull'HTML (senza server) restano con i
+> testi di riserva, ma video e playlist non si popolano. Aprire sempre il sito
+> dal server, come spiegato al punto 1.
 
 ## 9. Una nota
 

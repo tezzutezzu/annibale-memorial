@@ -9,7 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/site-theme.css">
 </head>
-<body class="page--browse">
+<body class="page--browse" data-content-page="credits">
 
     <div class="page">
 
@@ -59,10 +59,10 @@
         <main>
             <div class="sheet">
                 <div class="sheet__head">
-                    <h1>Crediti</h1>
+                    <h1 id="credits-heading">Crediti</h1>
                 </div>
 
-                <p class="sheet__intro">
+                <p class="sheet__intro" id="credits-intro">
                     Questo sito è uno spazio aperto, collettivo e generativo per raccontare Annibale e continuare ad imparare da lui. Nato da un'idea di Mariella e Danilo, è lo spazio di e per la sua enorme comunità: tutte le persone che hanno condiviso un pezzo di vita con lui e tutte quelle che si sentono figli e figlie della sua visione.
                 </p>
 
@@ -70,6 +70,9 @@
             </div>
         </main>
     </div>
+    <!-- I testi qui sopra sono la copia iniziale: il contenuto modificabile
+         sta in data/pages/credits.json e viene applicato da page-content.js. -->
+    <script src="assets/page-content.js" defer></script>
     <script src="assets/menu.js" defer></script>
 </body>
 </html>

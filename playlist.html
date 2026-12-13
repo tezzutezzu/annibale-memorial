@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="assets/site-theme.css">
 </head>
 
-<body class="page--browse">
+<body class="page--browse" data-content-page="playlist">
 
     <div class="page">
 
@@ -63,8 +63,8 @@
         <main>
             <div class="sheet">
                 <div class="sheet__head">
-                    <h1>Playlist</h1>
-                    <p class="sheet__intro">
+                    <h1 id="playlist-heading">Playlist</h1>
+                    <p class="sheet__intro" id="playlist-intro">
                         Annibale era innamorato della musica. La suonava, la ballava, la ascoltava, era un ottimo dj
                         alle feste degli amici. Per lui la musica era ricerca seria
                         Questa compilation l'hanno messa insieme amiche e amici che condividevano questa passione con
@@ -84,137 +84,19 @@
                                 allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
                         </div>
                         <p class="playlist__hint">
-                            <a href="https://open.spotify.com/playlist/4p1DMo5eNck3kikLHSGrAn" target="_blank"
+                            <a id="playlist-spotify-link" href="https://open.spotify.com/playlist/4p1DMo5eNck3kikLHSGrAn" target="_blank"
                                 rel="noopener">Apri la playlist su Spotify</a>.
                         </p>
                     </div>
 
-                    <ol class="playlist__list" id="list">
-                        <li>
-                            <button type="button" class="playlist__item" aria-current="true"
-                                data-track="5GlwwE3n90VQGXJaO1IEja" data-title="If 6 Was 9 - Mono Version"
-                                data-artist="Jimi Hendrix">
-                                <span class="playlist__index">01</span>
-                                <span class="playlist__song">
-                                    <span class="playlist__title">If 6 Was 9 - Mono Version</span>
-                                    <span class="playlist__artist">Jimi Hendrix</span>
-                                </span>
-                                <span class="playlist__time">5:36</span>
-                            </button>
-                        </li>
-                        <li>
-                            <button type="button" class="playlist__item" data-track="3QDZ1rWJBMCu9ptRVkPQUa"
-                                data-title="Je So' Pazzo" data-artist="Pino Daniele">
-                                <span class="playlist__index">02</span>
-                                <span class="playlist__song">
-                                    <span class="playlist__title">Je So' Pazzo</span>
-                                    <span class="playlist__artist">Pino Daniele</span>
-                                </span>
-                                <span class="playlist__time">2:58</span>
-                            </button>
-                        </li>
-                        <li>
-                            <button type="button" class="playlist__item" data-track="0tL0UhVcoZLwurNbB4jxD0"
-                                data-title="Pasqua Etiope - 2008 Remaster" data-artist="Franco Battiato">
-                                <span class="playlist__index">03</span>
-                                <span class="playlist__song">
-                                    <span class="playlist__title">Pasqua Etiope - 2008 Remaster</span>
-                                    <span class="playlist__artist">Franco Battiato</span>
-                                </span>
-                                <span class="playlist__time">4:29</span>
-                            </button>
-                        </li>
-                        <li>
-                            <button type="button" class="playlist__item" data-track="0uEp9E98JB5awlA084uaIg"
-                                data-title="Doo Wop (That Thing)" data-artist="Ms. Lauryn Hill">
-                                <span class="playlist__index">04</span>
-                                <span class="playlist__song">
-                                    <span class="playlist__title">Doo Wop (That Thing)</span>
-                                    <span class="playlist__artist">Ms. Lauryn Hill</span>
-                                </span>
-                                <span class="playlist__time">5:20</span>
-                            </button>
-                        </li>
-                        <li>
-                            <button type="button" class="playlist__item" data-track="4c5LotZ6p32pCkFTEllTGd"
-                                data-title="Dark Days" data-artist="Fat Freddy's Drop">
-                                <span class="playlist__index">05</span>
-                                <span class="playlist__song">
-                                    <span class="playlist__title">Dark Days</span>
-                                    <span class="playlist__artist">Fat Freddy's Drop</span>
-                                </span>
-                                <span class="playlist__time">6:40</span>
-                            </button>
-                        </li>
-                        <li>
-                            <button type="button" class="playlist__item" data-track="1O9k2KJkdTALaxjkzUoLCT"
-                                data-title="Cumbia del Monte Fuji" data-artist="Minyo Crusaders, Frente Cumbiero">
-                                <span class="playlist__index">06</span>
-                                <span class="playlist__song">
-                                    <span class="playlist__title">Cumbia del Monte Fuji</span>
-                                    <span class="playlist__artist">Minyo Crusaders, Frente Cumbiero</span>
-                                </span>
-                                <span class="playlist__time">4:24</span>
-                            </button>
-                        </li>
-                        <li>
-                            <button type="button" class="playlist__item" data-track="5CQ30WqJwcep0pYcV4AMNc"
-                                data-title="Stairway to Heaven - Remaster" data-artist="Led Zeppelin">
-                                <span class="playlist__index">07</span>
-                                <span class="playlist__song">
-                                    <span class="playlist__title">Stairway to Heaven - Remaster</span>
-                                    <span class="playlist__artist">Led Zeppelin</span>
-                                </span>
-                                <span class="playlist__time">8:02</span>
-                            </button>
-                        </li>
-                        <li>
-                            <button type="button" class="playlist__item" data-track="5tSksdnno22sDKpKpXiakm"
-                                data-title="Ilaló - Baiuca Remix"
-                                data-artist="Chancha Via Circuito, Mateo Kingman, Baiuca">
-                                <span class="playlist__index">08</span>
-                                <span class="playlist__song">
-                                    <span class="playlist__title">Ilaló - Baiuca Remix</span>
-                                    <span class="playlist__artist">Chancha Via Circuito, Mateo Kingman, Baiuca</span>
-                                </span>
-                                <span class="playlist__time">4:51</span>
-                            </button>
-                        </li>
-                        <li>
-                            <button type="button" class="playlist__item" data-track="1JZ2NQMaA9oy4UeTI4oQcP"
-                                data-title="Who by Fire" data-artist="Leonard Cohen">
-                                <span class="playlist__index">09</span>
-                                <span class="playlist__song">
-                                    <span class="playlist__title">Who by Fire</span>
-                                    <span class="playlist__artist">Leonard Cohen</span>
-                                </span>
-                                <span class="playlist__time">2:37</span>
-                            </button>
-                        </li>
-                        <li>
-                            <button type="button" class="playlist__item" data-track="1AAmQJO43qsQGc1pWRmTxN"
-                                data-title="Beautiful Tango - Unplugged" data-artist="Hindi Zahra">
-                                <span class="playlist__index">10</span>
-                                <span class="playlist__song">
-                                    <span class="playlist__title">Beautiful Tango - Unplugged</span>
-                                    <span class="playlist__artist">Hindi Zahra</span>
-                                </span>
-                                <span class="playlist__time">4:25</span>
-                            </button>
-                        </li>
-                        <li>
-                            <button type="button" class="playlist__item" data-track="7F7kGzgWr9UvPF9OfCi1VF"
-                                data-title="L'unica oltre l'amore" data-artist="Giovanni Truppi">
-                                <span class="playlist__index">11</span>
-                                <span class="playlist__song">
-                                    <span class="playlist__title">L'unica oltre l'amore</span>
-                                    <span class="playlist__artist">Giovanni Truppi</span>
-                                </span>
-                                <span class="playlist__time">6:06</span>
-                            </button>
-                        </li>
-                    </ol>
+                    <ol class="playlist__list" id="list"></ol>
                 </div>
+                <p id="content-error" class="sheet__intro hidden">
+                    Impossibile caricare la playlist. Serve la connessione e il sito va aperto dal server.
+                </p>
+                <noscript>
+                    <p class="sheet__intro">I brani si caricano con JavaScript.</p>
+                </noscript>
             </div>
         </main>
     </div>
@@ -245,6 +127,7 @@
             });
         })();
     </script>
+    <script src="assets/page-content.js" defer></script>
     <script src="assets/menu.js" defer></script>
 </body>
 
