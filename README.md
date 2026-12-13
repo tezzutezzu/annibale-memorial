@@ -118,7 +118,7 @@ resta lì.
 
 Nei pulsanti al centro dell'intestazione ci si sposta tra le sezioni:
 **Ricordi** (la presentazione), **Video**, **Playlist** e **Crediti**, più
-**Lascia un pensiero**. Su uno schermo stretto questi pulsanti finiscono in un
+**Contribuisci anche tu**. Su uno schermo stretto questi pulsanti finiscono in un
 menu che si apre dal pulsante in alto a destra, al posto del conteggio dei
 ricordi; il menu si chiude con <kbd>Esc</kbd> o toccando fuori. La pagina dei video raccoglie gli interventi pubblici di
 Annibale, divisi per periodo (Puglia / Bollenti Spiriti, Roma / Agenzia Italiana
@@ -241,7 +241,7 @@ ricarica con <kbd>Cmd</kbd>+<kbd>R</kbd>.
 ## 5. Lasciare un pensiero dal sito
 
 Chi visita la presentazione può scrivere il proprio ricordo senza avere un
-account: in alto, accanto a **Ricordi** e **Video**, c'è **Lascia un pensiero**.
+account: in alto, accanto a **Ricordi** e **Video**, c'è **Contribuisci anche tu**.
 Il modulo si apre anche da un indirizzo diretto, `ricordi.html?pensiero=1`, che
 porta ai ricordi con il modulo già aperto: è il link usato da **Se hai un
 ricordo, condividilo** nella pagina dei crediti.

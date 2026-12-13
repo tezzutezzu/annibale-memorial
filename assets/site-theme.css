@@ -193,17 +193,6 @@ button {
     background-image: linear-gradient(rgba(0, 0, 0, 0.14), rgba(0, 0, 0, 0.14));
 }
 
-#site-nav [aria-current="page"]::after,
-#mobile-menu [aria-current="page"]::after {
-    content: "";
-    position: absolute;
-    left: 0.56rem;
-    right: 0.56rem;
-    bottom: 4px;
-    height: 1px;
-    background: #fff;
-}
-
 /* Etichetta lunga/corta nei menu stretti */
 .nav-label-long {
     display: inline;
