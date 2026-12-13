@@ -694,6 +694,10 @@ main:focus-visible {
     margin: 0;
 }
 
+.memory.no-image #figure {
+    display: none;
+}
+
 #photo-frame {
     position: relative;
     flex: 1 1 auto;
@@ -916,10 +920,6 @@ main:focus-visible {
         height: 100%;
     }
 
-    #figure.no-image {
-        display: none;
-    }
-
     #card {
         justify-content: center;
     }
@@ -949,10 +949,6 @@ main:focus-visible {
         width: 100%;
         max-width: 34rem;
         margin-inline: auto;
-    }
-
-    .memory.no-image #figure {
-        display: none;
     }
 }
 

@@ -72,7 +72,7 @@
         <main tabindex="-1">
             <div id="grid" class="memory">
 
-                <figure id="figure">
+                <figure id="figure" class="hidden">
                     <div id="photo-frame">
                         <img id="photo" class="photo" alt="">
                     </div>
@@ -271,7 +271,10 @@
             const post = state.posts[state.i];
             if (!post) return;
             const image = post.images[state.photoIndex];
-            els.grid.classList.toggle('no-image', !image);
+            const hasImage = Boolean(image);
+            els.grid.classList.toggle('no-image', !hasImage);
+            els.figure.classList.toggle('hidden', !hasImage);
+            els.photo.classList.toggle('hidden', !hasImage);
 
             if (image) {
                 els.photo.src = image.src;
