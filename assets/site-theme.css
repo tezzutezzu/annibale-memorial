@@ -1333,6 +1333,17 @@ main:focus-visible {
     font-weight: 700;
 }
 
+.thoughts__titles {
+    min-width: 0;
+}
+
+.thoughts__subtitle {
+    margin: 0.25rem 0 0;
+    color: var(--muted);
+    font-size: 0.72rem;
+    line-height: 1.45;
+}
+
 #thoughts-close {
     display: flex;
     align-items: center;
