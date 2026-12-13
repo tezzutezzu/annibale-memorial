@@ -259,7 +259,10 @@ ricordo, condividilo** nella pagina dei crediti.
 
    Lo script aggiunge i pensieri in `data/posts/` (una scheda per ricordo),
    scarica le foto in `data/media/` e rigenera `data/posts.jsonl` e
-   `data/posts.csv`. Rilanciare lo stesso file non crea doppioni, e con
+   `data/posts.csv`. Se una risposta contiene più foto le importa tutte; le
+   immagini già scaricate accanto al CSV (o in una cartella indicata con
+   `--photo-dir`) hanno la precedenza sui link di Tally, che scadono.
+   Rilanciare lo stesso file non crea doppioni, e con
    `--dry-run` si vede cosa succederebbe senza scrivere niente.
    L'email non viene mai salvata: resta solo in Tally.
 

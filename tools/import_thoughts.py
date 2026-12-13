@@ -29,6 +29,7 @@ import shutil
 import sys
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import unquote, urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -114,27 +115,45 @@ def _date_label(value: str | None) -> str | None:
     return f"{when.day} {MONTHS[when.month - 1]} {when.year}"
 
 
-def _photo_url(cell: str | None) -> str:
-    for token in re.split(r"[\s,;]+", cell or ""):
-        if token.startswith(("http://", "https://")):
-            return token
-    return ""
+def _photo_urls(cell: str | None) -> list[str]:
+    """Every upload link in a cell: Tally puts one per line for multi-file answers."""
+    return re.findall(r"https?://[^\s,;]+", cell or "")
 
 
-def _local_photo(cell: str | None, folder: Path) -> Path | None:
-    name = Path((cell or "").strip()).name
-    if not name:
-        return None
-    candidate = folder / name
-    return candidate if candidate.exists() else None
+def _photo_key(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", Path(name).stem.casefold()).strip()
 
 
-def _media_item(cell: str | None) -> dict:
-    url = _photo_url(cell)
+def _local_photos(folder: Path) -> dict[str, Path]:
+    """Photo files on disk, keyed by name with punctuation flattened.
+
+    Tally links a file as `Screenshot-2026-11-20-alle-13.13.24.png` while the
+    download keeps the spaces, so an exact name comparison misses it.
+    """
+    if not folder.is_dir():
+        return {}
+    return {_photo_key(p.name): p for p in sorted(folder.iterdir()) if p.is_file()}
+
+
+def _media_item(url: str, name: str, local: dict[str, Path]) -> dict:
+    path = local.get(_photo_key(name)) if name else None
+    if path is not None:
+        return {"type": "image", "url": url, "alt": "", "_file": str(path)}
     return {"type": "image", "url": url, "alt": ""} if url else {}
 
 
-def build_row(author: str, text: str, date_label: str | None, media: dict) -> dict:
+def _media_items(cell: str | None, local: dict[str, Path]) -> list[dict]:
+    """One image item per photo mentioned in the cell."""
+    urls = _photo_urls(cell)
+    if urls:
+        items = [_media_item(url, unquote(Path(urlparse(url).path).name), local) for url in urls]
+    else:  # an export that carries file names instead of links
+        names = [t for t in re.split(r"[\s,;]+", (cell or "").strip()) if t]
+        items = [_media_item("", name, local) for name in names]
+    return [item for item in items if item]
+
+
+def build_row(author: str, text: str, date_label: str | None, media: list[dict]) -> dict:
     digest = hashlib.sha1(f"{author}\n{text}\n{date_label or ''}".encode("utf-8")).hexdigest()[:8]
     return {
         "id": f"site_{digest}",
@@ -152,7 +171,7 @@ def build_row(author: str, text: str, date_label: str | None, media: dict) -> di
         "shared_author": None,
         "shared_text": None,
         "text": text,
-        "media": [media] if media else [],
+        "media": media,
         "relevant": True,
         "source": "site",
     }
@@ -171,6 +190,7 @@ def read_export(path: Path, photo_dir: Path) -> tuple[list[dict], dict]:
                 f"intestazioni trovate: {', '.join(headers) or '(nessuna)'}"
             )
 
+        local = _local_photos(photo_dir)
         rows: list[dict] = []
         stats = {"total": 0, "unapproved": 0, "no_consent": 0, "incomplete": 0}
         for raw in reader:
@@ -189,11 +209,7 @@ def read_export(path: Path, photo_dir: Path) -> tuple[list[dict], dict]:
                 continue
 
             photo_cell = raw.get(cols["photo"]) if "photo" in cols else ""
-            media = _media_item(photo_cell)
-            if not media:
-                local = _local_photo(photo_cell, photo_dir)
-                if local:
-                    media = {"type": "image", "url": "", "_file": str(local)}
+            media = _media_items(photo_cell, local)
 
             when = raw.get(cols["submitted"]) if "submitted" in cols else ""
             rows.append(build_row(author, text, _date_label(when), media))
