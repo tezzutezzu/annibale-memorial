@@ -9,7 +9,7 @@ che vedi tu. Non fa login al posto tuo e non tocca il tuo profilo Facebook.
 
 Le foto non vengono scaricate qui (Chrome blocca i download automatici): il file
 che ottieni contiene i messaggi e i collegamenti alle foto, e le foto vere si
-scaricano dopo con `import_console_dump.py` (vedi il README principale).
+scaricano dopo con `tools/import_console_dump.py` (vedi il README principale).
 
 ---
 

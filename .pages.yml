@@ -1,0 +1,78 @@
+# Pages CMS — https://pagescms.org
+#
+# This file only describes what can be edited in the web CMS. It does not
+# change how the site is built: every save is a normal Git commit on `main`,
+# and GitHub Pages republishes the site a minute or two later.
+#
+# The pages are hand-written HTML, so each one opens in a source editor.
+# See the "Modificare il sito con il CMS" section in README.md.
+
+media:
+  - name: site-images
+    label: Immagini del sito
+    icon: Image01
+    input: assets
+    output: /assets
+    categories: [image]
+  - name: memory-photos
+    label: Foto dei ricordi
+    icon: Image02
+    input: data/media
+    output: /data/media
+    categories: [image]
+    maxsize: 15MB
+
+content:
+  - name: pages
+    label: Pagine
+    description: "I file HTML del sito. Si modificano direttamente: cambiare solo il testo, non la struttura."
+    type: group
+    items:
+      - name: frontispiece
+        label: Frontespizio (index.html)
+        type: file
+        path: index.html
+        format: code
+        operations: false
+      - name: memories-page
+        label: Ricordi (ricordi.html)
+        type: file
+        path: ricordi.html
+        format: code
+        operations: false
+      - name: videos-page
+        label: Video (video.html)
+        type: file
+        path: video.html
+        format: code
+        operations: false
+      - name: playlist-page
+        label: Playlist (playlist.html)
+        type: file
+        path: playlist.html
+        format: code
+        operations: false
+      - name: credits-page
+        label: Crediti (credits.html)
+        type: file
+        path: credits.html
+        format: code
+        operations: false
+
+  - name: memories-data
+    label: Ricordi (dati)
+    description: Il file che la presentazione legge davvero è posts.jsonl. Le foto stanno in «Foto dei ricordi».
+    type: group
+    items:
+      - name: posts
+        label: Messaggi e foto (posts.jsonl)
+        type: file
+        path: data/posts.jsonl
+        format: raw
+        operations: false
+      - name: excluded
+        label: Ricordi esclusi (excluded.json)
+        type: file
+        path: data/excluded.json
+        format: code
+        operations: false

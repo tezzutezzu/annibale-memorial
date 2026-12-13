@@ -7,9 +7,9 @@ Those rows are not broken, they are incomplete, and the fix is a second capture
 (`import_console_dump.py` replaces a preview with a longer text, see
 `fbstore.reconcile_row`). This script says which ones still need that.
 
-    python3 audit_truncated.py                     # summary and every row
-    python3 audit_truncated.py --ids               # ids only, for remove_posts.py
-    python3 audit_truncated.py --csv /tmp/cut.csv  # full report for a spreadsheet
+    python3 tools/audit_truncated.py                     # summary and every row
+    python3 tools/audit_truncated.py --ids               # ids only, for remove_posts.py
+    python3 tools/audit_truncated.py --csv /tmp/cut.csv  # full report for a spreadsheet
 
 Truncation is decided by `fbstore.looks_truncated`, the same rule the import
 uses, so what is listed here is exactly what a new capture would repair.

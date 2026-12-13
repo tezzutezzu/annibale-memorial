@@ -6,8 +6,8 @@ next import of that dump would append the post again. Every removal is therefore
 written to data/excluded.json, which `import_console_dump.py` skips over.
 
 Usage:
-    python3 remove_posts.py h_65d848f4ffc2d335
-    python3 remove_posts.py h_0000 fb_10237650532620953 --reason "auguri di compleanno"
+    python3 tools/remove_posts.py h_65d848f4ffc2d335
+    python3 tools/remove_posts.py h_0000 fb_10237650532620953 --reason "auguri di compleanno"
 """
 
 from __future__ import annotations

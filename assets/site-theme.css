@@ -717,44 +717,6 @@ main:focus-visible {
     pointer-events: none;
 }
 
-/* Segno a X nell'angolo della foto: due nastri incrociati come il motivo
-   dello sfondo. Ancora di 0x0 sul punto d'angolo, riempita dal JS. */
-#photo-badge {
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 0;
-    height: 0;
-    opacity: 0;
-    pointer-events: none;
-}
-
-#photo-badge[data-ready="true"] {
-    opacity: 1;
-}
-
-.photo-badge__bar {
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: var(--badge-length, 0px);
-    height: calc(var(--badge-length, 0px) / 3);
-    margin-left: calc(var(--badge-length, 0px) / -2);
-    margin-top: calc(var(--badge-length, 0px) / -6);
-    border-radius: 200px;
-    opacity: 0.8;
-}
-
-.photo-badge__bar--back {
-    background: var(--badge-back, var(--motif-orange));
-    transform: rotate(45deg);
-}
-
-.photo-badge__bar--front {
-    background: var(--badge-front, var(--motif-purple));
-    transform: rotate(-45deg);
-}
-
 #photo-controls {
     display: flex;
     flex-shrink: 0;

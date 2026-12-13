@@ -7,9 +7,9 @@ This script reads the store the way the page does (`relevant !== false`) and
 sorts those rows into the cases that can be decided by a rule and the ones that
 need a person to read them.
 
-    python3 audit_relevance.py                    # rules, then the rest
-    python3 audit_relevance.py --ids --rule all   # ids only, for remove_posts.py
-    python3 audit_relevance.py --csv /tmp/review.csv
+    python3 tools/audit_relevance.py                    # rules, then the rest
+    python3 tools/audit_relevance.py --ids --rule all   # ids only, for remove_posts.py
+    python3 tools/audit_relevance.py --csv /tmp/review.csv
 
 Rules are only ever a first pass: `remove_posts.py` deletes for good and records
 the id in data/excluded.json, so a rule may point at a row but must not decide
@@ -199,7 +199,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"\nto read   : {len(reading)} rows (--limit shows {args.limit})")
 
     print("\nA rule only lists; the deletion is a decision. Read the row, then")
-    print("python3 remove_posts.py <id>… --reason \"controllo rilevanza: non pertinente\"")
+    print("python3 tools/remove_posts.py <id>… --reason \"controllo rilevanza: non pertinente\"")
     return 0
 
 

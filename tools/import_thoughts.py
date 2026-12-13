@@ -5,8 +5,8 @@ Visitors write from a Tally form embedded in `index.html`; the owner reviews the
 submissions in Tally's dashboard and exports the approved ones as CSV. This
 script turns those rows into memories, exactly like a Facebook capture:
 
-    ./.venv/bin/python import_thoughts.py ~/Downloads/tally-export.csv
-    ./.venv/bin/python import_thoughts.py export.csv --dry-run
+    ./.venv/bin/python tools/import_thoughts.py ~/Downloads/tally-export.csv
+    ./.venv/bin/python tools/import_thoughts.py export.csv --dry-run
 
 - the photo attached to a thought is downloaded into `data/media/<id>/`, so the
   site keeps working after Tally's links expire;
@@ -235,7 +235,7 @@ def download_photos(posts: list[dict], timeout_ms: int, max_bytes: int) -> int:
     except ImportError:
         print(
             "! playwright non installato: le foto restano collegate all'URL di Tally\n"
-            "  (./.venv/bin/pip install -r requirements.txt, poi rilancia lo script)"
+            "  (./.venv/bin/pip install -r tools/requirements.txt, poi rilancia lo script)"
         )
         return 0
 

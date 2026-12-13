@@ -66,7 +66,7 @@ aprono direttamente sulla presentazione.
 Il frontespizio condivide lo sfondo chiaro con motivo a X della presentazione.
 
 Accanto al pensiero c'è una fotografia di Annibale durante un incontro
-(`home.jpg`, con una versione WebP più leggera). Su schermo stretto la foto
+(`assets/home.jpg`, con una versione WebP più leggera). Su schermo stretto la foto
 sta sopra il testo.
 
 ### Le foto di un ricordo
@@ -158,28 +158,32 @@ condividilo** apre direttamente il modulo per lasciare un pensiero.
 ## 3. Cosa c'è nella cartella
 
 ```
+.pages.yml                ← cosa si può modificare dal CMS (vedi punto 8)
 index.html                ← il frontespizio (è questa che si apre)
 ricordi.html              ← la presentazione con tutti i ricordi
 video.html                ← la pagina dei video
 playlist.html             ← la playlist Spotify «Gli elefanti gentili»
 credits.html              ← la pagina dei crediti
-assets/                   ← il motivo a X e gli stili condivisi
 assets/site-theme.css     ← colori, caratteri e impaginazione del sito
-home.jpg / home.webp      ← la foto del frontespizio
+assets/x-pattern.svg      ← il motivo a X dello sfondo
+assets/menu.js            ← il menu delle sezioni su schermo stretto
+assets/home.jpg / .webp   ← la foto del frontespizio
 data/posts.jsonl          ← i testi dei messaggi
 data/media/               ← tutte le foto (una cartella per ricordo)
 data/posts.csv            ← la stessa roba in forma di foglio di calcolo
 data/excluded.json        ← i post tolti di proposito (non devono tornare)
+tools/                    ← gli strumenti di raccolta e importazione
 ```
 
 La cartella si può copiare dove vuoi (anche su una chiavetta), ma le pagine
 devono restare dentro la cartella insieme a `data/`: se sposti `ricordi.html`
 da sola, le foto non si trovano più.
 
-Le altre cose (`console/`, `import_console_dump.py`, `import_thoughts.py`,
-`fbstore.py`, `remove_posts.py`, `requirements.txt`) servono solo se un giorno si
-vogliono raccogliere altri ricordi o importare i pensieri lasciati sul sito. Per
-guardare la presentazione non servono.
+Le altre cose stanno tutte in `tools/` (`import_console_dump.py`,
+`import_thoughts.py`, `fbstore.py`, `remove_posts.py`, `audit_relevance.py`,
+`audit_truncated.py`, `console/` e `requirements.txt`) e servono solo se un
+giorno si vogliono raccogliere altri ricordi o importare i pensieri lasciati sul
+sito: per guardare la presentazione non servono.
 
 ## 4. Se qualcosa non funziona
 
@@ -222,7 +226,7 @@ ricordo, condividilo** nella pagina dei crediti.
    dal Terminale:
 
    ```
-   python3 import_thoughts.py ~/Downloads/tally-export.csv
+   python3 tools/import_thoughts.py ~/Downloads/tally-export.csv
    ```
 
    Lo script aggiunge i pensieri a `data/posts.jsonl`, scarica le foto in
@@ -257,20 +261,20 @@ Si fa in due passi.
 
 1. **Raccogliere** dal browser: apri la pagina Facebook, premi
    <kbd>Cmd</kbd>+<kbd>Opt</kbd>+<kbd>J</kbd>, incolla tutto il contenuto di
-   `console/fb_scrape_console.js`, premi <kbd>Invio</kbd>, poi scrivi
+   `tools/console/fb_scrape_console.js`, premi <kbd>Invio</kbd>, poi scrivi
    `fbScrape.run()` e premi <kbd>Invio</kbd>. Quando ha finito, scrivi
    `fbScrape.saveJSON()`: si scarica un file `fb_posts_....json` nella cartella
    *Download*.
 2. **Importare** dal Terminale (nella cartella dei ricordi):
 
    ```
-   python3 import_console_dump.py ~/Downloads/fb_posts_NOME_DEL_FILE.json
+   python3 tools/import_console_dump.py ~/Downloads/fb_posts_NOME_DEL_FILE.json
    ```
 
    Si possono passare più file in una volta:
 
    ```
-   python3 import_console_dump.py ~/Downloads/fb_posts_ricerca_*.json ~/Downloads/fb_posts_feed_*.json
+   python3 tools/import_console_dump.py ~/Downloads/fb_posts_ricerca_*.json ~/Downloads/fb_posts_feed_*.json
    ```
 
    L'importazione è una **fusione**, non un'aggiunta: i ricordi già presenti
@@ -285,11 +289,11 @@ Si fa in due passi.
 
    ```
    python3 -m venv .venv
-   ./.venv/bin/pip install -r requirements.txt
-   ./.venv/bin/python import_console_dump.py ~/Downloads/fb_posts_NOME_DEL_FILE.json
+   ./.venv/bin/pip install -r tools/requirements.txt
+   ./.venv/bin/python tools/import_console_dump.py ~/Downloads/fb_posts_NOME_DEL_FILE.json
    ```
 
-Istruzioni più dettagliate per la raccolta: `console/README.md`.
+Istruzioni più dettagliate per la raccolta: `tools/console/README.md`.
 
 Se qualche ricordo si ferma a metà — il testo finisce con «…» — è un'anteprima
 che Facebook aveva tagliato dietro il pulsante *Altro*: non è rotto, è
@@ -297,7 +301,7 @@ incompleto. Basta raccoglierlo di nuovo con l'*Altro* aperto e reimportare, e il
 testo intero prende il posto dell'anteprima. Per sapere quali sono:
 
 ```
-python3 audit_truncated.py
+python3 tools/audit_truncated.py
 ```
 
 > Le foto di Facebook sono collegate da indirizzi che scadono dopo pochi giorni:
@@ -310,7 +314,7 @@ post raccolto da una ricerca o da una pagina arriva sullo schermo anche se
 nessuno lo ha giudicato. Per sapere cosa c'è dentro:
 
 ```
-python3 audit_relevance.py
+python3 tools/audit_relevance.py
 ```
 
 Lo script legge il file come lo legge la pagina e separa due gruppi:
@@ -333,7 +337,7 @@ non è un ricordo), si toglie così, copiando l'identificativo dall'indirizzo
 (`...#fb_10237650532620953`):
 
 ```
-python3 remove_posts.py fb_10237650532620953 --reason "auguri di compleanno"
+python3 tools/remove_posts.py fb_10237650532620953 --reason "auguri di compleanno"
 ```
 
 Si possono togliere più post in una volta, elencandoli. Il post sparisce dalla
@@ -352,7 +356,40 @@ tornano.
 > importare. Per un'anteprima la strada è l'importazione (vedi sopra), non la
 > rimozione.
 
-## 8. Una nota
+## 8. Modificare il sito con il CMS
+
+Le pagine si possono modificare anche senza Terminale, dal browser, con
+[Pages CMS](https://app.pagescms.org). Il CMS non tiene una copia dei contenuti:
+legge e scrive direttamente i file di questa cartella su GitHub. Ogni salvataggio
+è un commit sul ramo `main`; GitHub Pages ripubblica il sito poco dopo.
+
+### Preparazione (una volta sola)
+
+1. Aprire **https://app.pagescms.org** e accedere con GitHub.
+2. Installare l'app di Pages CMS sul repository
+   `tezzutezzu/annibale-memorial` (serve un account con permesso di scrittura).
+3. Scegliere il repository: il CMS trova `.pages.yml` e mostra le sezioni.
+
+Per far entrare altre persone serve dare loro accesso al repository su GitHub,
+oppure usare i ruoli di Pages CMS Pro (invito via email).
+
+### Cosa si può modificare
+
+- **Pagine**: frontespizio, ricordi, video, playlist e crediti. Sono file HTML:
+  il CMS apre l'editor del codice, non un modulo con i campi. Conviene cambiare
+  solo il testo tra i tag, senza toccare la struttura.
+- **Ricordi (dati)**: `data/posts.jsonl` (i messaggi e i riferimenti alle foto)
+  e `data/excluded.json` (i ricordi tolti di proposito). `data/posts.csv` non è
+  nel CMS perché è solo una copia ricalcolata dagli strumenti.
+- **Immagini del sito** (`assets/`) e **Foto dei ricordi** (`data/media/`): si
+  possono caricare, sostituire e scaricare. Caricare una foto non la aggiunge a
+  un ricordo: il collegamento va aggiunto in `data/posts.jsonl`.
+
+Non c'è un'anteprima delle pagine HTML dentro il CMS. Dopo aver salvato, aspettare
+qualche minuto e controllare il sito vero; ogni salvataggio resta nella
+cronologia di GitHub e si può annullare da lì.
+
+## 9. Una nota
 
 I messaggi e le foto sono di chi li ha scritti: questa presentazione serve per
 ricordare Annibale tra noi, non per essere pubblicata altrove. Anche i pensieri

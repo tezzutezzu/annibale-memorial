@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Store + media helpers for the DevTools-console workflow.
 
-The console scraper (`console/fb_scrape_console.js`) collects posts inside your
-logged-in tab but cannot write image files, because Chrome blocks bulk automatic
-downloads. `import_console_dump.py` therefore merges the dump into
+The console scraper (`tools/console/fb_scrape_console.js`) collects posts inside
+your logged-in tab but cannot write image files, because Chrome blocks bulk
+automatic downloads. `import_console_dump.py` therefore merges the dump into
 `data/posts.jsonl` and fetches the images while the signed CDN URLs still work.
 
 Everything here is plain standard library — no browser, no profile, no CDP.
@@ -25,7 +25,8 @@ from difflib import SequenceMatcher
 from pathlib import Path
 from urllib.parse import urlsplit
 
-ROOT = Path(__file__).resolve().parent
+# The scripts live in tools/, the store one level up, next to the pages.
+ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 JSONL_PATH = DATA_DIR / "posts.jsonl"
 CSV_PATH = DATA_DIR / "posts.csv"

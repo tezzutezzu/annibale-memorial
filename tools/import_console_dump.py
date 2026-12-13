@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Merge a JSON dump produced by console/fb_scrape_console.js into the store.
+"""Merge a JSON dump produced by `tools/console/fb_scrape_console.js` into the store.
 
 The console snippet collects posts inside your logged-in tab but cannot write
 image files (Chrome blocks bulk automatic downloads). This importer merges the
@@ -12,13 +12,13 @@ a fresh image URL replaces an expired one) and only genuinely new posts are
 added at the end.
 
 Usage:
-    python3 import_console_dump.py ~/Downloads/fb_posts_2026-10-24T....json
-    python3 import_console_dump.py dump1.json dump2.json dump3.json
-    python3 import_console_dump.py dump.json --media none
-    python3 import_console_dump.py dump.json --media all
+    python3 tools/import_console_dump.py ~/Downloads/fb_posts_2026-10-24T....json
+    python3 tools/import_console_dump.py dump1.json dump2.json dump3.json
+    python3 tools/import_console_dump.py dump.json --media none
+    python3 tools/import_console_dump.py dump.json --media all
 
 `--media none` needs nothing beyond Python 3.10+. Downloading images needs
-`playwright` for its HTTP request client (see requirements.txt) — but no
+`playwright` for its HTTP request client (see tools/requirements.txt) — but no
 browser and no Chrome profile.
 
 Ids are recomputed with compute_id() from fbstore.py, so a re-import of the same
@@ -139,7 +139,7 @@ def main(argv: list[str] | None = None) -> int:
     except ImportError:
         raise SystemExit(
             "Downloading the images needs playwright (no browser involved):\n"
-            "  python3 -m venv .venv && ./.venv/bin/pip install -r requirements.txt\n"
+            "  python3 -m venv .venv && ./.venv/bin/pip install -r tools/requirements.txt\n"
             "or import the posts only with --media none."
         )
 
