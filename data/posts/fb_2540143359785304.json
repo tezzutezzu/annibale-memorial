@@ -1,0 +1,32 @@
+{
+  "dom_index": 17,
+  "posinset": null,
+  "source": "feed",
+  "author": "Ben Dickson",
+  "author_url": "https://www.facebook.com/ben.dickson983",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=2540143359785304&set=a.184871788645818",
+  "text": "If you've spent a large part of your professional career writing and optimizing low-level code and gradually transitioned to high-level abstractions as the tools evolved and became better, AI will be the next step in that evolution. \nYou can leverage AI to become faster and more productive at your work (given that you are well-versed in the lower-level abstractions). And it becomes very enjoyable because you are well aware of what's happening under the hood when the AI makes changes.\nAs Tim mentions here, what matters is the end product, and if you can ensure that the AI is giving you the end product while not cutting corners on the way to get there, why not embrace the speed and productivity gains that agents give you.\nBut all this comes with the big caveat that you have to at least know what the lower-level abstractions are. This is why I think AI coding agents are best used when you're an actual engineer",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/863064149_2540143363118637_4154588837123780226_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1046x1652&ctp=s1046x1652&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2e3RCYwxJu8Q7kNvwFxg_PU&_nc_oc=Adpsz3VjNd4lkJ2jAK3VL7Q4ZV0vsUOBHofvjs_ojMz0vbBoHTfYlzS6c_6CFGpi0ag&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=r0L3qT75oFOWRt_eKKgmcA&_nc_ss=792a8&oh=00_AQMDY7bdiDhYhjHJamxjB5D0dMVPxel3Vto-7CAfxj1uGg&oe=6AE55FF6",
+      "width": 1046,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_2540143359785304/01_8d46dce3a3.jpg",
+      "bytes": 274759
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_2540143359785304",
+  "collected_at": "2026-10-26T18:47:14.742Z",
+  "relevant": false,
+  "order": 4890,
+  "title": "Ben Dickson — If you've spent a large part of your professional career writing a"
+}

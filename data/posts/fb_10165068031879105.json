@@ -1,0 +1,32 @@
+{
+  "dom_index": 16,
+  "posinset": null,
+  "source": "feed",
+  "author": "Nicola Carella",
+  "author_url": "https://www.facebook.com/nicola.carella.14",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=10165068031879105&set=a.10150559635804105",
+  "text": "I cugini",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/856630308_1671206077859963_5796173474517166511_n.png?stp=dst-jpg_tt6&cstp=mx972x730&ctp=s972x730&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=kEMcSdA95pkQ7kNvwGgEWft&_nc_oc=AdrT9C9y6xZpjmPMMSvggs42W9Dfn9RwFsYr3qymS2DzCccrNYBQ2Gr98R86AyQ8ztk&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=RG_sQ-0pbwopw6qd9NPIlQ&_nc_ss=792a8&oh=00_AQPTI8cNB7kv6DVwhewT1PC6PRGGOKLBtio1SPHVdUuNYg&oe=6AE58B71",
+      "width": 972,
+      "alt": "Potrebbe essere un'immagine raffigurante cocomero e testo",
+      "local_path": "data/media/fb_10165068031879105/01_cd17f9dc8d.png",
+      "bytes": 103582
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10165068031879105",
+  "collected_at": "2026-10-26T18:46:53.132Z",
+  "relevant": false,
+  "order": 4840,
+  "title": "Nicola Carella — I cugini"
+}

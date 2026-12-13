@@ -1,0 +1,38 @@
+{
+  "dom_index": 6,
+  "posinset": null,
+  "author": "Mauro Schiraldi",
+  "author_url": "https://www.facebook.com/mauro.schiraldi",
+  "time_text": "Potrebbe essere un'immagine raffigurante testo",
+  "permalink": "https://www.facebook.com/photo/?fbid=10243179044634976&set=a.1098247619423",
+  "text": "Yeeee è arrivato!",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/848047391_10243179044674977_6193832491729769367_n.jpg?stp=dst-jpg_tt6&cstp=mx1440x1440&ctp=s1080x2048&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hu0nKgkptDUQ7kNvwFEo5if&_nc_oc=AdpHt8dNh9eYmV4b22OhoJcdUg6_3OMnGEj8e2Yl5jutyUgAESJA5J0eICC8cTVBq2I&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=3GwADyDL_NaFS3MqhD-izA&_nc_ss=792a8&oh=00_AQMGbmsmvFePploOWMTOR8_vi8f2uPJBrC30l7RDZleh2A&oe=6AE395C2",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_10243179044634976/01_b201a645e4.jpg",
+      "bytes": 87101
+    },
+    {
+      "type": "video",
+      "url": "blob:https://www.facebook.com/709fce34-d92d-4f8e-90aa-e0cde3dd5825",
+      "poster": "",
+      "duration": null
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10243179044634976",
+  "collected_at": "2026-10-25T08:35:09.354Z",
+  "source": "feed",
+  "relevant": false,
+  "order": 2540,
+  "title": "Mauro Schiraldi — Yeeee è arrivato!"
+}

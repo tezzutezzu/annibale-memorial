@@ -1,0 +1,40 @@
+{
+  "dom_index": 12,
+  "posinset": null,
+  "source": "feed",
+  "author": "Open Data Sicilia",
+  "author_url": "https://www.facebook.com/groups/424979764287351/",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1630027122151239&set=pcb.28599272849764665",
+  "text": "Visti gli eventi di oggi...se c'è un'emergenza, dove vado? \nTerremoto, alluvione, incendio, in quei momenti è facile perdere la testa. Per questo abbiamo reso più semplice trovare l'area di emergenza della  Protezione Civile più vicina a te.\nSul Digital Twin di Palermo bastano 4 passaggi:\n Accendi lo strato «Piano di emergenza»\n Premi «La mia posizione»: sulla mappa compare un punto che ti mostra dove sei\n Tocca l'area più vicina a te\n Tocca il pulsante verde: il telefono ti guida fino all'area con il navigatore\n Verde: area di attesa\n Rosso: ricovero e accoglienza\n Giallo: ammassamento dei soccorritori\nby Open Data Sicilia\nhttps://palermodigitaltwin.opendatasicilia.it/mappa.html",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/856747554_1630027125484572_7243975300142968375_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1072&ctp=p720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=tsQvxRXm3ewQ7kNvwFxExnO&_nc_oc=AdqKRYR63poT75qCre71rPD9qZHLlIai4RwCLNkMhTQ3dAVsWPAjDB3-hbVu8TgzBzc&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=dlqd5D_yf_AyP5XxRFx93A&_nc_ss=792a8&oh=00_AQOPmwuWjkwsgIdXYbnMLPuW-Vobs9c4vsO1lmIWSg-Ljw&oe=6AE57914",
+      "width": 1290,
+      "alt": "",
+      "local_path": "data/media/fb_1630027122151239/01_dff9959482.jpg",
+      "bytes": 125917
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/863105969_1630027218817896_2429753226337036843_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1200&ctp=p960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=PU4Segue3CgQ7kNvwHKOK6x&_nc_oc=AdoHIOhfuU2rktWy7YFtrIK8TTtSQoFulGrizIpuIOoRvc_zwiS8wEm1s5x5fsg2jSs&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=dlqd5D_yf_AyP5XxRFx93A&_nc_ss=792a8&oh=00_AQPdbY5GrqFaIsDUA0aRhyZHof3zQvEvQdeedVCfhDyqFA&oe=6AE57681",
+      "width": 1536,
+      "alt": "",
+      "local_path": "data/media/fb_1630027122151239/02_9dd2d5a095.jpg",
+      "bytes": 193731
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1630027122151239",
+  "collected_at": "2026-10-26T18:49:46.625Z",
+  "relevant": false,
+  "order": 5280,
+  "title": "Open Data Sicilia — Visti gli eventi di oggi...se c'è un'emergenza, dove vado? T"
+}

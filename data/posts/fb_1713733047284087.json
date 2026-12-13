@@ -1,0 +1,32 @@
+{
+  "dom_index": 15,
+  "posinset": null,
+  "source": "feed",
+  "author": "Reuters",
+  "author_url": "https://www.facebook.com/Reuters",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1713733047284087&set=a.389433423047396",
+  "text": "In China, the AI bubble has already burst\nClick the link in the comments below",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/859977426_1679570533585988_5651846533098451991_n.png?stp=dst-jpg_tt6&cstp=mx1200x800&ctp=s1200x800&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=FnTgJcZ-co4Q7kNvwHfok3n&_nc_oc=Adp78BogoAQhD76oK-DFlKEsta-Jv3L7hKb-jRY3ZBvHPER87Zk2fjHVv_cm7m_XCS4&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=GOd4Y5YC8fCnvNQN280Yvg&_nc_ss=792a8&oh=00_AQN-clHM18XrWqcKIT_WUk278clBIHEcRcsQ4ucw_cRLAQ&oe=6AE58A56",
+      "width": 1200,
+      "alt": "In China, the AI bubble has already burst",
+      "local_path": "data/media/fb_1713733047284087/01_24f4dc652e.png",
+      "bytes": 95697
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1713733047284087",
+  "collected_at": "2026-10-26T18:45:22.918Z",
+  "relevant": false,
+  "order": 4570,
+  "title": "Reuters — In China, the AI bubble has already burst Click the link in the commen"
+}

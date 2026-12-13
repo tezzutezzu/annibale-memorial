@@ -253,14 +253,26 @@ def download_photos(posts: list[dict], timeout_ms: int, max_bytes: int) -> int:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(
-        description="Merge a Tally CSV export of site thoughts into posts.jsonl."
+        description="Merge a Tally CSV export of site thoughts into data/posts/."
     )
     ap.add_argument("export", type=Path, help="CSV exported from the Tally dashboard")
+    ap.add_argument(
+        "--posts-dir",
+        type=Path,
+        default=fbs.POSTS_DIR,
+        help=f"per-memory files (default: {fbs.POSTS_DIR})",
+    )
     ap.add_argument(
         "--jsonl",
         type=Path,
         default=fbs.JSONL_PATH,
-        help="target store (default: data/posts.jsonl)",
+        help=f"generated JSONL for local use (default: {fbs.JSONL_PATH})",
+    )
+    ap.add_argument(
+        "--csv",
+        type=Path,
+        default=None,
+        help="generated CSV (default: next to the JSONL)",
     )
     ap.add_argument(
         "--photo-dir",
@@ -294,7 +306,9 @@ def main(argv: list[str] | None = None) -> int:
         files = download_photos(posts, args.media_timeout, args.max_media_mb * 1024 * 1024)
 
     target: Path = args.jsonl.expanduser()
-    rows = fbs.load_rows(target)
+    posts_dir: Path = args.posts_dir.expanduser()
+    csv_path: Path = (args.csv or target.with_suffix(".csv")).expanduser()
+    rows = fbs.load_post_files(posts_dir)
     before = len(rows)
     report = fbs.merge_posts(rows, posts, fbs.load_exclusions())
 
@@ -313,13 +327,13 @@ def main(argv: list[str] | None = None) -> int:
         print(f"photos    : {files} scaricate da Tally")
 
     if args.dry_run:
-        print(f"dry-run   : {target} resta a {before} righe (sarebbe {len(rows)})")
+        print(f"dry-run   : {posts_dir} resta a {before} memorie (sarebbe {len(rows)})")
         return 0
 
-    fbs.write_jsonl(target, rows)
-    csv_path = target.with_suffix(".csv")
-    fbs.export_csv(target, csv_path)
-    print(f"jsonl     : {target}  ({before} -> {len(rows)} rows)")
+    fbs.write_post_files(rows, posts_dir)
+    fbs.rebuild_store(rows, target, csv_path, posts_dir=posts_dir)
+    print(f"posts     : {posts_dir}  ({before} -> {len(rows)} files)")
+    print(f"jsonl     : {target}  ({len(rows)} rows)")
     print(f"csv       : {csv_path}")
     print(f"media dir : {fbs.MEDIA_DIR}")
     return 0

@@ -1,0 +1,32 @@
+{
+  "dom_index": 15,
+  "posinset": null,
+  "source": "feed",
+  "author": "Monica Filograno",
+  "author_url": "https://www.facebook.com/monica.filograno.1",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=10244018823796834&set=a.4424712306865",
+  "text": "La meglio gioventù",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/858484509_10244018823876836_6337944839725254225_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1385&ctp=s2048x1385&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=4pBMLWKF68sQ7kNvwE8if-i&_nc_oc=Adq3DUv-_lF4e6TPjAKSg0E9YQ-UhupxyhxgUIKBcYf9rkgxG9x5Qz_qptAoAXbJv_0&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=s5fLf5V_T76q9n0gyqNN4A&_nc_ss=792a8&oh=00_AQPGAyV6GGTR1WmzRC-2Vj_JQBmag9dRakgqw07RIh0PZw&oe=6AE563ED",
+      "width": 2048,
+      "alt": "",
+      "local_path": "data/media/fb_10244018823796834/01_514a5bb209.jpg",
+      "bytes": 301725
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10244018823796834",
+  "collected_at": "2026-10-26T18:43:46.103Z",
+  "relevant": false,
+  "order": 4350,
+  "title": "Monica Filograno — La meglio gioventù"
+}

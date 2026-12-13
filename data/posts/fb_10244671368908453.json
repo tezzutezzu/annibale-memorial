@@ -1,0 +1,32 @@
+{
+  "dom_index": 4,
+  "posinset": null,
+  "author": "Stefano Cristante",
+  "author_url": "https://www.facebook.com/profile.php?id=1512691999",
+  "time_text": "Potrebbe essere un'immagine raffigurante testo",
+  "permalink": "https://www.facebook.com/photo/?fbid=10244671368908453&set=a.10206199434854146",
+  "text": "Oggi Paz 70 a Trani! Con Giorgio Carpinteri e Cristina Taverna. E siamo alla sesta tappa del progetto.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/859478291_10244671369028456_4466802834399126429_n.jpg?stp=dst-jpg_tt6&cstp=mx1238x2048&ctp=s1080x2048&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=taDl-Dvyb_AQ7kNvwG0etwm&_nc_oc=AdrJp5KKZYyKNkDsZrvMk0z2LmE7SCWYl2NzUwEqCnbkkmVzdm65xW4Md7OVz3CZatg&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=iajy_VG5I8N79sRLOqRUTQ&_nc_ss=792a8&oh=00_AQObYhKb5dJmiBJOYVVbHXxNOHIgaKnoXLN566JaLjXIAQ&oe=6AE394BA",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_10244671368908453/01_a50d443bc6.jpg",
+      "bytes": 145322
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10244671368908453",
+  "collected_at": "2026-10-25T08:34:15.085Z",
+  "source": "feed",
+  "relevant": false,
+  "order": 2090,
+  "title": "Stefano Cristante — Oggi Paz 70 a Trani! Con Giorgio Carpinteri e Cristina Taver"
+}

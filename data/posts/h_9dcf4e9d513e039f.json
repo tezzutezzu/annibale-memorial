@@ -1,0 +1,30 @@
+{
+  "dom_index": 11,
+  "posinset": null,
+  "source": "feed",
+  "author": "Ash of Light",
+  "author_url": "https://www.facebook.com/profile.php?id=61595661847916",
+  "time_text": null,
+  "permalink": null,
+  "text": "I've been working on my own Action RPG, and I'm excited to share a first look at the game!",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "video",
+      "url": "",
+      "poster": "https://scontent.ffco4-1.fna.fbcdn.net/v/t15.5256-10/863794062_1895965788431924_7024097560176460620_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=p960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=2sfUKvx5tOIQ7kNvwEdYRbv&_nc_oc=AdpgftODp9JSBPg_XPGLKG0NY0-AkkAf5cKVYxK4iCiZTAN7kWs4_FmgYgEZ_rcH-E0&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=_5CGCNWSX_pfzzPjrflYCA&_nc_ss=792a8&oh=00_AQMVO5f9hNbVSlA3WZ6eLjExM38uH_IYVrYAIXpt5KkjcQ&oe=6AE58C15",
+      "duration": 65
+    }
+  ],
+  "is_ad": false,
+  "id": "h_9dcf4e9d513e039f",
+  "collected_at": "2026-10-26T18:42:52.542Z",
+  "relevant": false,
+  "order": 4230,
+  "title": "Ash of Light — I've been working on my own Action RPG, and I'm excited to share"
+}

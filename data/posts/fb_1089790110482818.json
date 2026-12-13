@@ -1,0 +1,40 @@
+{
+  "dom_index": 20,
+  "posinset": null,
+  "source": "feed",
+  "author": "Mosè il mito",
+  "author_url": "https://www.facebook.com/cangattofelice",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1089790110482818&set=pcb.1089790313816131",
+  "text": "Sono andata a riprenderlo sull' Aurelia...sto panchinaro disgraziato!",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/865630802_1844959093191628_8126279790705428278_n.png?stp=dst-jpg_tt6&cstp=mx1080x2340&ctp=p552x414&_nc_cat=1&ccb=1-7&_nc_sid=833d8c&_nc_ohc=6_9nlLvlAjsQ7kNvwHJ63SN&_nc_oc=AdqQUsLParK1awvV909ZUS0UdV2t_IIunRMb0jijFgU5yMob69TlWifibdPovSuDIn4&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=CyFPp0Fl41raOXPAIf914Q&_nc_ss=792a8&oh=00_AQOCVYWyGZq3gCNvkzcns9bgqsHuRbeywOq_xhYoExsYYQ&oe=6AE57E93",
+      "width": 552,
+      "alt": "",
+      "local_path": "data/media/fb_1089790110482818/01_f6470b7a79.png",
+      "bytes": 100188
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/860256586_2356397251774690_1580128052709502523_n.png?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=p960x960&_nc_cat=1&ccb=1-7&_nc_sid=833d8c&_nc_ohc=7kycugLNDSIQ7kNvwGvl5kc&_nc_oc=AdrXu_2Li0vbpQgu4NR_pvzH5BcbGedI6qHO2d0SRgkJ1pb6u_cYE61WpQUbo8yQ080&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=CyFPp0Fl41raOXPAIf914Q&_nc_ss=792a8&oh=00_AQOaPcI3a9S5TdxyHLO4STmAOo_CPmSB5BmgRUNai-EVEw&oe=6AE576AE",
+      "width": 960,
+      "alt": "",
+      "local_path": "data/media/fb_1089790110482818/02_6610fa6b6b.png",
+      "bytes": 319637
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1089790110482818",
+  "collected_at": "2026-10-26T18:42:25.076Z",
+  "relevant": false,
+  "order": 4170,
+  "title": "Mosè il mito — Sono andata a riprenderlo sull' Aurelia...sto panchinaro disgrazi"
+}

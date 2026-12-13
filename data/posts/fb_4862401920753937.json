@@ -1,0 +1,56 @@
+{
+  "dom_index": 15,
+  "posinset": null,
+  "source": "feed",
+  "author": "Il Club dei Gatti Grigi",
+  "author_url": "https://www.facebook.com/groups/854877939491846/",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=4862401920753937&set=pcb.1678551440457821",
+  "text": "il figlio di tmax e sole",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/857640476_4862401924087270_7315516511049347363_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=p960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=PY7I_aeOxykQ7kNvwGXAQCi&_nc_oc=Ado6LmjgmbphKyI0E-axdjYoE_lmsKVKn6yDw42ZOktwj_3tBhmu3Xfwk73jSaIGuEg&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=MvHGE-16l47PxLLYZPGe-g&_nc_ss=792a8&oh=00_AQPMjcDclah2L0b4F01rw5jXncInlWEu0umETjEsTIEjNg&oe=6AE58BA5",
+      "width": 960,
+      "alt": "",
+      "local_path": "data/media/fb_4862401920753937/01_4fa959eaf4.jpg",
+      "bytes": 120429
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/858316202_4862402000753929_1520451808094696246_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=p960x960&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=N9-vSZSTEOAQ7kNvwGfwx6K&_nc_oc=AdrG079LL17nHTBNQOnA8oppIFlKWN_WlfU3TfLK_GH-DeirZ4vQINfMfceVbDs0taU&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=MvHGE-16l47PxLLYZPGe-g&_nc_ss=792a8&oh=00_AQMwTW6r9juXs8k_LX2-0dVvAsP8lINC7dqGa55TIWeYhA&oe=6AE55DE7",
+      "width": 960,
+      "alt": "",
+      "local_path": "data/media/fb_4862401920753937/02_94ffcc90ab.jpg",
+      "bytes": 133848
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/857194597_4862402094087253_5204556987800750248_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=p960x960&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=7WUDFzOUecoQ7kNvwEyYs2M&_nc_oc=AdqUa720AqnXIpNs9hL8_yyU58OCvkbbnU5KYpg8kyNZD7f8dbSTa8UOeXef9s1E9jg&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=MvHGE-16l47PxLLYZPGe-g&_nc_ss=792a8&oh=00_AQOetpgdyM8aVoLGqsfz1hAOGhwsnacJhCqCeW_1lMmxJw&oe=6AE58AE9",
+      "width": 1280,
+      "alt": "",
+      "local_path": "data/media/fb_4862401920753937/03_bd48870066.jpg",
+      "bytes": 157960
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/859475670_4862402150753914_1013129738563014760_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=p960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=bp6A-YOuyjQQ7kNvwE44tjk&_nc_oc=Adooc46ubZ0VtDWST7hFakn5KCWPdO8yNo1q4m23l17DnPZoWWbLXC4l0R0wx_hz9zk&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=MvHGE-16l47PxLLYZPGe-g&_nc_ss=792a8&oh=00_AQPyq7OT6U6Yt8_KXqYx__B7AtTNrBd9e2J7VggH8dSf1g&oe=6AE58FC5",
+      "width": 960,
+      "alt": "",
+      "local_path": "data/media/fb_4862401920753937/04_c5d0d7ec70.jpg",
+      "bytes": 209976
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_4862401920753937",
+  "collected_at": "2026-10-26T18:52:08.361Z",
+  "relevant": false,
+  "order": 5610,
+  "title": "Il Club dei Gatti Grigi — il figlio di tmax e sole"
+}

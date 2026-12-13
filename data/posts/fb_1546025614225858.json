@@ -1,0 +1,32 @@
+{
+  "dom_index": 13,
+  "posinset": null,
+  "source": "feed",
+  "author": "Focus",
+  "author_url": "https://www.facebook.com/focus.it",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1546025614225858&set=a.639209451574150",
+  "text": "Il 26 ottobre 1890 si spegne a Firenze Carlo Lorenzini, in arte Collodi. Giornalista e scrittore, diede vita nel 1881 a \"Le avventure di Pinocchio\", una delle opere letterarie più tradotte, adattate e lette nella storia. \n LINK NEI COMMENTI",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/860299946_1826189322138563_4043214589543468801_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MIRNAzudjhUQ7kNvwG4de6i&_nc_oc=AdpQRYgyegCHbjsSePt7KghDjHDc026W4uhVhscfbVKDnPXVsUn2tKH_rphVyVQOkiE&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=8iJrs00BHzGyPr8tD2aURg&_nc_ss=792a8&oh=00_AQPrDCs7f8nKp-TYngGF4SdsTVg7J0fTfZHzRVO-fFBD0A&oe=6AE58BC9",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_1546025614225858/01_62f9214d9c.png",
+      "bytes": 183883
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1546025614225858",
+  "collected_at": "2026-10-26T18:52:19.248Z",
+  "relevant": false,
+  "order": 5660,
+  "title": "Focus — Il 26 ottobre 1890 si spegne a Firenze Carlo Lorenzini, in arte Collodi."
+}

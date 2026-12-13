@@ -1,0 +1,32 @@
+{
+  "dom_index": 4,
+  "posinset": null,
+  "author": "Francesca Zito",
+  "author_url": "https://www.facebook.com/francesca.zito.9",
+  "time_text": null,
+  "permalink": null,
+  "text": "",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://external.ffco4-1.fna.fbcdn.net/emg1/v/t13/4480920708021037843?_nc_oc=AdrY3Nw-bR5FqbLeLlTeuJV_lKTMOiPL0RF9FnSlGLyO4N8HQJXHmCreY4W4o4WH-bg&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FInL-Gq1w4hU%2Fmaxresdefault.jpg%3Fsqp%3D-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gPigxMA-i85f_Aw4I87GziQUY4OoEIOCoAQ%3D%3D%26rs%3DAOn4CLB8EKgVFqAhnoxrGwD8Sko7mJVUow%26usqp%3DCBU&fb_obo=1&utld=ytimg.com&_nc_sid=c63717&_nc_ht=external.ffco4-1.fna.fbcdn.net&stp=c0.5000x0.5000f_dst-jpg_flffffff_p1000x522_q75_tt6&ccb=18-1&_nc_gid=61_JZeR1a3CNBjIMR-3pjw&_nc_map=urlgen_bucketless&_nc_zt=3&oh=06_Q3_EAfbZuGGkLq2xII8LjwnMxeloR6pIPkO4a1Ez9lljoMAu&oe=6ADF9E42",
+      "width": 1000,
+      "alt": "7 appunti su giovani, sud e innovazione: Annibale D'Elia at TEDxLecce",
+      "local_path": "data/media/h_16995771930ef196/01_5b7b9c7280.jpg",
+      "bytes": 25409
+    }
+  ],
+  "is_ad": false,
+  "id": "h_16995771930ef196",
+  "collected_at": "2026-10-25T08:34:02.336Z",
+  "source": "feed",
+  "order": 2030,
+  "title": "Francesca Zito",
+  "relevant": true
+}

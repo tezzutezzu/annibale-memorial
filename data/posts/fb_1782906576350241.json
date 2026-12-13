@@ -1,0 +1,32 @@
+{
+  "dom_index": 15,
+  "posinset": null,
+  "source": "feed",
+  "author": "Michele Sabatella",
+  "author_url": "https://www.facebook.com/michele.sabatella.9",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1782906576350241&set=a.239581424016105",
+  "text": "avanti!\n#Lula",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/867530148_1782906586350240_7973124598211029789_n.jpg?stp=dst-jpg_tt6&cstp=mx529x661&ctp=s529x661&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=8KmmKb34zlEQ7kNvwGllVRk&_nc_oc=AdoxcPV6qqHJJfjyO-jfrZLUaLtPS9DgOcGmltisl1pEc_0qFSmPk7IbpCHZMpXhc_E&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=8r6vrEmrGRBkO3duhWvb_g&_nc_ss=792a8&oh=00_AQMy7W7fAGsWGGBFiX9XlE7bWGwzb6hgD07lmEdKxVeCsg&oe=6AE5696A",
+      "width": 529,
+      "alt": "Potrebbe essere un'immagine raffigurante culturismo e testo",
+      "local_path": "data/media/fb_1782906576350241/01_1e182e5dc3.jpg",
+      "bytes": 42415
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1782906576350241",
+  "collected_at": "2026-10-26T18:50:10.455Z",
+  "relevant": false,
+  "order": 5350,
+  "title": "Michele Sabatella — avanti! #Lula"
+}

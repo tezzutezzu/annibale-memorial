@@ -1,0 +1,32 @@
+{
+  "dom_index": 16,
+  "posinset": null,
+  "source": "feed",
+  "author": "scandiweb",
+  "author_url": "https://www.facebook.com/scandiweb",
+  "time_text": null,
+  "permalink": null,
+  "text": "A Magento development team costs about €6,000 a month. Ari costs €99. See what it can do, live on October 28.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t45.1600-4/859475061_1020725091038577_2459212487184201246_n.jpg?stp=cp0_dst-jpg_fr_q75_sh2.08_spS444_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a6bd0f&_nc_ohc=jklI30SbztoQ7kNvwHCx391&_nc_oc=AdpSyuj-CKLHNCZv9-c0DMEoeBchlZrrifHZyZgYMNX7BKsNHQsstBRWdFPw6Rf_AaQ&_nc_zt=1&_nc_ht=scontent.ffco4-1.fna&_nc_gid=GC7ldeLxNk7zcv87xmtXMQ&_nc_ss=792a8&oh=00_AQORJq70lxETOw60nT1DJZS4IQWKk4y6G-C4_0nGSN5S-w&oe=6AE55D26",
+      "width": 1080,
+      "alt": "60x cheaper than a Magento dev team",
+      "local_path": "data/media/h_c07d2cd1cd31fd3d/01_ce2c09dfca.jpg",
+      "bytes": 91014
+    }
+  ],
+  "is_ad": false,
+  "id": "h_c07d2cd1cd31fd3d",
+  "collected_at": "2026-10-26T18:48:20.830Z",
+  "relevant": false,
+  "order": 5060,
+  "title": "scandiweb — A Magento development team costs about €6,000 a month. Ari costs €99"
+}

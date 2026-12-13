@@ -1,0 +1,32 @@
+{
+  "dom_index": 14,
+  "posinset": null,
+  "source": "feed",
+  "author": null,
+  "author_url": null,
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1646501647490036&set=a.591150919691786",
+  "text": "Trabajar los Lunes es una jodienda, pero se hace más llevadero sabiendo que Lula ha podido con el clan fascista de los Bolsonaro, el imperialismo yanki y el fanatismo evangelista.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/862766963_2579945175778520_2246486761859456728_n.png?stp=dst-jpg_tt6&cstp=mx1500x1500&ctp=s1080x2048&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=s81IR-9GjsIQ7kNvwGHw4Vv&_nc_oc=AdoYreImTF4eqzEsw6fm_IUBbCgErL0_qrW-4yXqpvspvp6aJKsDCoLX2SMpuvHBpGg&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=0VAvt2qrsCWtYIkboTMZYg&_nc_ss=792a8&oh=00_AQP13onzaf2caC3_qNLkA3q9zFTnxC4XqCmcPX6zGGTLHw&oe=6AE58892",
+      "width": 1080,
+      "alt": "Potrebbe essere un contenuto grafico raffigurante testo",
+      "local_path": "data/media/fb_1646501647490036/01_302f319560.png",
+      "bytes": 231112
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1646501647490036",
+  "collected_at": "2026-10-26T18:48:48.342Z",
+  "relevant": false,
+  "order": 5130,
+  "title": "Trabajar los Lunes es una jodienda, pero se hace más llevadero sabiendo que Lula"
+}

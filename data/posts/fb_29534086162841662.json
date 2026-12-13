@@ -1,0 +1,32 @@
+{
+  "dom_index": 14,
+  "posinset": null,
+  "source": "feed",
+  "author": "Marco Gava Gavagnin",
+  "author_url": "https://www.facebook.com/gavagnin.marco",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=29534086162841662&set=a.101061203237548",
+  "text": "Buon giorno #lula #brasil #bolsonaro #hope",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/869847601_946898971532219_6036716312222318696_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s1080x2048&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=UcQYIkSd4csQ7kNvwFaNulF&_nc_oc=Adr3DQfcvuZ9b4v_Z4Rz8WDES7dvvxZZM9thmJM1Hdx6Pes03ZBcOcawR0ajY_eDFpM&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=8iJrs00BHzGyPr8tD2aURg&_nc_ss=792a8&oh=00_AQO_ofIb_dyRzYk3kBZjhNuLBrUq0zDqB_nGK6YCZwTB3A&oe=6AE57C27",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_29534086162841662/01_b6b7cbd723.png",
+      "bytes": 64254
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_29534086162841662",
+  "collected_at": "2026-10-26T18:52:19.248Z",
+  "relevant": false,
+  "order": 5670,
+  "title": "Marco Gava Gavagnin — Buon giorno #lula #brasil #bolsonaro #hope"
+}

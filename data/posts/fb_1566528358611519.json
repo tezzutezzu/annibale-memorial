@@ -1,0 +1,32 @@
+{
+  "dom_index": 17,
+  "posinset": null,
+  "source": "feed",
+  "author": "Anime Bloopers",
+  "author_url": "https://www.facebook.com/animebloopers",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1566528358611519&set=a.523472286250470",
+  "text": "BLEACH JUST INTRODUCED THE NEXT GENERATION, AND THEY’RE ALREADY STEALING EVERYONE’S HEARTS!",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/849559725_1566528361944852_4222826706780871074_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=p4NgONc1hFUQ7kNvwFGoher&_nc_oc=AdqDoBjaa39LBtRDjBniyb_HBmQ8SPX_nUvHR_0FlsK2W2HwX7Lc3aDart7Zg-SVeFc&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=_VhfnZURdjM23D96ZotGMA&_nc_ss=792a8&oh=00_AQNWATHks4Q7AiagZ4E_MN_y5wiUGc3pjs4GFk9eqD8nAQ&oe=6AE57908",
+      "width": 1080,
+      "alt": "Potrebbe essere un disegno raffigurante testo",
+      "local_path": "data/media/fb_1566528358611519/01_b66c30489b.jpg",
+      "bytes": 161570
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1566528358611519",
+  "collected_at": "2026-10-26T18:47:42.318Z",
+  "relevant": false,
+  "order": 5020,
+  "title": "Anime Bloopers — BLEACH JUST INTRODUCED THE NEXT GENERATION, AND THEY’RE ALREADY"
+}

@@ -1,0 +1,32 @@
+{
+  "dom_index": 16,
+  "posinset": null,
+  "source": "feed",
+  "author": "FourthRev",
+  "author_url": "https://www.facebook.com/FourthRevEducation",
+  "time_text": null,
+  "permalink": null,
+  "text": "You don't need a technical background to finish the programme feeling completely ready to do the work of a data scientist.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t45.1600-4/836111665_1157341793528727_436257699018640574_n.jpg?stp=cp0_dst-jpg_fr_q75_sh2.08_spS444_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=4a8800&_nc_ohc=1ZURI_Nw3XEQ7kNvwEC8O1y&_nc_oc=AdqokudMPXhlzWip-RLRBW8fPptyvExuxXLApOMPHwBGX4cYIotrbhSrNtqTXHQ0Wvk&_nc_zt=1&_nc_ht=scontent.ffco4-1.fna&_nc_gid=2Jc5AjwT97W_bdZMU-iMDQ&_nc_ss=792a8&oh=00_AQN8s9F7lrFm6deMBPP_BcVU3qV3Z6BiTAYk2Cm7u6vX3w&oe=6AE5623B",
+      "width": 1080,
+      "alt": "Data Science Career Accelerator",
+      "local_path": "data/media/h_e026ecf747a5199a/01_cffba7a3f8.jpg",
+      "bytes": 115280
+    }
+  ],
+  "is_ad": false,
+  "id": "h_e026ecf747a5199a",
+  "collected_at": "2026-10-26T18:45:37.740Z",
+  "relevant": false,
+  "order": 4630,
+  "title": "FourthRev — You don't need a technical background to finish the programme feelin"
+}

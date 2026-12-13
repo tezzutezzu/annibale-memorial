@@ -1,0 +1,54 @@
+{
+  "dom_index": 15,
+  "posinset": null,
+  "source": "feed",
+  "author": "Miki Gorizia",
+  "author_url": "https://www.facebook.com/mikigorizia",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1662440965891766&set=pcb.1662441022558427",
+  "text": "Grazie a Sintesi Aurea #BIGLove \nBari International Gender festival 5-28 Nov.2026",
+  "shared_text": "Sintesi Aurea | Where a creative studio meets culture & events",
+  "shared_author": "Bari",
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t51.82787-15/867852424_18339855136262655_2037605158793358201_n.jpg?stp=dst-jpg_tt6&cstp=mx1170x1462&ctp=p960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XxIDk4UxaYIQ7kNvwG6y_aT&_nc_oc=AdpKKt3-qyAqSNdyXaq38q3ysMiOMH8lWbSnkpv6VjruMkUdFjB1qC6TeFGpxUmuIsM&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=-qL_rEn-jjgTJNRvvnUg5A&_nc_ss=792a8&oh=00_AQPMMFg9rBjNVuTa4a7gV3RFgro05-nGIprcHE2EdcSqmA&oe=6AE572F8",
+      "width": 523,
+      "alt": "",
+      "local_path": "data/media/fb_1662440965891766/01_1c504c99bd.jpg",
+      "bytes": 87171
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t51.82787-15/869212161_18339855151262655_7353804754859963714_n.jpg?stp=dst-jpg_tt6&cstp=mx1170x1462&ctp=p960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=nNpzaa54_foQ7kNvwFaDfB2&_nc_oc=Adp3ghT4jqqGTT3fBlCG8p17H_X3Vmnocx2TiyK10IOZdA0Recd2Q9L16tO_bScIQHs&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=-qL_rEn-jjgTJNRvvnUg5A&_nc_ss=792a8&oh=00_AQPApumBheQJfr4RzIWrpbML7lCC3emfm3YR-0POM-hDog&oe=6AE586FC",
+      "width": 960,
+      "alt": "",
+      "local_path": "data/media/fb_1662440965891766/02_622cc16271.jpg",
+      "bytes": 89654
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t51.82787-15/865612393_18339855184262655_8548273338239710503_n.jpg?stp=dst-jpg_tt6&cstp=mx1170x1462&ctp=p960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1nj61pm0jGoQ7kNvwFayy-S&_nc_oc=Adqospq3DEEHhzs1Olu45nkR6-YhUwBlyv6YjIo0czyJIOX0MkGVISO0LK_sWUlNFIc&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=-qL_rEn-jjgTJNRvvnUg5A&_nc_ss=792a8&oh=00_AQNhPBV9ae_LLJNLfPGt7oqraARN4bzlOWdAUVbx0AQbxw&oe=6AE58A59",
+      "width": 960,
+      "alt": "",
+      "local_path": "data/media/fb_1662440965891766/03_8d2ccdc130.jpg",
+      "bytes": 141147
+    },
+    {
+      "type": "video",
+      "url": "blob:https://www.facebook.com/aea88acf-d18d-48da-a9fd-99d1e1bc58dc",
+      "poster": "",
+      "duration": 376
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1662440965891766",
+  "collected_at": "2026-10-26T18:53:46.817Z",
+  "relevant": false,
+  "order": 5910,
+  "title": "Miki Gorizia — Grazie a Sintesi Aurea #BIGLove Bari International Gender festiva"
+}

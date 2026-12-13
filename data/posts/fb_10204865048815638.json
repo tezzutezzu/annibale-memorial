@@ -1,0 +1,32 @@
+{
+  "dom_index": 16,
+  "posinset": null,
+  "source": "feed",
+  "author": "Valu Jun Patscot",
+  "author_url": "https://www.facebook.com/valuyeahhhh",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=10204865048815638&set=a.1840271536169",
+  "text": "Sempre",
+  "shared_text": "Siamo le boss di Madonnella.",
+  "shared_author": "Valu Jun Patscot",
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/642756478_10239535410633015_6349492243092811811_n.jpg?stp=dst-jpg_tt6&cstp=mx720x960&ctp=s720x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7094&_nc_ohc=tCRSDGv9hZMQ7kNvwEADvPs&_nc_oc=Ado3n03nfraFVj3OpjPRG3rEFMWrCIvldNAkcO629dAObc1A75daZwWgCSgfcwcxckI&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=NHePNJkT3WY6AYRIHGTgdg&_nc_ss=792a8&oh=00_AQP1GukRVHNtNW3aeC9_A-_D7citNs-4HA8oLdpFByW9NA&oe=6AE56B7D",
+      "width": 720,
+      "alt": "Nessuna descrizione della foto disponibile.",
+      "local_path": "data/media/fb_10204865048815638/01_ae96e9b592.jpg",
+      "bytes": 143948
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10204865048815638",
+  "collected_at": "2026-10-26T18:46:49.695Z",
+  "relevant": false,
+  "order": 4820,
+  "title": "Valu Jun Patscot — Sempre"
+}

@@ -1,0 +1,32 @@
+{
+  "dom_index": 13,
+  "posinset": null,
+  "source": "feed",
+  "author": "Bytebytego",
+  "author_url": "https://www.facebook.com/bytebytego",
+  "time_text": null,
+  "permalink": null,
+  "text": "The #1 newsletter for system design. Join ByteByteGo for FREE today and get weekly breakdowns to level up your engineering skills and ace your next interview.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t15.5256-10/745842466_2506276553145946_6635567714743926326_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1920&ctp=s960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a3ac17&_nc_ohc=fUjPqNcPku8Q7kNvwEGp-Ws&_nc_oc=AdpoEg4lNQvx1sSyx-hPkYnlQd6rRa4g73JlM2rePAZfJ3yEhjLopJVPJSuJdwn_38w&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=drTfVBIkmMmaAw9CUDZKcA&_nc_ss=792a8&oh=00_AQPw_rVSch9scngjB2I8o5MjgmgGhwNPIA3t4U0qyKMLzA&oe=6AE5825B",
+      "width": 540,
+      "alt": "",
+      "local_path": "data/media/h_1e613bdd975b3c1e/01_60dd65ce99.jpg",
+      "bytes": 56270
+    }
+  ],
+  "is_ad": false,
+  "id": "h_1e613bdd975b3c1e",
+  "collected_at": "2026-10-26T18:45:48.835Z",
+  "relevant": false,
+  "order": 4650,
+  "title": "Bytebytego — The #1 newsletter for system design. Join ByteByteGo for FREE today"
+}

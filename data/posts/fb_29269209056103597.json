@@ -1,0 +1,62 @@
+{
+  "dom_index": 15,
+  "posinset": null,
+  "source": "feed",
+  "author": "Jatin N Gohil",
+  "author_url": "https://www.facebook.com/jatin.gohil.980",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=29269209056103597&set=pcb.29269211622770007",
+  "text": "My cartoon featured in \"FENA Mizah\" - Turkey's Premier International Humor Magazine, Issue No. 96, Oct 2026 \nHonored to be among worldwide artists! Thank you Fena Mizah team \n#FenaMizah #InternationalMagazine #CartoonFeature",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/864993635_29269209072770262_4068698267718495289_n.jpg?stp=dst-jpg_tt6&cstp=mx1059x1522&ctp=p843x403&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f727a1&_nc_ohc=og2Q5W6p4moQ7kNvwHY1ilx&_nc_oc=AdqtRf3PTA2Fvz-0tqVXbw10snVyK8Pzr2l_CUUfiKmGwnvpX5t8Y5RIY7UMpVTiAXM&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=8r6vrEmrGRBkO3duhWvb_g&_nc_ss=792a8&oh=00_AQOXwmJpKf7sjyhgPhtImj-6afiKjkilz2JgCjzzNXZdGw&oe=6AE5781C",
+      "width": 843,
+      "alt": "",
+      "local_path": "data/media/fb_29269209056103597/01_03805640b5.jpg",
+      "bytes": 98299
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/858569699_29269209706103532_5218598958073187531_n.jpg?stp=dst-jpg_tt6&cstp=mx1079x1346&ctp=p960x960&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f727a1&_nc_ohc=wDqEOa7qAzYQ7kNvwEbjUbS&_nc_oc=AdonBh988gl_O9ERAtcQ2NnH91RzqgTGVOmLD7jC6rpgJlAyoRV3mc36iugQBQAf_ug&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=8r6vrEmrGRBkO3duhWvb_g&_nc_ss=792a8&oh=00_AQMKWcIzd5znRzQTexzEgIdBpMr3MAxLfh_GXlT6BMXQuw&oe=6AE58BF6",
+      "width": 960,
+      "alt": "",
+      "local_path": "data/media/fb_29269209056103597/02_3f07b88dfc.jpg",
+      "bytes": 217731
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/859303460_29269210196103483_6719021413930824719_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1516&ctp=p843x403&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f727a1&_nc_ohc=9U3xmw5nSDUQ7kNvwHzJ2TG&_nc_oc=AdqNgyQbO02J0OPTUSIWDgAvwJ91Qn7plrdKsb6x-wBh_Of0LaaO2-YztYCdfjlHIp4&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=8r6vrEmrGRBkO3duhWvb_g&_nc_ss=792a8&oh=00_AQM2xZYN7eBjN0r2axXb4FIVWd0Xrfxkok4tZdcBbV4Y0g&oe=6AE57E89",
+      "width": 843,
+      "alt": "",
+      "local_path": "data/media/fb_29269209056103597/03_fc8065401e.jpg",
+      "bytes": 202578
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/864583965_29269210832770086_6243552121839833328_n.jpg?stp=dst-jpg_tt6&cstp=mx1078x1528&ctp=p843x403&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f727a1&_nc_ohc=kCAH70rSHLcQ7kNvwFP0fZT&_nc_oc=Ado5V0jgCiTtK80Wpr_GLQBh9fv2_FSrrOvpI93HG9ysfceFfYroTRrjZzqjQUSSusc&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=8r6vrEmrGRBkO3duhWvb_g&_nc_ss=792a8&oh=00_AQNrH58TBXQUFN7brgR-TvVGMyNBosCm-aZTTzN4iZ6Ufw&oe=6AE5795C",
+      "width": 843,
+      "alt": "",
+      "local_path": "data/media/fb_29269209056103597/04_055bdd574b.jpg",
+      "bytes": 237627
+    },
+    {
+      "type": "video",
+      "url": "blob:https://www.facebook.com/2d2adbdc-3ed5-4ac0-96fa-971614ab302b",
+      "poster": "",
+      "duration": 196
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_29269209056103597",
+  "collected_at": "2026-10-26T18:50:23.895Z",
+  "relevant": false,
+  "order": 5390,
+  "title": "Jatin N Gohil — My cartoon featured in \"FENA Mizah\" - Turkey's Premier Internati"
+}

@@ -1,0 +1,32 @@
+{
+  "dom_index": 6,
+  "posinset": null,
+  "source": "feed",
+  "author": "Open",
+  "author_url": "https://www.facebook.com/Opengiornaleonline",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1422583486739419&set=a.556161113381665",
+  "text": "«Io non sono un lampadario. Sono un cervello, una coscienza, delle convenzioni e una battaglia» dice Fatima Ezzhara El Mansouri in Parlamento agli esponenti del partito islamista marocchino",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/863471618_3654380494727949_6819515502106590518_n.png?stp=dst-jpg_tt6&cstp=mx1600x2000&ctp=s1080x2048&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vddZTBX9j30Q7kNvwGJzinb&_nc_oc=AdokV1SoP7DQln7dTchB2RwQjc67mC-Rzw76sCXE5UzWWzn0PvXD-NLh522HhWmuCE8&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=2OJNZKwfNILYR-Ny53cBMQ&_nc_ss=792a8&oh=00_AQPb5rrZ_VfWb4F8_-v_XyUTNmsMqbkzRdcAcm9b7mryNQ&oe=6AE5719A",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_1422583486739419/01_467f8f1238.png",
+      "bytes": 107260
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1422583486739419",
+  "collected_at": "2026-10-26T18:40:42.886Z",
+  "relevant": false,
+  "order": 3860,
+  "title": "Open — «Io non sono un lampadario. Sono un cervello, una coscienza, delle conven"
+}

@@ -1,0 +1,32 @@
+{
+  "dom_index": 4,
+  "posinset": null,
+  "author": "Ivan Carozzi",
+  "author_url": "https://www.facebook.com/ivan.carozzi",
+  "time_text": "Potrebbe essere un'immagine raffigurante testo",
+  "permalink": "https://www.facebook.com/photo/?fbid=10175820648405707&set=a.10150923505440707",
+  "text": "Segnalo, visto che all’epoca se n’era discusso molto. Abbastanza d’accordo con la tesi espressa nell’articolo. Oggi sul Manifesto.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/858284456_10175820648425707_7978420621617453077_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1891&ctp=s2048x1891&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=TOnlh2dqBR4Q7kNvwF26yJt&_nc_oc=Adov1pBcXIdMVOpwiG3-2-mOZu540x1qTU_FpVnHd3rObUbmfUhqcLpJ8apr3UYp9lA&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=KTqcfnTUT-biiuJExDq0xw&_nc_ss=792a8&oh=00_AQNhCHleKqrA8a4qvqRlGkQFiykt6tBzO9svFRjRX0--1g&oe=6AE3820B",
+      "width": 2048,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_10175820648405707/01_259d735782.jpg",
+      "bytes": 556177
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10175820648405707",
+  "collected_at": "2026-10-25T08:33:21.305Z",
+  "source": "feed",
+  "relevant": false,
+  "order": 1630,
+  "title": "Ivan Carozzi — Segnalo, visto che all’epoca se n’era discusso molto. Abbastanza"
+}

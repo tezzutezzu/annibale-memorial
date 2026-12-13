@@ -1,0 +1,32 @@
+{
+  "dom_index": 16,
+  "posinset": null,
+  "source": "feed",
+  "author": "From Quarks to Quasars",
+  "author_url": "https://www.facebook.com/fromquarktoquasars",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1692132712524654&set=a.1049801296757802",
+  "text": "Thieves have stolen over $150 million in AI equipment this year.\nThat’s according to an October report from supply-chain security company Overhaul, which says thefts involving chips, computing components and data center equipment have increased 34% since 2024.\nThe report also highlights how these thefts happen. Overhaul says deception was involved in 92% of the high-value technology shipment thefts it analyzed.\nCriminals use fake carrier identities, impersonated communications and falsified paperwork to divert shipments that appear to be moving through legitimate freight transactions.\nThe equipment’s value makes each load an attractive target. According to Overhaul, a flagship AI server rack can cost roughly $3 million, putting tens of millions of dollars’ worth of hardware into a single truckload.\nEarlier this year, investigators near Chicago recovered two stolen trailers containing approximately $300,000 in copper wire and $1 million in data center equipment. The trailers had been reported stolen in Alabama and Florida.\nThe losses can extend beyond the missing hardware. Stolen shipments can delay construction, disrupt installation schedules and prevent facilities from coming online as planned.\nThese thefts target equipment moving through the supply chain, often before it reaches a data center.\nLearn more:\n\"AI Infrastructure intel report.\" Overhaul",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/867380698_1387121586837742_3742032438862296167_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fGTs12GlCNsQ7kNvwEUHQCx&_nc_oc=AdrSoaNReXZK4Gg6ksEhdHbIuD_I986DdCR8M9emByKDhVeAQ-kB_LejP9hkE4MjU6E&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=4tQiGFE2orTdG96qkY3RUA&_nc_ss=792a8&oh=00_AQOr-dTBlA0IVrKYI3Cnl2Q_yYUEq_mDk5TQXX8Hef4Y0g&oe=6AE57A75",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_1692132712524654/01_f8435cbd23.png",
+      "bytes": 193365
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1692132712524654",
+  "collected_at": "2026-10-26T18:51:45.099Z",
+  "relevant": false,
+  "order": 5540,
+  "title": "From Quarks to Quasars — Thieves have stolen over $150 million in AI equipment t"
+}

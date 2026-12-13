@@ -1,0 +1,32 @@
+{
+  "dom_index": 12,
+  "posinset": null,
+  "source": "feed",
+  "author": "Gattissimi Club",
+  "author_url": "https://www.facebook.com/groups/1932841636965717/",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=2970847076605383&set=gm.4483040401945815",
+  "text": "",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/860539444_2970846303272127_113731099308705609_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1536x2048&ctp=s1080x2048&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=t9llYs1mi0kQ7kNvwHlZ0b9&_nc_oc=Adrd_RxU7nyylZmeZHWApDXSNuv3ptgmQwfEyQUFHm8taVjWJ5C8PikB8kZ-OEzPc6g&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=UD7CuuMjIGV-2DWJPbWyCQ&_nc_ss=792a8&oh=00_AQO192i-XD89bJQNpxsEJGkIq9DJFKzsUDdNxUzFcir79g&oe=6AE57613",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante gatto ragdoll",
+      "local_path": "data/media/fb_2970847076605383/01_34d12db07b.jpg",
+      "bytes": 106158
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_2970847076605383",
+  "collected_at": "2026-10-26T18:52:03.289Z",
+  "relevant": false,
+  "order": 5590,
+  "title": "Gattissimi Club"
+}

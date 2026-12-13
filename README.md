@@ -171,12 +171,18 @@ assets/page-content.js    ← riempie le pagine con i testi di data/pages/
 assets/home.jpg / .webp   ← la foto del frontespizio
 data/pages/               ← i testi modificabili dal CMS (frontespizio, video,
                             playlist, crediti)
-data/posts.jsonl          ← i testi dei messaggi
-data/media/               ← tutte le foto (una cartella per ricordo)
+data/posts/               ← una scheda per ricordo: testo, autore, foto, ordine
+data/posts.jsonl          ← generato da data/posts/ per il sito e gli strumenti
 data/posts.csv            ← la stessa roba in forma di foglio di calcolo
+data/media/               ← tutte le foto (una cartella per ricordo)
 data/excluded.json        ← i post tolti di proposito (non devono tornare)
-tools/                    ← gli strumenti di raccolta e importazione
+.github/workflows/        ← pubblicazione del sito da GitHub Actions
+tools/                    ← gli strumenti di raccolta, importazione e build
 ```
+
+`data/posts.jsonl`, `data/posts.csv` e `_site/` sono generati: non si
+modificano a mano. Dopo un'importazione o una modifica presa da GitHub si
+rigenerano con `python3 tools/build_posts_store.py`.
 
 La cartella si può copiare dove vuoi (anche su una chiavetta), ma le pagine
 devono restare dentro la cartella insieme a `data/`: se sposti `ricordi.html`
@@ -213,9 +219,19 @@ Quelle pagine leggono gli elenchi da `data/pages/*.json`. Se i file non vengono
 caricati — doppio clic sull'HTML invece che dal server, oppure server spento — gli
 elenchi restano vuoti. Aprire il sito dal server (punto 1) e ricaricare.
 
+**La pagina Ricordi dice «Impossibile caricare data/posts.jsonl».**
+Il file generato manca o è vecchio. Dalla cartella del sito eseguire:
+
+```
+python3 tools/build_posts_store.py
+```
+
+Poi ricaricare. Serve anche dopo aver preso dal CMS una modifica ai ricordi.
+
 **Ho cambiato un testo dal CMS ma il sito mostra ancora quello vecchio.**
-GitHub Pages impiega qualche minuto a ripubblicare dopo il commit. Controllare la
-cronologia del repository su GitHub e ricaricare con <kbd>Cmd</kbd>+<kbd>R</kbd>.
+Con la pubblicazione da GitHub Actions, il sito si aggiorna alla fine del
+workflow (qualche minuto). Controllare la scheda **Actions** del repository; se
+il workflow è fallito, il sito resta alla versione precedente.
 
 **Il testo esce dallo schermo, o la pagina è tutta bianca e senza stile.**
 Manca la connessione a internet. La pagina si apre, ma senza l'impaginazione che
@@ -241,9 +257,10 @@ ricordo, condividilo** nella pagina dei crediti.
    python3 tools/import_thoughts.py ~/Downloads/tally-export.csv
    ```
 
-   Lo script aggiunge i pensieri a `data/posts.jsonl`, scarica le foto in
-   `data/media/` e rigenera `data/posts.csv`. Rilanciare lo stesso file non crea
-   doppioni, e con `--dry-run` si vede cosa succederebbe senza scrivere niente.
+   Lo script aggiunge i pensieri in `data/posts/` (una scheda per ricordo),
+   scarica le foto in `data/media/` e rigenera `data/posts.jsonl` e
+   `data/posts.csv`. Rilanciare lo stesso file non crea doppioni, e con
+   `--dry-run` si vede cosa succederebbe senza scrivere niente.
    L'email non viene mai salvata: resta solo in Tally.
 
 ### Preparare il modulo (una volta sola)
@@ -294,7 +311,8 @@ Si fa in due passi.
    Facebook, un collegamento fresco sostituisce una foto scaduta) e solo quelli
    nuovi vengono aggiunti in fondo. Rilanciare lo stesso file non cambia niente.
    Un messaggio già completo non viene mai riscritto: se correggi a mano una
-   parola in `data/posts.jsonl`, l'importazione la lascia com'è.
+   parola in `data/posts/<file>.json` (o dalla scheda del CMS), l'importazione la
+   lascia com'è.
    Le foto vengono scaricate nella cartella giusta. Se compare il messaggio che
    manca `playwright`, si può importare solo il testo con `--media none`, oppure
    installarlo una volta sola:
@@ -368,12 +386,12 @@ tornano.
 > importare. Per un'anteprima la strada è l'importazione (vedi sopra), non la
 > rimozione.
 
-## 8. Modificare i testi con il CMS
+## 8. Modificare il sito con il CMS
 
-I testi delle pagine si possono modificare dal browser, senza Terminale, con
+I testi e i ricordi si possono modificare dal browser, senza Terminale, con
 [Pages CMS](https://app.pagescms.org). Il CMS non tiene una copia dei contenuti:
 legge e scrive direttamente i file di questa cartella su GitHub. Ogni salvataggio
-è un commit sul ramo `main`; GitHub Pages ripubblica il sito poco dopo.
+è un commit sul ramo `main`.
 
 ### Preparazione (una volta sola)
 
@@ -381,6 +399,13 @@ legge e scrive direttamente i file di questa cartella su GitHub. Ogni salvataggi
 2. Installare l'app di Pages CMS sul repository
    `tezzutezzu/annibale-memorial` (serve un account con permesso di scrittura).
 3. Scegliere il repository: il CMS trova `.pages.yml` e mostra le sezioni.
+4. Nelle impostazioni del repository, in **Settings → Pages → Source**, scegliere
+   **GitHub Actions**. Il file `.github/workflows/pages.yml` costruisce e pubblica
+   il sito a ogni commit.
+5. In **Settings → Actions → General → Workflow permissions**, consentire
+   **Read and write permissions**: dopo un'eliminazione il workflow aggiorna
+   `data/excluded.json` e cancella le foto. Se `main` è protetto, consentire il
+   push del bot oppure usare una pull request.
 
 Per far entrare altre persone serve dare loro accesso al repository su GitHub,
 oppure usare i ruoli di Pages CMS Pro (invito via email).
@@ -396,25 +421,55 @@ oppure usare i ruoli di Pages CMS Pro (invito via email).
 - **Playlist**: introduzione, indirizzo Spotify e brani (titolo, artista, codice
   del brano, durata), nell'ordine in cui compaiono.
 - **Crediti**: titolo e testo.
-- **Ricordi (pagina)**: resta un file HTML e si modifica nell'editor del codice;
-  i ricordi veri e propri stanno in **Ricordi (dati)**.
-- **Ricordi (dati)**: `data/posts.jsonl` (i messaggi e i riferimenti alle foto)
-  e `data/excluded.json` (i ricordi tolti di proposito). `data/posts.csv` non è
-  nel CMS perché è solo una copia ricalcolata dagli strumenti.
+- **Ricordi**: una scheda per ogni memoria, con testo, autore, profilo Facebook,
+  link al post, visibilità e foto. Si possono creare nuove memorie, eliminarle e
+  cambiarne la posizione.
+  - **Posizione** decide l'ordine nella presentazione. Le memorie esistenti
+    usano numeri distanziati di 10 (`0`, `10`, `20`, …): per inserirne una tra
+    due basta un numero intermedio (per esempio `2455`). Le nuove partono da
+    `9999`, cioè in fondo.
+  - Il **Titolo** serve solo all'elenco nel CMS; la presentazione non lo mostra.
+  - Togliere la spunta a **Mostra nella presentazione** nasconde la memoria senza
+    cancellarla.
+  - Eliminare una scheda rimuove la memoria: il workflow aggiunge il suo
+    identificativo a `data/excluded.json` e cancella la cartella delle foto, così
+    reimportando un vecchio dump non torna.
+- **Ricordi (pagina)**: resta il file HTML della presentazione, nell'editor del
+  codice.
+- **Ricordi esclusi**: `data/excluded.json`, l'elenco di ciò che non deve tornare.
 - **Immagini del sito** (`assets/`) e **Foto dei ricordi** (`data/media/`): si
-  possono caricare, sostituire e scaricare.
+  possono caricare, sostituire e scaricare. Caricare una foto non la aggiunge da
+  sola a una memoria: va scelta nella scheda del ricordo.
 
 I testi di frontespizio, video, playlist e crediti stanno in `data/pages/*.json`.
-La pagina li legge con `assets/page-content.js`: la struttura e la grafica
-restano nell'HTML, cambiano solo le parole e gli elenchi. Caricare una foto in
-**Foto dei ricordi** non la aggiunge a un ricordo: il collegamento va aggiunto in
-`data/posts.jsonl`.
+Le memorie stanno in `data/posts/<file>.json`. `data/posts.jsonl` e
+`data/posts.csv` sono generati da questi file: non si modificano a mano.
 
-Non c'è un'anteprima delle pagine dentro il CMS. Dopo aver salvato, aspettare
-qualche minuto e controllare il sito vero; ogni salvataggio resta nella
+### Come viene pubblicata una modifica
+
+1. Il CMS salva uno o più file in `data/posts/` (o `data/pages/`).
+2. GitHub Actions esegue `tools/build_site.py`: rigenera `data/posts.jsonl`,
+   prepara `_site/` e pubblica il sito.
+3. Se è stata eliminata una memoria, il workflow registra anche l'esclusione e
+   cancella le sue foto.
+
+Non c'è un'anteprima delle pagine dentro il CMS. Dopo aver salvato, aspettare la
+fine del workflow e controllare il sito vero; ogni salvataggio resta nella
 cronologia di GitHub e si può annullare da lì.
 
-> Anche il frontespizio, i video, la playlist e i crediti ora leggono i testi da
+### Lavorare in locale
+
+Dopo aver preso dal CMS una modifica ai ricordi, o dopo un'importazione:
+
+```
+python3 tools/build_posts_store.py
+python3 -m http.server 8899
+```
+
+`python3 tools/build_site.py` costruisce la cartella `_site/` esattamente come la
+pubblica GitHub Actions.
+
+> Anche il frontespizio, i video, la playlist e i crediti leggono i testi da
 > `data/pages/`: aperti con un doppio clic sull'HTML (senza server) restano con i
 > testi di riserva, ma video e playlist non si popolano. Aprire sempre il sito
 > dal server, come spiegato al punto 1.

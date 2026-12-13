@@ -1,0 +1,40 @@
+{
+  "dom_index": 16,
+  "posinset": null,
+  "source": "feed",
+  "author": "Franco Liuzzi",
+  "author_url": "https://www.facebook.com/franco.liuzzi",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=10244078723413110&set=pcb.10244078748213730",
+  "text": "Buongiorno. Ho deciso di mettere in vendita la mia auto. E' la Fiat Tipo berlina 1600 che vedete nelle foto che allego. Ha percorso km 120.000 reali, è in ottimo stato, è alimentata diesel, ha radio, aria condizionata, sensori, visore retromarcia, 2 pneumatici nuovi del luglio 2026 e 2 meno recenti ma in buono stato. La valutazione è riservata agli interessati che mi contatteranno in privato",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/860006826_10244078723493112_3948536408338068179_n.jpg?stp=dst-jpg_tt6&cstp=mx1152x2048&ctp=p720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RJGT0vzHBUIQ7kNvwGgqpNJ&_nc_oc=AdoOCkl-5qtwGN-x6WaVq1F8gU_7g6ifzuPCVRMGY1wnHx7sbvH4NBmXMaO4AizEufw&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=invB6dJqyIeg9jYNnbJXhQ&_nc_ss=792a8&oh=00_AQMDFpw0efsV1i6EAxrcRvk7LvVd_DN_-aC7qVbFWWoUKg&oe=6AE575B2",
+      "width": 381,
+      "alt": "",
+      "local_path": "data/media/fb_10244078723413110/01_d73601599c.jpg",
+      "bytes": 155507
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/863598561_10244078733813370_5717392465871588887_n.jpg?stp=dst-jpg_tt6&cstp=mx1152x2048&ctp=p720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4cAOT4O02v4Q7kNvwEJVYUa&_nc_oc=Adr6rrLljqIgqhSw6OCTQMUSlSe7XiTxGfU6PjW_ZRYJUIc9Orz2Ec7FPWRhyRd0v9M&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=invB6dJqyIeg9jYNnbJXhQ&_nc_ss=792a8&oh=00_AQNQDjUybBsWh_Dq8H3WKVNCH7mMcxOMQGPoddiEcqcTMA&oe=6AE58618",
+      "width": 720,
+      "alt": "",
+      "local_path": "data/media/fb_10244078723413110/02_1272cbecf4.jpg",
+      "bytes": 188400
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10244078723413110",
+  "collected_at": "2026-10-26T18:46:04.386Z",
+  "relevant": false,
+  "order": 4700,
+  "title": "Franco Liuzzi — Buongiorno. Ho deciso di mettere in vendita la mia auto. E' la F"
+}

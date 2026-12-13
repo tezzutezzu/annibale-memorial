@@ -1,0 +1,30 @@
+{
+  "dom_index": 11,
+  "posinset": null,
+  "source": "feed",
+  "author": "GitHub Projects",
+  "author_url": "https://www.facebook.com/profile.php?id=61557569443676",
+  "time_text": null,
+  "permalink": null,
+  "text": "JetBrains just shipped ThinkRail, an agentic IDE built around the pi coding agent that learns from how you work. It isolates parallel branches as git worktrees so agents work without touching your main code. Multiple concurrent sessions with live token tracking, connected spec files as ground truth, and direct GitHub PR shipping. Desktop and CLI. This is what happens when the IDE giant stops building for humans and starts building with AI as a first-class teammate.\nGitHub: https://github.com/JetBrains/thinkrail",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "video",
+      "url": "",
+      "poster": "https://scontent.ffco4-1.fna.fbcdn.net/v/t51.71878-10/869243886_1473881807968952_7950346069019704447_n.jpg?stp=dst-jpg_tt6&cstp=mx640x800&ctp=s640x800&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=S_JyMuRCYggQ7kNvwHRWRbH&_nc_oc=AdoDaa_ODcXH7QiuGx7tFZ6qySDB_pvwrJDlEGQCWTUtHseLq-ZEtvLxrvT0OQoS2jA&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=PKijE4O9GSVz2rktKfM2BA&_nc_ss=792a8&oh=00_AQPPuKMj9hoqdblAGaYfJuBrprvaFVgu7gewhLKB1fIZ1Q&oe=6AE57E2D",
+      "duration": 5
+    }
+  ],
+  "is_ad": false,
+  "id": "h_280dbc0d672e76de",
+  "collected_at": "2026-10-26T18:41:14.108Z",
+  "relevant": false,
+  "order": 3960,
+  "title": "GitHub Projects — JetBrains just shipped ThinkRail, an agentic IDE built around"
+}

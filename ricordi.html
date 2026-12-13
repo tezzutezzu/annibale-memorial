@@ -100,14 +100,6 @@
                             <span id="author"></span>
                         </a>
                         <div class="memory-actions">
-                            <button id="share" type="button"
-                                    title="Copia il link a questo ricordo"
-                                    aria-label="Copia il link a questo ricordo">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="butt" stroke-linejoin="miter" stroke-width="2"
-                                          d="M13.828 10.172a4 4 0 015.656 0l1.415 1.414a4 4 0 01-5.657 5.657l-1.414-1.414M10.172 13.828a4 4 0 01-5.657 0l-1.414-1.414a4 4 0 015.657-5.657l1.414 1.414M9 15l6-6" />
-                                </svg>
-                            </button>
                             <a id="permalink" href="#" target="_blank" rel="noopener noreferrer"
                                title="Apri il post originale" aria-label="Apri il post originale">
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -138,8 +130,6 @@
             </div>
         </footer>
     </div>
-
-    <div id="toast" aria-live="polite"><span></span></div>
 
     <div id="thoughts" class="hidden" role="dialog" aria-modal="true"
          aria-labelledby="thoughts-title" aria-describedby="thoughts-note">
@@ -194,8 +184,6 @@
             search: document.getElementById('search'),
             searchWrap: document.getElementById('search-wrap'),
             results: document.getElementById('results'),
-            share: document.getElementById('share'),
-            toast: document.getElementById('toast'),
         };
 
         const state = { posts: [], i: 0, photoIndex: 0 };
@@ -451,44 +439,6 @@
         // An id that no longer exists (or a typo) must not leave the address bar
         // pointing at a slide that isn't on screen.
         window.addEventListener('hashchange', () => { if (!goToHash()) syncHash(); });
-
-        let toastTimer = null;
-        function toast(message) {
-            const bubble = els.toast.firstElementChild;
-            if (!bubble) return;
-            bubble.textContent = message;
-            els.toast.classList.add('is-visible');
-            clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => els.toast.classList.remove('is-visible'), 1900);
-        }
-
-        async function copyCurrentLink() {
-            const url = location.href;
-            try {
-                await navigator.clipboard.writeText(url);
-                toast('Link copiato');
-                return;
-            } catch { /* fall through: older browser or blocked permission */ }
-
-            const area = document.createElement('textarea');
-            area.value = url;
-            area.setAttribute('readonly', '');
-            area.style.position = 'fixed';
-            area.style.opacity = '0';
-            document.body.appendChild(area);
-            area.select();
-            let ok = false;
-            try { ok = document.execCommand('copy'); } catch { ok = false; }
-            area.remove();
-            toast(ok ? 'Link copiato' : 'Copia il link dalla barra degli indirizzi');
-        }
-
-        if (els.share) {
-            els.share.addEventListener('click', (event) => {
-                event.preventDefault();
-                copyCurrentLink();
-            });
-        }
 
         /* =====================================================================
            Search — fuzzy, over the post text (including a share's quoted text)

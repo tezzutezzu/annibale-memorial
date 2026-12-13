@@ -1,0 +1,38 @@
+{
+  "dom_index": 15,
+  "posinset": null,
+  "source": "feed",
+  "author": null,
+  "author_url": null,
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1956645112457221&set=a.915630166558726",
+  "text": "",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/867193474_2201210710796999_5331283857817376033_n.png?stp=dst-jpg_tt6&cstp=mx1440x1440&ctp=s1080x2048&_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Ly96-2ff3EMQ7kNvwFetNZ1&_nc_oc=AdosV5V6-OpVyLPAwoQFNy3IFSt9GD-2c8BsJ6RVkmxWEVOs5UwtLiW51FHtci6QKzA&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=zNts810CTBmUNCLxUSx8Zw&_nc_ss=792a8&oh=00_AQNaLsS9O7cRdPXoV9JsCWv7cyEHeKgvnlwvV81ZzAuOQw&oe=6AE55B4B",
+      "width": 1080,
+      "alt": "Potrebbe essere un disegno raffigurante mappa e testo",
+      "local_path": "data/media/fb_1956645112457221/01_62c6072434.png",
+      "bytes": 179474
+    },
+    {
+      "type": "video",
+      "url": "blob:https://www.facebook.com/fa97f9a0-5a3e-4dec-9877-0e4474b84e76",
+      "poster": "",
+      "duration": 277
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1956645112457221",
+  "collected_at": "2026-10-26T18:49:01.325Z",
+  "relevant": false,
+  "order": 5170,
+  "title": "fb_1956645112457221"
+}

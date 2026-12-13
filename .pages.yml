@@ -5,8 +5,8 @@
 # and GitHub Pages republishes the site a minute or two later.
 #
 # Frontespizio, video, playlist e crediti sono moduli sui file data/pages/*.json;
-# ricordi.html e i dati dei ricordi si aprono nell'editor del codice.
-# Vedi la sezione "Modificare i testi con il CMS" in README.md.
+# i ricordi sono una raccolta di schede in data/posts/; ricordi.html resta HTML.
+# Vedi la sezione "Modificare il sito con il CMS" in README.md.
 
 media:
   - name: site-images
@@ -174,23 +174,96 @@ content:
             label: Testo
             type: text
 
-  - name: memories-data
-    label: Ricordi (dati)
-    description: Il file che la presentazione legge davvero è posts.jsonl. Le foto stanno in «Foto dei ricordi».
-    type: group
-    items:
-      - name: posts
-        label: Messaggi e foto (posts.jsonl)
-        type: file
-        path: data/posts.jsonl
-        format: raw
-        operations: false
-      - name: excluded
-        label: Ricordi esclusi (excluded.json)
-        type: file
-        path: data/excluded.json
-        format: code
-        operations: false
+  - name: memories
+    label: Ricordi
+    description: "Una scheda per ogni ricordo: testo, autore, foto e posizione nell'elenco."
+    type: collection
+    path: data/posts
+    large: true
+    filename: "{primary}.json"
+    operations:
+      create: true
+      rename: false
+      delete: true
+    view:
+      primary: title
+      fields: [order, title, author, relevant]
+      default: { sort: order, order: asc }
+      search: [title, author, text]
+    fields:
+      - name: uuid
+        type: uuid
+        hidden: true
+      - name: order
+        type: number
+        label: Posizione
+        default: 9999
+      - name: title
+        type: string
+        label: Titolo
+        required: true
+        description: "Serve solo all'elenco nel CMS; non compare nella presentazione."
+      - name: author
+        type: string
+        label: Autore
+        required: true
+      - name: author_url
+        type: string
+        label: Profilo Facebook
+      - name: text
+        type: text
+        label: Testo
+      - name: relevant
+        type: boolean
+        label: Mostra nella presentazione
+        default: true
+      - name: permalink
+        type: string
+        label: Link al post originale
+      - name: shared_author
+        type: string
+        label: Autore originale (condivisione)
+      - name: shared_text
+        type: text
+        label: Testo originale (condivisione)
+      - name: media
+        type: object
+        label: Foto
+        list: true
+        fields:
+          - name: local_path
+            type: image
+            label: File
+            options:
+              media: memory-photos
+          - name: alt
+            type: string
+            label: Descrizione
+          - name: type
+            type: select
+            label: Tipo
+            default: image
+            options:
+              values: [image, video]
+          - name: url
+            type: string
+            hidden: true
+          - name: poster
+            type: string
+            hidden: true
+          - name: width
+            type: number
+            hidden: true
+          - name: bytes
+            type: number
+            hidden: true
+
+  - name: excluded
+    label: Ricordi esclusi (excluded.json)
+    type: file
+    path: data/excluded.json
+    format: code
+    operations: false
 
 settings:
   content:

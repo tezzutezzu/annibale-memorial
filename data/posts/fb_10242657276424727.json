@@ -1,0 +1,38 @@
+{
+  "dom_index": 2,
+  "posinset": null,
+  "source": "search",
+  "author": "Maria Grazia Tarantino",
+  "author_url": "https://www.facebook.com/maria.g.tarantino.7",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=10242657276424727&set=a.4364198779791",
+  "text": "Ciao Annibale bellissimo , sono certa che farai innamorare chiunque anche lassù",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.fbri1-1.fna.fbcdn.net/v/t39.30808-6/858404070_10242657276464728_8898762636259422637_n.jpg?stp=dst-jpg_tt6&cstp=mx612x1230&ctp=s612x1230&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=VYDYzBha2iAQ7kNvwGkhlvZ&_nc_oc=Adqvpf-gXmWM65e72wunwz273nZ2SrlSJFocd99qvuFW-O9jddVXwuNFNycm12IYD2k&_nc_zt=23&_nc_ht=scontent.fbri1-1.fna&_nc_gid=8eCtXzcOse8LLm2yWjz0Qw&_nc_ss=792a8&oh=00_AQMvo-YahbkGSAYrY7jMQr6DeLoH4U5afKYMaIg8X2cuLA&oe=6AE4F69F",
+      "width": 612,
+      "alt": "Potrebbe essere un'immagine raffigurante una o più persone, barba e persone che sorridono",
+      "local_path": "data/media/fb_10242657276424727/01_45c8b8fc99.jpg",
+      "bytes": 54144
+    },
+    {
+      "type": "video",
+      "url": "blob:https://www.facebook.com/d0dd1bef-1ae0-4624-8206-678c7e57a310",
+      "poster": "",
+      "duration": 358
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10242657276424727",
+  "collected_at": "2026-10-26T08:31:10.644Z",
+  "relevant": true,
+  "order": 3260,
+  "title": "Maria Grazia Tarantino — Ciao Annibale bellissimo , sono certa che farai innamor"
+}

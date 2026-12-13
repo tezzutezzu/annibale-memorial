@@ -1,0 +1,40 @@
+{
+  "dom_index": 13,
+  "posinset": null,
+  "source": "feed",
+  "author": "Alessandro Segalini",
+  "author_url": "https://www.facebook.com/segalini",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=10166036814994289&set=pcb.10166036820804289",
+  "text": "Long shadows mile walk.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/862741247_10166036821219289_2812972080373808544_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=p960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ioQZovWOX2EQ7kNvwGsfHpa&_nc_oc=AdoZA2asXlIcaphLn_wWNvU-I134Iy3CnQMRSAcQpeQ3LA8RDzpXHmfsqPgxXLxTMUU&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=NS-ucpqmk9GKPWVdpVdjpQ&_nc_ss=792a8&oh=00_AQMxlihQUaEe7FH5NEmIOLAYYJ9xRf9Y2KoVQYbJy8Q7mA&oe=6AE58387",
+      "width": 1280,
+      "alt": "",
+      "local_path": "data/media/fb_10166036814994289/01_d730c9e3e9.jpg",
+      "bytes": 438828
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/864445388_10166036821189289_5427893754868454687_n.jpg?stp=dst-jpg_tt6&cstp=mx1170x1806&ctp=p843x403&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=WaPHXM2joAoQ7kNvwHKmf81&_nc_oc=AdqaS2yEDq2dLddoGfk_lgGazn8jgHEyipC9nZHK7C7H_ZC0hdXFiCzjj6_Qy8U3Ado&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=NS-ucpqmk9GKPWVdpVdjpQ&_nc_ss=792a8&oh=00_AQNF9J0HcrsyZBP_PDUgaj5MJiHvpYVnJ52SqqS6sedrTg&oe=6AE5824E",
+      "width": 843,
+      "alt": "",
+      "local_path": "data/media/fb_10166036814994289/02_4b40064074.jpg",
+      "bytes": 87657
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10166036814994289",
+  "collected_at": "2026-10-26T18:53:01.677Z",
+  "relevant": false,
+  "order": 5760,
+  "title": "Alessandro Segalini — Long shadows mile walk."
+}

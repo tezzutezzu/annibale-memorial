@@ -124,7 +124,7 @@ def collect(rows: list[dict], only_visible: bool) -> list[dict]:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Find the rows that should be read before showing.")
-    ap.add_argument("--jsonl", type=Path, default=fbs.JSONL_PATH, help="store to read")
+    ap.add_argument("--posts-dir", type=Path, default=fbs.POSTS_DIR, help="per-memory files to read")
     ap.add_argument("--all", action="store_true", help="include rows already hidden by relevant:false")
     ap.add_argument("--csv", type=Path, default=None, help="write the full review sheet here")
     ap.add_argument("--ids", action="store_true", help="print only the ids a rule flags")
@@ -135,8 +135,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--limit", type=int, default=0, help="show at most N rows (0 = all)")
     args = ap.parse_args(argv)
 
-    store = args.jsonl.expanduser()
-    rows = fbs.load_rows(store)
+    store = args.posts_dir.expanduser()
+    rows = fbs.load_post_files(store)
     entries = collect(rows, only_visible=not args.all)
     flagged = [e for e in entries if e["rule"]]
     reading = [e for e in entries if not e["rule"]]
@@ -171,7 +171,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"\nrows {args.offset + 1}-{args.offset + len(batch)} of {len(reading)} to read")
         return 0
 
-    print(f"store     : {store}  ({len(rows)} rows)")
+    print(f"posts     : {store}  ({len(rows)} files)")
     print(f"shown     : {len(entries)} ({'all rows' if args.all else 'relevant is not false'})")
     print(f"by rule   : " + ", ".join(
         f"{name}={sum(1 for e in flagged if e['rule'] == name)}"

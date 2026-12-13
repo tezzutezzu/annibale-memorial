@@ -3,8 +3,9 @@
 
 The console snippet collects posts inside your logged-in tab but cannot write
 image files (Chrome blocks bulk automatic downloads). This importer merges the
-dump into data/posts.jsonl and then reuses the tested downloader to fetch the
-images while the signed CDN URLs are still fresh.
+dump into the per-memory files under data/posts/, regenerates data/posts.jsonl
+and data/posts.csv, and then reuses the tested downloader to fetch the images
+while the signed CDN URLs are still fresh.
 
 Importing is a merge, not an append: a post seen again is reconciled with the
 row already in the store (a full message replaces Facebook's "Altro..." preview,
@@ -72,7 +73,7 @@ def normalise(posts: list[dict]) -> list[dict]:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(
-        description="Merge DevTools-console dumps into posts.jsonl."
+        description="Merge DevTools-console dumps into the per-memory store."
     )
     ap.add_argument(
         "dump",
@@ -81,10 +82,22 @@ def main(argv: list[str] | None = None) -> int:
         help="JSON file(s) downloaded by fbScrape.saveJSON()",
     )
     ap.add_argument(
+        "--posts-dir",
+        type=Path,
+        default=fbs.POSTS_DIR,
+        help=f"per-memory files (default: {fbs.POSTS_DIR})",
+    )
+    ap.add_argument(
         "--jsonl",
         type=Path,
         default=fbs.JSONL_PATH,
-        help=f"target store (default: {fbs.JSONL_PATH})",
+        help=f"generated JSONL for local use (default: {fbs.JSONL_PATH})",
+    )
+    ap.add_argument(
+        "--csv",
+        type=Path,
+        default=None,
+        help="generated CSV (default: next to the JSONL)",
     )
     ap.add_argument(
         "--media",
@@ -96,18 +109,20 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--max-media-mb", type=int, default=50, help="skip individual files larger than this")
     args = ap.parse_args(argv)
 
-    target: Path = args.jsonl.expanduser()
+    posts_dir: Path = args.posts_dir.expanduser()
+    jsonl_path: Path = args.jsonl.expanduser()
+    csv_path: Path = (args.csv or jsonl_path.with_suffix(".csv")).expanduser()
 
     rows: list[dict] = []
     for dump in args.dump:
         rows.extend(normalise(load_dump(dump.expanduser())))
 
-    existing = fbs.load_rows(target)
+    existing = fbs.load_post_files(posts_dir)
     excluded = fbs.load_exclusions()
     report = fbs.merge_posts(existing, rows, excluded)
 
     print(f"dump      : {len(args.dump)} file(s), {len(rows)} posts")
-    print(f"in store  : {len(existing) - report['appended']} rows before")
+    print(f"in store  : {len(existing) - report['appended']} posts before")
     if report["skipped"]:
         print(f"skipped   : {report['skipped']} posts removed on purpose (data/excluded.json)")
     if report["duplicates"]:
@@ -123,10 +138,10 @@ def main(argv: list[str] | None = None) -> int:
     if report["renamed"]:
         print(f"  renamed : {report['renamed']} of them share a photo with another author, given their own id")
 
-    written = fbs.write_jsonl(target, existing)
-    csv_path = target.with_suffix(".csv")
-    fbs.export_csv(target, csv_path)
-    print(f"jsonl     : {target}  ({written} rows)")
+    fbs.write_post_files(existing, posts_dir)
+    written = fbs.rebuild_store(existing, jsonl_path, csv_path, posts_dir=posts_dir)
+    print(f"posts     : {posts_dir}  ({len(existing)} files)")
+    print(f"jsonl     : {jsonl_path}  ({written} rows)")
     print(f"csv       : {csv_path}")
 
     if args.media == "none":
@@ -148,7 +163,7 @@ def main(argv: list[str] | None = None) -> int:
             extra_http_headers={"Referer": "https://www.facebook.com/"}
         )
         try:
-            fbs.backfill_media(http, args, target)  # type: ignore[arg-type]
+            fbs.backfill_media(http, args, posts_dir, jsonl_path, csv_path)  # type: ignore[arg-type]
         finally:
             http.dispose()
 

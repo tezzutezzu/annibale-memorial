@@ -1,0 +1,46 @@
+{
+  "dom_index": 6,
+  "posinset": null,
+  "author": "Stefano Simoncini",
+  "author_url": "https://www.facebook.com/stefano.simoncini.94",
+  "time_text": "Potrebbe essere un'immagine raffigurante una o più persone",
+  "permalink": "https://www.facebook.com/photo/?fbid=3694083807416885&set=pcb.3694083887416877",
+  "text": "Da che parte stai?",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/858646938_3694083810750218_2265779198766163116_n.jpg?stp=dst-jpg_tt6&cstp=mx421x728&ctp=s421x728&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=NODZdWEfRJcQ7kNvwEySQu-&_nc_oc=AdptPpS2N0N5oMPaS7tgn6VKX4t0oTTRYLtPZWg0z1YhWvmDivYufYuN0dsKtrNxams&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=yK0Qp6H-4bCXHs2gRc8snA&_nc_ss=792a8&oh=00_AQNpP4yTC6aUiMA7-CAl1-1YqM97dRoSbiUun1M4K-T9aw&oe=6AE37623",
+      "width": 421,
+      "alt": "",
+      "local_path": "data/media/fb_3694083807416885/01_c39a8ff88a.jpg",
+      "bytes": 26654
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/857372810_3694083850750214_2275242132226088696_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x683&ctp=s1000x683&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=TaVlmh7cjQwQ7kNvwGGUqwf&_nc_oc=Adojjlp4brL8wPoPCtGhKrp1UjGeKdJk9Vr2UzpcZzQ-Jqt9H3Y1cMT-18ohNRkg2nk&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=yK0Qp6H-4bCXHs2gRc8snA&_nc_ss=792a8&oh=00_AQMTj6gETUHJ5KKEbYKSTR4E2Bl1q2mETfqWmN70EM8OJw&oe=6AE3A4C9",
+      "width": 1000,
+      "alt": "",
+      "local_path": "data/media/fb_3694083807416885/02_1f6121a447.jpg",
+      "bytes": 99933
+    },
+    {
+      "type": "video",
+      "url": "blob:https://www.facebook.com/26c554e0-2894-4e90-99cf-6742c20d87b1",
+      "poster": "",
+      "duration": 79
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_3694083807416885",
+  "collected_at": "2026-10-25T08:36:27.626Z",
+  "source": "feed",
+  "relevant": false,
+  "order": 3060,
+  "title": "Stefano Simoncini — Da che parte stai?"
+}

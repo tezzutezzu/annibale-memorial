@@ -830,7 +830,6 @@ main:focus-visible {
     gap: 8px;
 }
 
-#share,
 #permalink {
     display: inline-flex;
     align-items: center;
@@ -844,13 +843,11 @@ main:focus-visible {
     cursor: pointer;
 }
 
-#share:hover,
 #permalink:hover {
     background: var(--ink);
     color: #fff;
 }
 
-#share svg,
 #permalink svg {
     width: 15px;
     height: 15px;
@@ -1308,27 +1305,8 @@ main:focus-visible {
 }
 
 /* =========================================================================
-   Toast e modulo "Lascia un pensiero"
+   Modulo "Lascia un pensiero"
    ========================================================================= */
-
-#toast {
-    position: fixed;
-    inset: auto 0 4rem;
-    z-index: 60;
-    display: flex;
-    justify-content: center;
-    pointer-events: none;
-    opacity: 0;
-    transition: opacity 200ms ease;
-}
-
-#toast span {
-    padding: 0.4rem 0.7rem;
-    background: var(--ink);
-    color: #fff;
-    font-family: "Space Mono", monospace;
-    font-size: 0.7rem;
-}
 
 #thoughts {
     position: fixed;
@@ -1507,7 +1485,6 @@ main:focus-visible {
         background-image: none;
     }
 
-    #toast,
     #thoughts,
     .memory-footer {
         display: none !important;

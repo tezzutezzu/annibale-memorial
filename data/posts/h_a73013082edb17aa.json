@@ -1,0 +1,32 @@
+{
+  "dom_index": 20,
+  "posinset": null,
+  "source": "feed",
+  "author": "Tern Setups",
+  "author_url": "https://www.facebook.com/ternsetups",
+  "time_text": null,
+  "permalink": null,
+  "text": "Smetti di cercare di lavorare con un solo schermo",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t15.13418-10/703824215_1242682647741096_5517776920603311993_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1920&ctp=s960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aaa768&_nc_ohc=y-GzARvXxnUQ7kNvwGQPzQR&_nc_oc=Adrq6iHvF-rBkBban5FgNP25xc3D2ncJ4KgN7OJAYVHkizsJtOT6KYL7WiSNDCNjRlE&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=wbCnDxnOG3SlWqtFkQRTcA&_nc_ss=792a8&oh=00_AQO_JSOjhTnp1xdpdIRJ2_E5xPJPQKWCDmS-pv_aE5HuZQ&oe=6AE5809A",
+      "width": 540,
+      "alt": "",
+      "local_path": "data/media/h_a73013082edb17aa/01_f5164b00d8.jpg",
+      "bytes": 56706
+    }
+  ],
+  "is_ad": false,
+  "id": "h_a73013082edb17aa",
+  "collected_at": "2026-10-26T18:47:03.879Z",
+  "relevant": false,
+  "order": 4860,
+  "title": "Tern Setups — Smetti di cercare di lavorare con un solo schermo"
+}

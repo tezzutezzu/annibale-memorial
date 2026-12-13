@@ -1,0 +1,32 @@
+{
+  "dom_index": 66,
+  "posinset": null,
+  "source": "search",
+  "author": "Paolo Venturi",
+  "author_url": "https://www.facebook.com/paolo.venturi.165",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=2499003973631606&set=a.226011910930835",
+  "text": "",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent-fco2-1.xx.fbcdn.net/v/t39.30808-6/914925161_3248277772037552_7745338095618897417_n.avif?stp=cp6_dst-jpg_tt6&cstp=mx2048x1335&ctp=s2048x1335&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=juV39FeqO7YQ7kNvwGZso6x&_nc_oc=AdrGzDBnZiIvEwU54gg6jchLfsei81xsDWm-QPstUJi5oaDFaL8j-XvF3IdoUPTuAhE-9HOmUOd_SzNFheJO361O&_nc_zt=23&_nc_ht=scontent-fco2-1.xx&_nc_gid=AKL6S8mE2DAPen_OLexsmw&_nc_ss=7b3a8&oh=00_AQW0X5oBn-GfyrcZLZsZu1igdRbGvX5uwrdAeJBIDgXFLA&oe=6B24A4A6",
+      "width": 2048,
+      "alt": "Nessuna descrizione della foto disponibile.",
+      "local_path": "data/media/fb_2499003973631606/01_e31688e2a5.avif",
+      "bytes": 200828
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_2499003973631606",
+  "collected_at": "2026-12-13T16:57:38.640Z",
+  "order": 6460,
+  "title": "Paolo Venturi",
+  "relevant": true
+}

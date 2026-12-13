@@ -1,0 +1,38 @@
+{
+  "dom_index": 15,
+  "posinset": null,
+  "source": "feed",
+  "author": "Daniele Guadalupi",
+  "author_url": "https://www.facebook.com/daniele.guadalupi.7",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=29405614695713478&set=a.234256739942661",
+  "text": "\"Orgonicorgasmic\" \n#sketchbookdrawing #sketching #automaticdrawing #psychedelicartwork",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t51.82787-15/866979806_18188863939416396_9066935548815725052_n.webp?stp=dst-jpg_tt6&cstp=mx1080x1439&ctp=s1080x1439&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=UQcQEx8-wuwQ7kNvwHjBJBK&_nc_oc=AdrG7WKvo8MTTfS88UmXbeYrijW4iy1riZ6-fUCS838vJYW1Qws3nUhPdIs_jGKhKkM&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=nd3lArIsjXGCmIUtWkQULA&_nc_ss=792a8&oh=00_AQM9Lqs_6vdmdSyCiMcDbADpPf8Bc2lViLZkFbbjoVYQBg&oe=6AE570F4",
+      "width": 1080,
+      "alt": "Potrebbe essere un disegno",
+      "local_path": "data/media/fb_29405614695713478/01_8559f9878f.webp",
+      "bytes": 277501
+    },
+    {
+      "type": "video",
+      "url": "blob:https://www.facebook.com/3085c45f-b676-4ae0-ad68-4136427d4090",
+      "poster": "",
+      "duration": 608
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_29405614695713478",
+  "collected_at": "2026-10-26T18:45:37.740Z",
+  "relevant": false,
+  "order": 4620,
+  "title": "Daniele Guadalupi — \"Orgonicorgasmic\" #sketchbookdrawing #sketching #automaticdr"
+}

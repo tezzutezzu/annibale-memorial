@@ -1,0 +1,32 @@
+{
+  "dom_index": 20,
+  "posinset": null,
+  "source": "feed",
+  "author": "Reuters",
+  "author_url": "https://www.facebook.com/Reuters",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1713755253948533&set=a.389433423047396",
+  "text": "Anthropic's IPO: A close look at AI frontrunner's rapid growth, spiraling costs\nClick the link in the comments below",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/861563129_2137201413600352_2093120432243955791_n.png?stp=dst-jpg_tt6&cstp=mx1200x800&ctp=s1200x800&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rRLrhatg0RUQ7kNvwHaBwrj&_nc_oc=AdpvS8-ojA8HJ9CRVPAT6WReQy3QyCtMWwBNSTGSw30GKf5gcP8zhpOeLZisrfrn9o4&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=vf_A6cATvOWXGbKihGAL3w&_nc_ss=792a8&oh=00_AQPIY781qNt8zhfJ_1eRCdCpjy7DtOw_oCyy1JKKXISDAg&oe=6AE561A1",
+      "width": 1200,
+      "alt": "Anthropic's IPO: A close look at AI frontrunner's rapid growth, spiraling costs",
+      "local_path": "data/media/fb_1713755253948533/01_53a4b73341.png",
+      "bytes": 84680
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1713755253948533",
+  "collected_at": "2026-10-26T18:47:33.115Z",
+  "relevant": false,
+  "order": 4980,
+  "title": "Reuters — Anthropic's IPO: A close look at AI frontrunner's rapid growth, spiral"
+}

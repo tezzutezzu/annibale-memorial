@@ -1,0 +1,62 @@
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write        # cleanup commit for memories deleted in the CMS
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # cleanup needs the previous commit
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Persist CMS deletions
+        run: python3 tools/cleanup_deleted_posts.py --before "${{ github.event.before }}"
+
+      - name: Build site and generated store
+        run: python3 tools/build_site.py
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Commit deletion cleanup
+        continue-on-error: true
+        run: |
+          git config user.name "pages-cms-bot"
+          git config user.email "pages-cms-bot@users.noreply.github.com"
+          git add data/excluded.json
+          git add -A data/media
+          if git diff --cached --quiet; then
+            echo "no cleanup changes"
+            exit 0
+          fi
+          git commit -m "Clean up memories deleted in the CMS"
+          git push
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

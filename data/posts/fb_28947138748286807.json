@@ -1,0 +1,38 @@
+{
+  "dom_index": 13,
+  "posinset": null,
+  "source": "feed",
+  "author": "amanti dei gatti calico",
+  "author_url": "https://www.facebook.com/groups/154396725162431/",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=28947138748286807&set=gm.2157459158189501",
+  "text": "Catfoto del giorno : le belle statuine— a Torino, Piemonte.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/863451107_28947137024953646_5345475931187112960_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s1080x2048&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=KwyD_dpufEgQ7kNvwGKmVdw&_nc_oc=Adr9Yy4i4l6W7bZel3B-lkJtalKcO8xewG4yWpPSCh2bXNoJq600RVzfNCh3tOl-CoA&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=UD7CuuMjIGV-2DWJPbWyCQ&_nc_ss=792a8&oh=00_AQMmLHsSYUxNky2wgf9gG6syo_CjEvrT3SEEA-vbYWxGjQ&oe=6AE55C01",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante gatto ragdoll",
+      "local_path": "data/media/fb_28947138748286807/01_91792023a3.jpg",
+      "bytes": 104230
+    },
+    {
+      "type": "video",
+      "url": "blob:https://www.facebook.com/396d7db4-9cb3-4bc1-8c1c-be4da4046838",
+      "poster": "",
+      "duration": 220
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_28947138748286807",
+  "collected_at": "2026-10-26T18:52:06.178Z",
+  "relevant": false,
+  "order": 5600,
+  "title": "amanti dei gatti calico — Catfoto del giorno : le belle statuine— a Torino, Piem"
+}

@@ -1,0 +1,32 @@
+{
+  "dom_index": 11,
+  "posinset": null,
+  "source": "feed",
+  "author": "Fortune",
+  "author_url": "https://www.facebook.com/FortuneMagazine",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1470896814900728&set=a.421190886537998",
+  "text": ": https://bit.ly/3UeOIgA\nThere isn’t an endless stream of revenue for AI as early adopters once thought. The gap between what’s being spent on the AI buildout and the revenue projected to come back is turning into a multitrillion-dollar chasm",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/862725776_1433932954807103_115528748190914535_n.png?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s1080x2048&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MrywcHzDopEQ7kNvwHWT0I0&_nc_oc=AdqexSmEG2r-ClHYsX8c2IeWq0LMgtMTuKsu_OjDfWcbGCvuoKOtymySJzOMwQQTjv8&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=kmqSIBtabWy4hdp9y8gYlw&_nc_ss=792a8&oh=00_AQPCo-TGikGHWiZRx_8qm-ZYH_LVL40lZ_-QNWxlkvd7Vw&oe=6AE55D0D",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante dirigibile e testo",
+      "local_path": "data/media/fb_1470896814900728/01_29b6957241.png",
+      "bytes": 184109
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1470896814900728",
+  "collected_at": "2026-10-26T18:41:05.297Z",
+  "relevant": false,
+  "order": 3940,
+  "title": "Fortune — : https://bit.ly/3UeOIgA There isn’t an endless stream of revenue for"
+}

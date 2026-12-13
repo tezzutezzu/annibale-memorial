@@ -1,0 +1,32 @@
+{
+  "dom_index": 22,
+  "posinset": null,
+  "source": "feed",
+  "author": "Bloomberg",
+  "author_url": "https://www.facebook.com/bloombergbusiness",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1540595184593236&set=a.144616520857783",
+  "text": "Despite the significant investments ploughed into artificial intelligence it has provided “zero payoff” to corporate America outside of technology, according to Apollo Global Management's Chief Economist Torsten Slok \nRead more in the comments",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/866584637_1341725237916069_1542961227035790575_n.png?stp=dst-jpg_tt6&cstp=mx1200x800&ctp=s1200x800&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VPRKVyVoMh0Q7kNvwGmjPwD&_nc_oc=AdpkKUMfW_IX17MWiKf7EBRiwYbyo_AoIixZr7mmyHAL4-ZB1mdU5zeuvov1A_wRXZo&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=wbCnDxnOG3SlWqtFkQRTcA&_nc_ss=792a8&oh=00_AQOzf3ojpRHmqOLgIQTtj4CEap_DNmv7IbwZCakeZfOUsw&oe=6AE57CF5",
+      "width": 1200,
+      "alt": "Apollo’s Slok Says AI Has Delivered Zero Payoff Outside of Tech",
+      "local_path": "data/media/fb_1540595184593236/01_f025c36c1f.png",
+      "bytes": 78680
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1540595184593236",
+  "collected_at": "2026-10-26T18:47:03.880Z",
+  "relevant": false,
+  "order": 4880,
+  "title": "Bloomberg — Despite the significant investments ploughed into artificial intelli"
+}

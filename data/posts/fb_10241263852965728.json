@@ -1,0 +1,32 @@
+{
+  "dom_index": 7,
+  "posinset": null,
+  "source": "search",
+  "author": "Isa Lorusso",
+  "author_url": "https://www.facebook.com/isa.lorusso1",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=10241263852965728&set=a.1027907430309",
+  "text": "Annibale, tesoro mio. Mi tremano le gambe.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.fbri1-1.fna.fbcdn.net/v/t39.30808-6/856573830_10241263853085731_7341353325104249054_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s2048x1536&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Clkw-faa7MUQ7kNvwHltbXO&_nc_oc=Adpcq04ogbFfypmCrgYa0m6MqAZdyZ6V-Y7Iyzy2LRhvcfN85TszIUQiz1tDEjwjc-c&_nc_zt=23&_nc_ht=scontent.fbri1-1.fna&_nc_gid=JCF2SW-1WJgHggjTNXZGvg&_nc_ss=792a8&oh=00_AQP1-jK--Y8lC9ROgSVPMJP_VTPb-f7xs30rebnun2Remg&oe=6AE4EFB1",
+      "width": 2048,
+      "alt": "Potrebbe essere un'immagine in bianco e nero raffigurante una o più persone, barba, folla e testo",
+      "local_path": "data/media/fb_10241263852965728/01_c39a662bbd.jpg",
+      "bytes": 129662
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10241263852965728",
+  "collected_at": "2026-10-26T08:31:10.644Z",
+  "relevant": true,
+  "order": 3250,
+  "title": "Isa Lorusso — Annibale, tesoro mio. Mi tremano le gambe."
+}

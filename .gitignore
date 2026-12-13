@@ -5,3 +5,10 @@ __pycache__/
 
 # transient
 data/*.tmp
+
+# built site artifact (GitHub Actions)
+_site/
+
+# generated from data/posts/*.json; kept tracked until Pages switches to Actions
+data/posts.jsonl
+data/posts.csv

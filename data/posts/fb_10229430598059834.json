@@ -1,0 +1,32 @@
+{
+  "dom_index": 70,
+  "posinset": null,
+  "source": "search",
+  "author": "Roberto Covolo",
+  "author_url": "https://www.facebook.com/roberto.covolo",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=10229430598059834&set=a.10208680731366135",
+  "text": "Lo sposo e me.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent-fco2-1.xx.fbcdn.net/v/t39.30808-6/927573246_10246929650165200_9114654098048298236_n.avif?stp=dst-jpg_tt6&cstp=mx1440x812&ctp=s1440x812&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=4_IhiWdOxAsQ7kNvwGRcc1V&_nc_oc=AdpKBJEYp3xBOSc79uQ1aJC2BkWhuBe2naJgHSVs3CFa_ZD7eQh-WeZyF0-d4zGB58ZS0ZLi0IFWURf76xpTZNI_&_nc_zt=23&_nc_ht=scontent-fco2-1.xx&_nc_gid=UM38zZ97KsD_b2aOhS6RtA&_nc_ss=7b3a8&oh=00_AQXRZQXrJxY__Etdyw5e5_DcIQfJdmvAG06ZAoHWiJW3Jw&oe=6B24A630",
+      "width": 1440,
+      "alt": "Nessuna descrizione della foto disponibile.",
+      "local_path": "data/media/fb_10229430598059834/01_1d4f1aed49.avif",
+      "bytes": 93752
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10229430598059834",
+  "collected_at": "2026-12-13T16:57:57.181Z",
+  "order": 6520,
+  "title": "Roberto Covolo — Lo sposo e me.",
+  "relevant": true
+}

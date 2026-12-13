@@ -1,0 +1,48 @@
+{
+  "dom_index": 17,
+  "posinset": null,
+  "source": "feed",
+  "author": "Il Club dei Gatti Neri",
+  "author_url": "https://www.facebook.com/groups/334034627632650/",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=3797892147018847&set=pcb.1895761838126580",
+  "text": "Diesel",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/865483893_3797892510352144_4153637574314532309_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1600&ctp=p960x960&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=YiUEF9qxHLcQ7kNvwEf8WGa&_nc_oc=Adpd0Pr1JKcMlndyZgN2swNjVDh7A_EkHNcjBlPBH4rPmgT_BK8W3G7cNDrAmYZinLs&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=x70hkGLWeAkrP1YljmUvIQ&_nc_ss=792a8&oh=00_AQO2aOUpUEPVe_6c9TqqjsTORxyZixypnB6wiUdCRPDo2A&oe=6AE5720C",
+      "width": 960,
+      "alt": "",
+      "local_path": "data/media/fb_3797892147018847/01_2e3026075c.jpg",
+      "bytes": 116367
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/864284447_3797892517018810_745998772338450603_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1600&ctp=p960x960&_nc_cat=1&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=k0KPMuTHfFgQ7kNvwF0gf71&_nc_oc=AdrwN_cxp7ObMOWq8-3-WHj8WAsMrgPoTc2mHzBLEsI1McqvQUkWhnN_0L2p6aVq5Vs&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=x70hkGLWeAkrP1YljmUvIQ&_nc_ss=792a8&oh=00_AQOHxgl8iogH1NbmDr_-bH2u4fop0RNbX7dSrvrBES2Lbg&oe=6AE556B9",
+      "width": 960,
+      "alt": "",
+      "local_path": "data/media/fb_3797892147018847/02_67a9d1c060.jpg",
+      "bytes": 120787
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/864308686_3797892583685470_6418634177475837050_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1600&ctp=p960x960&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=orPM9E_zng0Q7kNvwEkJ0Jx&_nc_oc=AdpMA5zrlmFIpycXrWPn09AnoVwER3lNs4Qq9Ns7SHKqU3MrlthA5m_maRcJNpcYkd8&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=x70hkGLWeAkrP1YljmUvIQ&_nc_ss=792a8&oh=00_AQOFH8EVSmxnWv0XSZ-VczjRXGmN8HIJSFfs7f6AYDQisg&oe=6AE56589",
+      "width": 960,
+      "alt": "",
+      "local_path": "data/media/fb_3797892147018847/03_ca2281946d.jpg",
+      "bytes": 109907
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_3797892147018847",
+  "collected_at": "2026-10-26T18:42:19.067Z",
+  "relevant": false,
+  "order": 4160,
+  "title": "Il Club dei Gatti Neri — Diesel"
+}

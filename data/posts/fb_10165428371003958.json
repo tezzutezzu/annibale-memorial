@@ -1,0 +1,48 @@
+{
+  "dom_index": 55,
+  "posinset": null,
+  "source": "search",
+  "author": "Daniela Galvani",
+  "author_url": "https://www.facebook.com/danygalvani",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=10165428371003958&set=pcb.10165428373538958",
+  "text": "Grazie Annibal",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": 32,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent-fco2-1.xx.fbcdn.net/v/t39.30808-6/861827921_10165428373848958_2711095687144216410_n.jpg?stp=dst-jpg_tt6&cstp=mx1170x1543&ctp=s1170x1543&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=2_R2jvFSKiEQ7kNvwFkgjIg&_nc_oc=AdpLmKMQ49SiYIwgLeiJumEg-TiRjGQu6Wq-x8_jrsn2lhAN6aiOzZk-Q0feOImKVoozOu8ePi1ycz1bJh1Ku4FI&_nc_zt=23&_nc_ht=scontent-fco2-1.xx&_nc_gid=SJyn4sQxvhYKFn_LCleVcw&_nc_ss=7b3a8&oh=00_AQXdd-mOywO0ozsv_n8sBekQMKmHb4tScQ93BTCXUDuiew&oe=6B2484C0",
+      "width": 1170,
+      "alt": "",
+      "local_path": "data/media/fb_10165428371003958/01_4b3d0c34ec.jpg",
+      "bytes": 166626
+    },
+    {
+      "type": "image",
+      "url": "https://scontent-fco2-1.xx.fbcdn.net/v/t39.30808-6/858238864_10165428373858958_1925031485625678525_n.jpg?stp=dst-jpg_tt6&cstp=mx1170x828&ctp=s1170x828&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=d1fS4ZgbgpsQ7kNvwH5x6xf&_nc_oc=AdrwstVH7HKzKr40x9x2VS2fYesC2kFCxY1szYMRdTDo0Gnvbp0lSM0NDb3uncx_g1nWj_lJBi7dEuP66qAhYchX&_nc_zt=23&_nc_ht=scontent-fco2-1.xx&_nc_gid=SJyn4sQxvhYKFn_LCleVcw&_nc_ss=7b3a8&oh=00_AQVIwvY9MXll4F39OQl4E6itykakDiwhZSrVx0Ry-Ohx7w&oe=6B249C77",
+      "width": 1170,
+      "alt": "",
+      "local_path": "data/media/fb_10165428371003958/02_290ae5899a.jpg",
+      "bytes": 54875
+    },
+    {
+      "type": "image",
+      "url": "https://scontent-fco2-1.xx.fbcdn.net/v/t39.30808-6/861539337_10165428373898958_3507853597641817243_n.jpg?stp=dst-jpg_tt6&cstp=mx1170x844&ctp=s1170x844&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=LntIPXEe9mkQ7kNvwEAJQqP&_nc_oc=AdoYY8O4COwj_SGcKJlDCQgkvSMf4YbXysbal7iMagVoXUnwLzqxRzCBHLbnvKtzUIUrgsaQf2snnU9RGILYPdY4&_nc_zt=23&_nc_ht=scontent-fco2-1.xx&_nc_gid=SJyn4sQxvhYKFn_LCleVcw&_nc_ss=7b3a8&oh=00_AQXjFWXNaw01i0VjtbGqp8F0DkuXBPS0xKq9SI92zuE8LA&oe=6B248D27",
+      "width": 1170,
+      "alt": "",
+      "local_path": "data/media/fb_10165428371003958/03_632600f0f2.jpg",
+      "bytes": 75539
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10165428371003958",
+  "collected_at": "2026-12-13T16:56:33.940Z",
+  "relevant": true,
+  "order": 6400,
+  "title": "Daniela Galvani — Grazie Annibal"
+}

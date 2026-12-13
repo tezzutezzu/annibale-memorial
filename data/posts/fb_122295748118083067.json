@@ -1,0 +1,56 @@
+{
+  "dom_index": 12,
+  "posinset": null,
+  "source": "feed",
+  "author": null,
+  "author_url": null,
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=122295748118083067&set=pcb.122295748274083067",
+  "text": "Otvaranje međunarodne izložbe Osmi likovni susreti\nOpening of the international exhibition the Eighth Art Encounters",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/855645650_122295748124083067_6247813018281851508_n.jpg?stp=dst-jpg_tt6&cstp=mx1350x1800&ctp=p960x960&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=WCGxWnQzPAsQ7kNvwFl5JDG&_nc_oc=AdoivXAGWT6nBRfx4IyqTqWr362brpIEAx2cIs7S75kd3HRfCLSmGabt95-miKd8t64&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=BtADstNSj2FHhDfoOVhr5A&_nc_ss=792a8&oh=00_AQMilTMcc_SEP2fkwWem1OaQlCs2O6J_nz6F8QRKVU5a5w&oe=6AE58FBE",
+      "width": 960,
+      "alt": "",
+      "local_path": "data/media/fb_122295748118083067/01_9fbc23812e.jpg",
+      "bytes": 87467
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/857156694_122295748166083067_8921904330501181521_n.jpg?stp=dst-jpg_tt6&cstp=mx1350x1800&ctp=p960x960&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=bTRa9AEH7XAQ7kNvwHa8AFw&_nc_oc=AdowHVstwF0D7_ZjhnS0nan7wQCQTwEs5SnFAVIfHd6r720FpQMBNdTe9vCrbid9BGE&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=BtADstNSj2FHhDfoOVhr5A&_nc_ss=792a8&oh=00_AQNp48qw6H6ZVPp3VbAomYrpFauP4Mep6nWi7ifWxd5a4Q&oe=6AE574C5",
+      "width": 217,
+      "alt": "",
+      "local_path": "data/media/fb_122295748118083067/02_b4d8bb57b7.jpg",
+      "bytes": 106876
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/857156693_122295748208083067_7163314171722736781_n.jpg?stp=dst-jpg_tt6&cstp=mx1350x1800&ctp=p960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=b6frLNxSG-gQ7kNvwG3M_Oh&_nc_oc=AdqDzJDT1WVghieCYpxt-3h3LtC7GbRjxmVujOMf0OlrUROtJK2BAzMERRbEiAwBZXI&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=BtADstNSj2FHhDfoOVhr5A&_nc_ss=792a8&oh=00_AQPM-sIyZRTDCCcxX780axmTlW_Z2lbTiOtv5pY71wF9yQ&oe=6AE58DE2",
+      "width": 217,
+      "alt": "",
+      "local_path": "data/media/fb_122295748118083067/03_4feee21a81.jpg",
+      "bytes": 101281
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/858402723_122295748250083067_80103920984175013_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1600&ctp=p960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ievNVUnzVTkQ7kNvwGww4v2&_nc_oc=AdqjQtvxxYF5wptUAIetPTSGEMd9xfbjXC4IHWPhiChy4tpZAaBRtEvaq7azFVhrGIg&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=BtADstNSj2FHhDfoOVhr5A&_nc_ss=792a8&oh=00_AQOC5IFwzaujEHhdokPSjjP0Y04H-EAybuFBiEMBm-GlCQ&oe=6AE588AD",
+      "width": 217,
+      "alt": "",
+      "local_path": "data/media/fb_122295748118083067/04_726d1f942b.jpg",
+      "bytes": 183286
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_122295748118083067",
+  "collected_at": "2026-10-26T18:52:48.757Z",
+  "relevant": false,
+  "order": 5750,
+  "title": "Otvaranje međunarodne izložbe Osmi likovni susreti Opening of the international"
+}

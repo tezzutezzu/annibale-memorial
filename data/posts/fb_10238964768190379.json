@@ -1,0 +1,40 @@
+{
+  "dom_index": 4,
+  "posinset": null,
+  "author": "Gianni Perilli",
+  "author_url": "https://www.facebook.com/g.perilli",
+  "time_text": "Potrebbe essere un'immagine raffigurante pasta e gamberetto",
+  "permalink": "https://www.facebook.com/photo/?fbid=10238964768190379&set=pcb.10238964769150403",
+  "text": "I miei primi 60 anni... amen",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/858337064_10238964768230380_470700178342193425_n.jpg?stp=dst-jpg_tt6&cstp=mx2016x1512&ctp=p960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=0_hIm-zGeBoQ7kNvwHXRdbx&_nc_oc=Ado7LsonOxB5eH6jA0RaFMXlCU01a1ODV-KRVA5CT9pBKATv46bEgRzAG1dArzMwUzo&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=H1Oi5k6mBSbUKMglgRTSrA&_nc_ss=792a8&oh=00_AQOfwyv5K90YGAjIzUMzhbWjXlAbQnPcDurQAPBt5guJfQ&oe=6AE38AA4",
+      "width": 1280,
+      "alt": "",
+      "local_path": "data/media/fb_10238964768190379/01_155c600fef.jpg",
+      "bytes": 131285
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/860336763_10238964768790394_4577702031984446957_n.jpg?stp=dst-jpg_tt6&cstp=mx2016x1512&ctp=p960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1YT4HmGMQEMQ7kNvwHiK-j5&_nc_oc=Adr49qHqDk3I3Kl13IP8pFG19zaNwGUaxE9j-YKlixTalRmkcuDSi1xn-2L2-ay24t0&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=H1Oi5k6mBSbUKMglgRTSrA&_nc_ss=792a8&oh=00_AQP8cHy21dy1LtliSgXcs_dHTBsTGLT-NqTNiolukjiwJQ&oe=6AE39D03",
+      "width": 1280,
+      "alt": "",
+      "local_path": "data/media/fb_10238964768190379/02_90e15c5a1e.jpg",
+      "bytes": 49960
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10238964768190379",
+  "collected_at": "2026-10-25T08:34:20.124Z",
+  "source": "feed",
+  "relevant": false,
+  "order": 2120,
+  "title": "Gianni Perilli — I miei primi 60 anni... amen"
+}

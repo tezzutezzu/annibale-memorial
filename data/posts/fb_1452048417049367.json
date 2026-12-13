@@ -1,0 +1,38 @@
+{
+  "dom_index": 15,
+  "posinset": null,
+  "source": "feed",
+  "author": null,
+  "author_url": null,
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1452048417049367&set=a.583623747225176",
+  "text": "La lista degli studenti ha vinto le elezioni parlamentari in Serbia mettendo fine al dominio dell’ex premier e primo ministro Aleksandar Vučić, che governava il Paese in modo illiberale dal 2014. \nSecondo i primi dati, la lista “Gli studenti vincono!” ha preso il 52% dei voti, contro il 39,3% del partito di destra guidato da Vučić. In base alle proiezioni, la lista degli studenti dovrebbe quindi avere 138 seggi in parlamento, ben oltre i 126 necessari per ottenere la maggioranza. Lo stesso Vučić, davanti ai primi risultati, ha ammesso la sconfitta. \nEra dal 2024 che gli studenti protestavano contro il governo, soprattutto quando il crollo di una pensilina ferroviaria provocò la morte di 16 persone, scatenando un’ondata di manifestazioni contro la corruzione e il governo del presidente Aleksandar Vučić. \nDa allora gli studenti hanno organizzato un movimento politico con più di 250 candidati ma senza leader, decidendo tutto attraverso assemblee collettive dette “plenum”. \nAll’inizio le liste facevano difficoltà ad avere copertura mediatica, dato che i media principali sono filogovernativi o subiscono forti pressioni da Vučić. Così da mesi gli studenti avevano organizzato delle marce in giro per il Paese per raggiungere le comunità e far arrivare le loro proposte. Queste marce, insieme alle proteste, hanno reso la lista studentesca la più grande rivale di Vučić che, dopo più di vent’anni di potere, ora deve cedere il potere",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/864951622_1786619519260380_4426526156060330053_n.png?stp=dst-jpg_tt6&cstp=mx1088x1344&ctp=s1080x2048&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7p-Ddry22KcQ7kNvwFcmmOr&_nc_oc=AdrrbjMrVZCOZqZR-wNKyg91D1esjMoKACvvyUdvSJWcV3vbE4W3tAoFcsw6SD1lyAA&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=NDH79W7ydWEyaUjQlNll0Q&_nc_ss=792a8&oh=00_AQMv_3NvWgRbTGAdBc4Jz1rjUlK6-pMdLReQJMXkQjcxJA&oe=6AE56756",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_1452048417049367/01_b0ea150484.png",
+      "bytes": 167938
+    },
+    {
+      "type": "video",
+      "url": "blob:https://www.facebook.com/1cd32373-fc52-4fcd-a8ab-16cbaa8e6d35",
+      "poster": "",
+      "duration": 324
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1452048417049367",
+  "collected_at": "2026-10-26T18:44:07.200Z",
+  "relevant": false,
+  "order": 4400,
+  "title": "La lista degli studenti ha vinto le elezioni parlamentari in Serbia mettendo fin"
+}

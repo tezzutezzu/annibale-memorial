@@ -1,0 +1,40 @@
+{
+  "dom_index": 14,
+  "posinset": null,
+  "source": "feed",
+  "author": "IO E I MIEI CAZZO DI GATTI",
+  "author_url": "https://www.facebook.com/groups/292126891230354/",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=10239716176755232&set=pcb.2623755061400847",
+  "text": "Fronte/retro",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/853153377_10239716181475350_3620083032951458729_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=p960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=48ABZpNNgqkQ7kNvwF0LoPL&_nc_oc=AdqXbFzMFNZxJ43o7EkXEhK7IIfnYq0Cys39sRQB9IyFuL8pKdBehBjW8x9j7sNPeMk&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=OSJL0Q7gTRi5GufNcfaviw&_nc_ss=792a8&oh=00_AQPefhuI7Tt2-fmC41jEieQAnQnwy_WZCNMe--jL0GFEDA&oe=6AE57FA1",
+      "width": 960,
+      "alt": "",
+      "local_path": "data/media/fb_10239716176755232/01_12e49187c9.jpg",
+      "bytes": 105915
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/854781210_10239716181955362_7744268467938235900_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=p960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=KHdx3rz3100Q7kNvwGzAp8m&_nc_oc=AdpTQpgi2op4ELKKhzn27xeF_cA0zrGEHyWo7agPfSMEfvZhttJqgpUa19dmFIQJ_hw&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=OSJL0Q7gTRi5GufNcfaviw&_nc_ss=792a8&oh=00_AQNdRyL08A0ArjavgavrUua-A4BE8ojyh-lhUaCA65HVdA&oe=6AE58A43",
+      "width": 508,
+      "alt": "",
+      "local_path": "data/media/fb_10239716176755232/02_dccea71a04.jpg",
+      "bytes": 105584
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10239716176755232",
+  "collected_at": "2026-10-26T18:46:11.539Z",
+  "relevant": false,
+  "order": 4720,
+  "title": "IO E I MIEI CAZZO DI GATTI — Fronte/retro"
+}

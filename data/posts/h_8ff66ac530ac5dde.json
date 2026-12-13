@@ -1,0 +1,32 @@
+{
+  "dom_index": 13,
+  "posinset": null,
+  "source": "feed",
+  "author": "Articulate",
+  "author_url": "https://www.facebook.com/Articulate",
+  "time_text": null,
+  "permalink": null,
+  "text": "Design high-quality training that’s clear, engaging, and built for your team. Try it free with Articulate 360.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t45.1600-4/619509464_2721567084858720_3140833166387866091_n.jpg?stp=cp0_dst-jpg_fr_q75_sh2.08_spS444_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a6bd0f&_nc_ohc=V_Iv_pamJM0Q7kNvwECJ3AY&_nc_oc=AdpWXNnQGUpA1Nb5-cp3Zs4lAUYYw3zwns6uqgaEhtFo_7NzYaI8qo2EsOLGzkijtW8&_nc_zt=1&_nc_ht=scontent.ffco4-1.fna&_nc_gid=ahHm4VDVSLdjc3om-L8JPQ&_nc_ss=792a8&oh=00_AQNYWiOXU0AOwAU0sPARUIIo8OfmA5TUk8cSIwdTRlbfVw&oe=6AE56383",
+      "width": 1080,
+      "alt": "Create Courses Learners Love",
+      "local_path": "data/media/h_8ff66ac530ac5dde/01_3d6fee4878.jpg",
+      "bytes": 130674
+    }
+  ],
+  "is_ad": false,
+  "id": "h_8ff66ac530ac5dde",
+  "collected_at": "2026-10-26T18:52:46.941Z",
+  "relevant": false,
+  "order": 5730,
+  "title": "Articulate — Design high-quality training that’s clear, engaging, and built for"
+}

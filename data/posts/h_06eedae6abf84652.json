@@ -1,0 +1,32 @@
+{
+  "dom_index": 6,
+  "posinset": null,
+  "author": "Disney+",
+  "author_url": "https://www.facebook.com/DisneyPlusIT",
+  "time_text": null,
+  "permalink": null,
+  "text": "La galassia lontana lontana non sarà mai più la stessa.\nStar Wars: The Mandalorian and Grogu è su Disney+.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t45.1600-4/793001985_122144476563060618_5305559158626770752_n.jpg?stp=cp0_dst-jpg_fr_q75_sh2.08_spS444_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a6bd0f&_nc_ohc=QFbhr-qwOi4Q7kNvwFwhw-m&_nc_oc=Ados4i6skdsq_I0eF0NREq6dswppcfud4F35YJ2WNItMRd_NCfZ4KxzzTVH57saqLas&_nc_zt=1&_nc_ht=scontent.ffco4-1.fna&_nc_gid=hHyJQCD0PQa6lCjLVROY1w&_nc_ss=792a8&oh=00_AQO8CoVQ-RHBkmKL-ZCTXNB2tO2w9c4I88zNkq3F84jn6Q&oe=6AE3AB60",
+      "width": 1080,
+      "alt": "Abbonati a Disney+",
+      "local_path": "data/media/h_06eedae6abf84652/01_fd741568da.jpg",
+      "bytes": 246407
+    }
+  ],
+  "is_ad": false,
+  "id": "h_06eedae6abf84652",
+  "collected_at": "2026-10-25T08:36:15.952Z",
+  "source": "feed",
+  "relevant": false,
+  "order": 2940,
+  "title": "Disney+ — La galassia lontana lontana non sarà mai più la stessa. Star Wars: The"
+}

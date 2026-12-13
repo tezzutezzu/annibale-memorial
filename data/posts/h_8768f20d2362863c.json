@@ -1,0 +1,32 @@
+{
+  "dom_index": 13,
+  "posinset": null,
+  "source": "feed",
+  "author": "ESSS",
+  "author_url": "https://www.facebook.com/ESSSgroup",
+  "time_text": null,
+  "permalink": null,
+  "text": "In questo webinar mostreremo con casi pratici come la simulazione rivoluzioni la progettazione dei sistemi di sanificazione.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t45.1600-4/825274584_122259757604264518_4624701057351238795_n.png?stp=c2pa_cp0_dst-jpg_fr_q90_sh2.08_spS444_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a6bd0f&_nc_ohc=DgQXN7R8ep8Q7kNvwHiYaDW&_nc_oc=AdqIpE_1M8J23wSTCe6l9GEnbTu_IlfqBaSD3Hz1YQ3ldIMSwc_1wnITKh83dh3r2bk&_nc_zt=1&_nc_ht=scontent.ffco4-1.fna&_nc_gid=yU1WYcFwjQ_oz8K-E9ml8A&_nc_ss=792a8&oh=00_AQOeNRM3sl-YPDZQipgTywedcb1UQbE8wupm6s0kgRPasA&oe=6AE55BCC",
+      "width": 1080,
+      "alt": "Webinar",
+      "local_path": "data/media/h_8768f20d2362863c/01_c13d88c58e.png",
+      "bytes": 281494
+    }
+  ],
+  "is_ad": false,
+  "id": "h_8768f20d2362863c",
+  "collected_at": "2026-10-26T18:49:09.833Z",
+  "relevant": false,
+  "order": 5210,
+  "title": "ESSS — In questo webinar mostreremo con casi pratici come la simulazione rivoluz"
+}

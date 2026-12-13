@@ -1,0 +1,48 @@
+{
+  "dom_index": 13,
+  "posinset": null,
+  "source": "feed",
+  "author": "Ana Estrela",
+  "author_url": "https://www.facebook.com/ana.estrela.587",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=10243859982625257&set=pcb.10243859989025417",
+  "text": "BORA LULA!!!!!!!",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/860021298_10243859999065668_1373119728456887049_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=p960x960&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=gCeX--9I9NkQ7kNvwF3HhSd&_nc_oc=AdoJ_jXU9xsO6XiE4yv6cZI4xrFTtnzwG7X6IpG6PTLr4uGW016Wu95BuyV1zPzVpZ8&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=0VAvt2qrsCWtYIkboTMZYg&_nc_ss=792a8&oh=00_AQPVpRhuU84zj94MqZzu63UVZvHFrTNkXrEV965G7XDuKw&oe=6AE58788",
+      "width": 1280,
+      "alt": "",
+      "local_path": "data/media/fb_10243859982625257/01_b30e9fa8c8.jpg",
+      "bytes": 125260
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/864787654_10243859999025667_8088798837418335275_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=p960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=EVvIPfsdPUwQ7kNvwGCDF7H&_nc_oc=Adr6I5EL_11otHz2aEqcEAbn-Lr2V_nny8kWi6jNr-ynzMsY85mtB3oDa2EmouNCQxE&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=0VAvt2qrsCWtYIkboTMZYg&_nc_ss=792a8&oh=00_AQN4wvd60Kh6Mod5JfvKwZPKyxrDdMbf5d5aOSRjMaEI5Q&oe=6AE56F9B",
+      "width": 1280,
+      "alt": "",
+      "local_path": "data/media/fb_10243859982625257/02_a1d89cbd51.jpg",
+      "bytes": 176047
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/860021204_10243860000385701_4038380029001647080_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=p960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=NT_AsDjFKLgQ7kNvwHFUNBT&_nc_oc=AdoAw0KH-XbYl8vDVG2QlMYIabWzOQtWA_BH9GxRoTsKJOit_Qj6b8lIOQU_uMJ8AiM&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=0VAvt2qrsCWtYIkboTMZYg&_nc_ss=792a8&oh=00_AQPxwOxtEYoZ5rZJtfyHLnwHkkN-YzUiE1Y-TdVC0k2CNw&oe=6AE5796E",
+      "width": 960,
+      "alt": "",
+      "local_path": "data/media/fb_10243859982625257/03_1d76056e7f.jpg",
+      "bytes": 142578
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10243859982625257",
+  "collected_at": "2026-10-26T18:48:55.787Z",
+  "relevant": false,
+  "order": 5150,
+  "title": "Ana Estrela — BORA LULA!!!!!!!"
+}

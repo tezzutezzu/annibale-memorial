@@ -55,15 +55,15 @@ def audit(rows: list[dict]) -> list[dict]:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Find memories cut short by Facebook.")
-    ap.add_argument("--jsonl", type=Path, default=fbs.JSONL_PATH, help="store to read")
+    ap.add_argument("--posts-dir", type=Path, default=fbs.POSTS_DIR, help="per-memory files to read")
     ap.add_argument("--excluded", type=Path, default=fbs.EXCLUDED_PATH, help="exclusion list, to mark what is already out")
     ap.add_argument("--ids", action="store_true", help="print only the ids, one per line")
     ap.add_argument("--csv", type=Path, default=None, help="write the full report here")
     ap.add_argument("--limit", type=int, default=0, help="show at most N rows (0 = all)")
     args = ap.parse_args(argv)
 
-    store = args.jsonl.expanduser()
-    rows = fbs.load_rows(store)
+    store = args.posts_dir.expanduser()
+    rows = fbs.load_post_files(store)
     found = audit(rows)
     excluded = fbs.load_exclusions(args.excluded.expanduser())
     by_id = {row.get("id"): row for row in rows}
@@ -84,7 +84,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     linkable = [e for e in found if e["permalink"]]
-    print(f"store     : {store}  ({len(rows)} rows)")
+    print(f"posts     : {store}  ({len(rows)} files)")
     print(f"cut short : {len(found)} ({len(found) * 100 / max(len(rows), 1):.0f}% of the store)")
     print(f"  in text : {sum(1 for e in found if e['where'] == 'text')}")
     print(f"  in a share: {sum(1 for e in found if e['where'] == 'shared')}")

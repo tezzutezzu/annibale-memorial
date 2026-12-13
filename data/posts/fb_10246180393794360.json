@@ -1,0 +1,32 @@
+{
+  "dom_index": 4,
+  "posinset": null,
+  "author": "Lorenzo Sciarretta",
+  "author_url": "https://www.facebook.com/lsciarra",
+  "time_text": "Nessuna descrizione della foto disponibile.",
+  "permalink": "https://www.facebook.com/photo/?fbid=10246180393794360&set=a.1206668057397",
+  "text": "Ultimo anno da under30",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t51.82787-15/863720010_18637767379001680_1830331212250058664_n.jpg?stp=dst-jpg_tt6&cstp=mx1088x1344&ctp=s1080x2048&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Fb-_XGuh7YwQ7kNvwEO7lxk&_nc_oc=AdpRvjDLpoKpNuCohNgZk27bX8klHiVZWnaHlnR5YIJ0e8ZInb73RBY1_9JVtRuYUBo&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=EU0n-3Dv_iNarMv5oVZqeg&_nc_ss=792a8&oh=00_AQPiiPswgS6QR3Lioyrf3OuG4-VlNimRzDbP9mCjlIiZlQ&oe=6AE391AB",
+      "width": 1080,
+      "alt": "Nessuna descrizione della foto disponibile.",
+      "local_path": "data/media/fb_10246180393794360/01_27857d2b07.jpg",
+      "bytes": 107492
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10246180393794360",
+  "collected_at": "2026-10-25T08:32:28.116Z",
+  "source": "feed",
+  "relevant": false,
+  "order": 1140,
+  "title": "Lorenzo Sciarretta — Ultimo anno da under30"
+}

@@ -1,0 +1,32 @@
+{
+  "dom_index": 13,
+  "posinset": null,
+  "source": "feed",
+  "author": "The Rundown",
+  "author_url": "https://www.facebook.com/rundownnewsletter",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1000210713100714&set=a.538093402645783",
+  "text": "Meta announced plans to raise a total of $95 billion to fund its expanding AI efforts, including data centers and superintelligence research. \nThe company intends to raise $35 billion through public equity offerings, followed by another $60 billion through an at-the-market stock sale program. \nMeta said the funding will support AI opportunities across its apps, its Muse AI agent, and its data center operations.\nThe announcement follows Meta’s third-quarter earnings, which showed a 26% revenue increase to $64.6 billion despite negative free cash flow.\nFollow us (@therundownAI) to keep up with the latest news in tech and AI.\nSource: CNBC\nImage: The New York Times",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/864951535_1807326923648708_6062192253627941590_n.png?stp=dst-jpg_tt6&cstp=mx1088x1344&ctp=s1080x2048&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1lQ0T54PA0kQ7kNvwGG7f1J&_nc_oc=AdoBzwLTn2y54xUTyGQoQlVF5oJw7RTHDUU_vk62IIgHyPyf-wUp_6SdjX_TziNtMyY&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=aslBmdjF_r4MfZIgfJkBtw&_nc_ss=792a8&oh=00_AQNkzZ5-u--1g6WhY5OtNhOxJyuYVrri1JGjOQXkVRIVxA&oe=6AE580FF",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_1000210713100714/01_75dbe59667.png",
+      "bytes": 106569
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1000210713100714",
+  "collected_at": "2026-10-26T18:48:10.493Z",
+  "relevant": false,
+  "order": 5040,
+  "title": "The Rundown — Meta announced plans to raise a total of $95 billion to fund its e"
+}

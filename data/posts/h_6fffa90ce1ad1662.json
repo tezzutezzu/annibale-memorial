@@ -1,0 +1,32 @@
+{
+  "dom_index": 15,
+  "posinset": null,
+  "source": "feed",
+  "author": "ActionAid Italia",
+  "author_url": "https://www.facebook.com/ActionAidItalia",
+  "time_text": null,
+  "permalink": null,
+  "text": "Ogni contributo diventa qualcosa di reale: aule sicure, banchi, quaderni. In questo modo, centinaia di bambini come Mariama potranno realizzare i propri sogni.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t45.1600-4/785993304_122276433980083702_8687745444188652707_n.png?stp=cp0_dst-jpg_fr_q90_sh2.08_spS444_tt6&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a6bd0f&_nc_ohc=soEBwev1LXEQ7kNvwEkVRy2&_nc_oc=AdqEgK-fO7Ur2jkqBR6faZulvWlHbpjRCrbqYCySsoGFXhUAZ4ngSnqm8ukGf5A_fJ8&_nc_zt=1&_nc_ht=scontent.ffco4-1.fna&_nc_gid=9Pm1nkO2U2vRn5yCmEoKTA&_nc_ss=792a8&oh=00_AQN57MCYfJZYqdL0d4V67c2zBoclAyLON66D1M19aLyyMg&oe=6AE57047",
+      "width": 1080,
+      "alt": "Ricostruiamo insieme una scuola sicura",
+      "local_path": "data/media/h_6fffa90ce1ad1662/01_3df9e03ed5.png",
+      "bytes": 326188
+    }
+  ],
+  "is_ad": false,
+  "id": "h_6fffa90ce1ad1662",
+  "collected_at": "2026-10-26T18:44:54.354Z",
+  "relevant": false,
+  "order": 4510,
+  "title": "ActionAid Italia — Ogni contributo diventa qualcosa di reale: aule sicure, banch"
+}

@@ -1,0 +1,32 @@
+{
+  "dom_index": 4,
+  "posinset": null,
+  "author": "Riccardo Falcinelli",
+  "author_url": "https://www.facebook.com/riccardo.falcinelli",
+  "time_text": "Potrebbe essere un'immagine raffigurante focolare",
+  "permalink": "https://www.facebook.com/photo/?fbid=28624058437250215&set=a.106283132787793",
+  "text": "L’autunno è la mia stagione preferita.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t51.82787-15/846449701_18421939882155928_4769415113502375258_n.jpg?stp=dst-jpegr_tt6&cstp=mx3264x3264&ctp=s1080x2048&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=c_SRo7V00vQQ7kNvwG-v6d5&_nc_oc=AdoA2MNGwgvond51vKSIhGWZQq_ihwcOT1UewqT-HjGrD4LaZEEbZnkW1PTGdNeEdo8&_nc_zt=23&se=-1&_nc_ht=scontent.ffco4-1.fna&_nc_gid=h6hAZORBLBBX_lLS5Cfbsg&_nc_ss=792a8&oh=00_AQO-Mpwh5wljZM_ATKLetA-aN9THTFqEXe9lDLnoCXKbMg&oe=6AE39376",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante focolare",
+      "local_path": "data/media/fb_28624058437250215/01_5737875b36.jpg",
+      "bytes": 100857
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_28624058437250215",
+  "collected_at": "2026-10-25T08:34:35.281Z",
+  "source": "feed",
+  "relevant": false,
+  "order": 2240,
+  "title": "Riccardo Falcinelli — L’autunno è la mia stagione preferita."
+}

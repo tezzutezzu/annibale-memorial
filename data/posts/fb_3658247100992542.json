@@ -1,0 +1,40 @@
+{
+  "dom_index": 16,
+  "posinset": null,
+  "source": "feed",
+  "author": "Valentina Ciaccia",
+  "author_url": "https://www.facebook.com/profile.php?id=100004218645972",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=3658247100992542&set=pcb.3658249380992314",
+  "text": "Torna il nostro Pifferaio Magico ! E poi i debutti e le repliche di tutto il resto della tournée... anche per questa stagione un bel po' di km !!!",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/857639827_3658247104325875_3419836878233478958_n.jpg?stp=dst-jpg_tt6&cstp=mx1381x2000&ctp=p843x403&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vDBIvj1NoGAQ7kNvwFfUhSN&_nc_oc=AdrgwD7rtcGatzqspnhQu-V1BrKZdEXWhnbjGfhzk8zyIVKcrZ4m4cdO1olc6dpxQ5U&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=NDH79W7ydWEyaUjQlNll0Q&_nc_ss=792a8&oh=00_AQNjbRv4LUnoQIccAzvufih5E_I90tUin8I__aDVrGc8Rg&oe=6AE56478",
+      "width": 468,
+      "alt": "",
+      "local_path": "data/media/fb_3658247100992542/01_79eb3c5584.jpg",
+      "bytes": 122272
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/856715126_3658247490992503_7240673784998354487_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1evAAS4f2QcQ7kNvwF-eBSi&_nc_oc=Adp6VYoNFzm5tV9MooMh7wDPHoxdse3DFjip1_0vtskxuONkjPf3ZOs4LWHCQOIk6as&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=NDH79W7ydWEyaUjQlNll0Q&_nc_ss=792a8&oh=00_AQMl_LG4VwatjAt7tPYKvgolyVoMaJVelgff4eKAP7L8wg&oe=6AE56B7B",
+      "width": 542,
+      "alt": "",
+      "local_path": "data/media/fb_3658247100992542/02_36fcc7d180.jpg",
+      "bytes": 176801
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_3658247100992542",
+  "collected_at": "2026-10-26T18:44:09.965Z",
+  "relevant": false,
+  "order": 4410,
+  "title": "Valentina Ciaccia — Torna il nostro Pifferaio Magico ! E poi i debutti e le repl"
+}

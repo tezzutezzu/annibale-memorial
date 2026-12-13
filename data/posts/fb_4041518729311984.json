@@ -1,0 +1,32 @@
+{
+  "dom_index": 9,
+  "posinset": null,
+  "source": "feed",
+  "author": "Saverio Gileno",
+  "author_url": "https://www.facebook.com/SaverioGileno",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=4041518729311984&set=a.108538182610078",
+  "text": "Si corre! #suppletive",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/862326341_4041518732645317_4018434081114977167_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s2048x1536&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=cUMlSKP1TfMQ7kNvwEjuux0&_nc_oc=AdoK1LWIeX7QtHcUBkJokBG45_3tsH9yJsYKQQ4rFFGYXqi3ygK8FYf_9Xvu7IELyAM&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=QF9oj5VXS3KbNjrvarjwiw&_nc_ss=792a8&oh=00_AQOz4_HAIPUjH2Hj8XAFf2D38UtCj0ursZojHTBT0cNZ9Q&oe=6AE5559A",
+      "width": 2048,
+      "alt": "Potrebbe essere un'immagine raffigurante una o più persone e testo",
+      "local_path": "data/media/fb_4041518729311984/01_6a0c00cc3b.jpg",
+      "bytes": 268813
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_4041518729311984",
+  "collected_at": "2026-10-26T18:40:48.727Z",
+  "relevant": false,
+  "order": 3880,
+  "title": "Saverio Gileno — Si corre! #suppletive"
+}

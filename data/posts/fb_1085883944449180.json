@@ -1,0 +1,32 @@
+{
+  "dom_index": 11,
+  "posinset": null,
+  "source": "feed",
+  "author": "Hermes-Agent Community",
+  "author_url": "https://www.facebook.com/groups/1283855437217819/",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1085883944449180&set=gm.1465135282423166",
+  "text": "that 3:47am message tho",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/863444066_1085882914449283_7597541061189278965_n.jpg?stp=dst-jpg_tt6&cstp=mx972x1155&ctp=s972x1155&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=cjEkmOJiL60Q7kNvwGTLxef&_nc_oc=AdrsglVIHgaQXS-kie58SuX_4KsieYxdgTrxRx5GfXJN2RbIDR3FD5EVXtkHMMQTqCU&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=bdHHeJXjDxBYT_ezu1cwYw&_nc_ss=792a8&oh=00_AQNLIqNwPn1A92UI0JQw1PAScljQnADVNHmsOhcLFbk_eQ&oe=6AE56929",
+      "width": 972,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_1085883944449180/01_a9740c0a94.jpg",
+      "bytes": 71118
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1085883944449180",
+  "collected_at": "2026-10-26T18:40:56.455Z",
+  "relevant": false,
+  "order": 3920,
+  "title": "Hermes-Agent Community — that 3:47am message tho"
+}

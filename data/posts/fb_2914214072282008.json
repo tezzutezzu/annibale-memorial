@@ -1,0 +1,32 @@
+{
+  "dom_index": 10,
+  "posinset": null,
+  "source": "feed",
+  "author": "Antonella Cecconi",
+  "author_url": "https://www.facebook.com/cecconi.antonella",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=2914214072282008&set=a.140707989632644",
+  "text": "#influecer in #cina",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/859026098_2914214092282006_1633347845338798096_n.jpg?stp=dst-jpg_tt6&cstp=mx1187x1474&ctp=s1080x2048&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_uU6XQxcyogQ7kNvwF6CNzz&_nc_oc=AdobVnC8rEmcp9IPcDFUVMinJEHpVv9jIW6RvxJs5NMrJMQLk9twKfgu_cdV9ladm_A&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=bdHHeJXjDxBYT_ezu1cwYw&_nc_ss=792a8&oh=00_AQPUjQINQ7acMdiwJe2NJCT0w3otnmp0Jn3mq4jSKORqhQ&oe=6AE56E65",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_2914214072282008/01_b22ac4b0ec.jpg",
+      "bytes": 212269
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_2914214072282008",
+  "collected_at": "2026-10-26T18:40:52.983Z",
+  "relevant": false,
+  "order": 3900,
+  "title": "Antonella Cecconi — #influecer in #cina"
+}

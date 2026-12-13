@@ -1,0 +1,48 @@
+{
+  "dom_index": 18,
+  "posinset": null,
+  "source": "feed",
+  "author": "Monica Fumagalli",
+  "author_url": "https://www.facebook.com/monica.fumagalli.712",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=10246053283449964&set=pcb.10246053339731371",
+  "text": "Una piacevole domenica pomeriggio all'ADI per  BIG. Sempre bello ascoltare i racconti di James Clough e Armando Milani Ma scoprire, nella piccola mostra dedicata alla A dell'Avanti, un bozzetto di Giancarlo mai visto è veramente incredibile!!!",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/862956804_10246053283649969_1305185813489877681_n.jpg?stp=dst-jpegr_tt6&cstp=mx1406x2980&ctp=p552x414&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Ysc35os5bfkQ7kNvwG30QM_&_nc_oc=AdqQou46FzQ1HUs37h_dPJlU9lgbcU6DpqI1is-XOmB8aRp1hv1o0_xBqg-UT2S6EaQ&_nc_zt=23&se=-1&_nc_ht=scontent.ffco4-1.fna&_nc_gid=g5ZqQpLML4Qyx_DtezNPvQ&_nc_ss=792a8&oh=00_AQOuSe7DLLTtsvWtU25xi03B6iJUcxsB6SVZoyvvNaOSjw&oe=6AE55B44",
+      "width": 552,
+      "alt": "",
+      "local_path": "data/media/fb_10246053283449964/01_8e53d753c0.jpg",
+      "bytes": 64226
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/861358378_10246053283249959_895038129309688007_n.jpg?stp=dst-jpg_tt6&cstp=mx1772x997&ctp=p720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=r8VK2m8tx-kQ7kNvwHbuJlG&_nc_oc=Adp1INXzt5ru4P82qr2eCrnnuNYGnq_mg6qUR8G8HBrdqbDDj72w3jNHfS92im_-QvE&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=g5ZqQpLML4Qyx_DtezNPvQ&_nc_ss=792a8&oh=00_AQNWN9uNrN7H6ZKOOy-WxavBsmRyInWRjVGbN5reTnSZ5w&oe=6AE56923",
+      "width": 0,
+      "alt": "",
+      "local_path": "data/media/fb_10246053283449964/02_c44385c0b6.jpg",
+      "bytes": 62048
+    },
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/867463196_10246053283009953_4426458207763862579_n.jpg?stp=dst-jpg_tt6&cstp=mx1772x997&ctp=p720x720&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xsVSMF7woPYQ7kNvwHEGoYT&_nc_oc=AdpxtWGK-DZV6pLsOmRaOumXRp76ECYs-qL9ESAJbyj15KT99n0AKvS5eQdknQyi23s&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=g5ZqQpLML4Qyx_DtezNPvQ&_nc_ss=792a8&oh=00_AQPy3xeOf-EF2bSB299Ba8-hgqdpGtL6pgkGCsBi9TsEkw&oe=6AE58A38",
+      "width": 1280,
+      "alt": "",
+      "local_path": "data/media/fb_10246053283449964/03_e6b21ffb9a.jpg",
+      "bytes": 119566
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_10246053283449964",
+  "collected_at": "2026-10-26T18:53:23.814Z",
+  "relevant": false,
+  "order": 5840,
+  "title": "Monica Fumagalli — Una piacevole domenica pomeriggio all'ADI per BIG. Sempre bel"
+}

@@ -1,0 +1,32 @@
+{
+  "dom_index": 13,
+  "posinset": null,
+  "source": "feed",
+  "author": "Microsoft Azure",
+  "author_url": "https://www.facebook.com/microsoftazure",
+  "time_text": null,
+  "permalink": null,
+  "text": "Esegui simulazioni come il team Mercedes-AMG PETRONAS F1 con Azure Batch. Decidi più smart con Azure.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t15.13418-10/825335408_966519462611939_6178022515963942651_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s960x960&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aaa768&_nc_ohc=CCHt3qTk9UwQ7kNvwHZDy-K&_nc_oc=AdqlUoXpH_mzmvPb7M4NvjC1TtZtvzHZCnKLhI5khlkuiugS0EQlmKhWurNfxhwv-U4&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=l8GJWmiCVhRBogiuLKADbA&_nc_ss=792a8&oh=00_AQPeWjNYZ45vjX30L6PatZwbiRW9DEqe5T-Pk6xiyLGJmw&oe=6AE56297",
+      "width": 960,
+      "alt": "",
+      "local_path": "data/media/h_907c17137b19c5aa/01_af449f9359.jpg",
+      "bytes": 103714
+    }
+  ],
+  "is_ad": false,
+  "id": "h_907c17137b19c5aa",
+  "collected_at": "2026-10-26T18:41:45.257Z",
+  "relevant": false,
+  "order": 4050,
+  "title": "Microsoft Azure — Esegui simulazioni come il team Mercedes-AMG PETRONAS F1 con A"
+}

@@ -1,0 +1,32 @@
+{
+  "dom_index": 13,
+  "posinset": null,
+  "source": "feed",
+  "author": "Il Sole 24 ORE",
+  "author_url": "https://www.facebook.com/ilsole24ore",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1550879873734011&set=a.598911325597542",
+  "text": "L’iniziativa di Google e Refurbed affinché 41 milioni di computer non diventino obsoleti",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/861300512_1635200511720790_1305081660055728297_n.png?stp=dst-jpg_tt6&cstp=mx1600x2000&ctp=s1080x2048&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=O1g39DcCFFcQ7kNvwFN8-Lq&_nc_oc=Adq1aQHRDcRlbqw1AF5yFvTKDZ5IclX8uRslOxjsWEKosbIT3ZLdcuFfCF8BdF6ly2Y&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=8fnDySbNZXHsKSTIyNKG7A&_nc_ss=792a8&oh=00_AQMohuK4rjC5ZuoZhKgthsjeWopzMtBIri7rrwpOmqm-Gw&oe=6AE576C7",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante telefono e testo",
+      "local_path": "data/media/fb_1550879873734011/01_c561505c03.png",
+      "bytes": 87851
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1550879873734011",
+  "collected_at": "2026-10-26T18:43:10.396Z",
+  "relevant": false,
+  "order": 4280,
+  "title": "Il Sole 24 ORE — L’iniziativa di Google e Refurbed affinché 41 milioni di comput"
+}

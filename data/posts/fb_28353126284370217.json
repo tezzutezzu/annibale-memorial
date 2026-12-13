@@ -1,0 +1,32 @@
+{
+  "dom_index": 6,
+  "posinset": null,
+  "author": "Giusy Sica",
+  "author_url": "https://www.facebook.com/giusy.outsica",
+  "time_text": "Potrebbe essere un'immagine raffigurante testo",
+  "permalink": "https://www.facebook.com/photo/?fbid=28353126284370217&set=a.149784945131062",
+  "text": "Bollenti Spiriti, per sempre.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.30808-6/856115807_28353126311036881_7330964456615005613_n.jpg?stp=dst-jpg_tt6&cstp=mx1170x818&ctp=s1170x818&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Ul6QN8stlg4Q7kNvwFARLf7&_nc_oc=AdrHlbz7SNFRyGPiqrCHiS08unDKZVjvWaToEXblTaz7bKTcigzOU_FLmJmLGLP6gvo&_nc_zt=23&_nc_ht=scontent.ffco4-1.fna&_nc_gid=61_JZeR1a3CNBjIMR-3pjw&_nc_ss=792a8&oh=00_AQM8CbeMhDyAuD57wntXepj3kG_f5rL-VrLc4UOdUILcvg&oe=6AE39E3D",
+      "width": 1170,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_28353126284370217/01_3127b59f8e.jpg",
+      "bytes": 68856
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_28353126284370217",
+  "collected_at": "2026-10-25T08:33:57.824Z",
+  "source": "feed",
+  "relevant": true,
+  "order": 1980,
+  "title": "Giusy Sica — Bollenti Spiriti, per sempre."
+}

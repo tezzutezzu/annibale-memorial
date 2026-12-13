@@ -1,0 +1,32 @@
+{
+  "dom_index": 6,
+  "posinset": null,
+  "source": "page",
+  "author": "Beppe OcchioArdito",
+  "author_url": "https://www.facebook.com/beppe.ardito.1",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=3460851400888201&set=a.1387945158178846",
+  "text": "con il mitico Annibale D'elia",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.fbri1-1.fna.fbcdn.net/v/t39.30808-6/497495699_3580876935552313_1159401980451473367_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1538&ctp=s2048x1538&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=qisPCrO9cF4Q7kNvwGUWCCA&_nc_oc=AdrqwfMYo6Iatf7UFo39u0InxY_RtF8EZFo8xmucbpqKkCKtfr3UTAE-iT4rUgJTcLk&_nc_zt=23&_nc_ht=scontent.fbri1-1.fna&_nc_gid=fFszlgMBRSBoiIVXmU5oCg&_nc_ss=792a8&oh=00_AQMjW3HrQp6ds6ZQx220ARfpfTtkV80gGF9Az285pY97vw&oe=6AE4D0BB",
+      "width": 2048,
+      "alt": "Nessuna descrizione della foto disponibile.",
+      "local_path": "data/media/fb_3460851400888201/01_9b571d43a8.jpg",
+      "bytes": 167709
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_3460851400888201",
+  "collected_at": "2026-10-26T08:34:44.468Z",
+  "relevant": true,
+  "order": 3160,
+  "title": "Beppe OcchioArdito — con il mitico Annibale D'elia"
+}

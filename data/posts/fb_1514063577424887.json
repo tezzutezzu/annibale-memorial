@@ -1,0 +1,32 @@
+{
+  "dom_index": 12,
+  "posinset": null,
+  "source": "feed",
+  "author": "The Hacker News",
+  "author_url": "https://www.facebook.com/thehackernews",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1514063577424887&set=a.613296300834957",
+  "text": "WARNING - A researcher just dropped a report on Tailscale SSH flaws — one compromised device could get root on others, and there’s NO PATCH yet.\nIn lab tests, SSH port forwarding enabled privilege escalation and lateral movement across already-permitted devices.\nTailscale says a fix is coming.\nRead - https://thehackernews.com/.../unpatched-tailscale-ssh",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/863442975_29475641645457176_4574598951515734120_n.png?stp=dst-jpg_tt6&cstp=mx1440x1801&ctp=s1080x2048&_nc_cat=1&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OVD4QZO5sMoQ7kNvwFwpMad&_nc_oc=AdpBGe5YIhfUismZ9V6ab5H-w1PrxxUtU6RFiF2nAHR_OMG1UTXuBHzm9XDsT0_GMLY&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=8fnDySbNZXHsKSTIyNKG7A&_nc_ss=792a8&oh=00_AQO2Y-ceBXzEs1Banit6w5mw4s9C2YbaH6nvbBUyYn-9Pg&oe=6AE5843A",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_1514063577424887/01_9a2ab575d8.png",
+      "bytes": 85649
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1514063577424887",
+  "collected_at": "2026-10-26T18:43:07.613Z",
+  "relevant": false,
+  "order": 4270,
+  "title": "The Hacker News — WARNING - A researcher just dropped a report on Tailscale SSH"
+}

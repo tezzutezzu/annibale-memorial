@@ -1,0 +1,32 @@
+{
+  "dom_index": 15,
+  "posinset": null,
+  "source": "feed",
+  "author": "Andalus Andalus",
+  "author_url": "https://www.facebook.com/andalus.andalus.58",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=4582731025301020&set=a.2318639698376842",
+  "text": "ChatGPT prompt for mastering any topic using the Cornell Note-Taking Method.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/861708162_1425564026438558_320393246366559036_n.png?stp=dst-jpg_tt6&cstp=mx1121x1403&ctp=s1080x2048&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=4dkBnLQeIrMQ7kNvwFi1NJk&_nc_oc=AdqenFxuEUlCkxbHwwm-QlHXuhfMbSp3gNHACIZp6UpH3N6zrRrz1d1URNqVGTNVCKk&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=q0-apA_rgVs4QcyqLEMXPQ&_nc_ss=792a8&oh=00_AQOf4oW3zISSFHKTFbhREZ35r4v8NvdGYuL-nkzZUZbLpg&oe=6AE57D48",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_4582731025301020/01_bbeda64ccc.png",
+      "bytes": 210336
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_4582731025301020",
+  "collected_at": "2026-10-26T18:51:55.694Z",
+  "relevant": false,
+  "order": 5560,
+  "title": "Andalus Andalus — ChatGPT prompt for mastering any topic using the Cornell Note"
+}

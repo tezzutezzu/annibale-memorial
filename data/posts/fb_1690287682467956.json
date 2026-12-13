@@ -1,0 +1,32 @@
+{
+  "dom_index": 16,
+  "posinset": null,
+  "source": "feed",
+  "author": "Carlo Salvemini",
+  "author_url": "https://www.facebook.com/carlosalvemini66",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=1690287682467956&set=a.502164257946977",
+  "text": "Oggi, sfogliando il Quotidiano di Puglia, una sorpresa \nNei prossimi giorni vi dirò di più!",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/864553229_1415226171672402_6807853965068801615_n.png?stp=dst-jpg_tt6&cstp=mx1066x1600&ctp=s1066x1600&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Vd-bEYkpeK4Q7kNvwEBk6wp&_nc_oc=Adq9pSTmqFrAc0hZF9gH2Y6eqw7pyDq2RGlKfelj5EVljR5NtbyYOHez50Mwjhziuog&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=g5ZqQpLML4Qyx_DtezNPvQ&_nc_ss=792a8&oh=00_AQOMaBrRIBKC4LAg2cQWy3dfVHAf_ZKkQX9CwQxisOOi3Q&oe=6AE56B0A",
+      "width": 1066,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_1690287682467956/01_6d2660eef8.png",
+      "bytes": 92805
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_1690287682467956",
+  "collected_at": "2026-10-26T18:53:30.394Z",
+  "relevant": false,
+  "order": 5860,
+  "title": "Carlo Salvemini — Oggi, sfogliando il Quotidiano di Puglia, una sorpresa Nei pro"
+}

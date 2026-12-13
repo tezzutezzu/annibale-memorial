@@ -1,0 +1,38 @@
+{
+  "dom_index": 4,
+  "posinset": null,
+  "source": "search",
+  "author": "Antonella Stringaro",
+  "author_url": "https://www.facebook.com/profile.php?id=100005142436797",
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=3491946404320073&set=a.325792044268874",
+  "text": "Ieri è stata l'ultima volta.\nCiao Annibale D'elia",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.fbri1-1.fna.fbcdn.net/v/t39.30808-6/857758384_3491946407653406_5889320019362105183_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1149&ctp=s2048x1149&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Cx29fGCz48EQ7kNvwHjH2AY&_nc_oc=Adol4-4ISnVy277nt8glMX-FxqocbaOQcYUwFKVokwcQ779PL1GoS2vumg-lqjpCO_Y&_nc_zt=23&_nc_ht=scontent.fbri1-1.fna&_nc_gid=qTrc6jbnX5lkf4Qbv3iaHA&_nc_ss=792a8&oh=00_AQOf3Qtb5m8pYo94Xfx5NI3peE6rUosYHhKWRTzJ9B0ZVQ&oe=6AE4DEB1",
+      "width": 2048,
+      "alt": "Potrebbe essere un'immagine raffigurante una o più persone, persone che sorridono e testo",
+      "local_path": "data/media/fb_3491946404320073/01_4c6a0eaab8.jpg",
+      "bytes": 227046
+    },
+    {
+      "type": "video",
+      "url": "blob:https://www.facebook.com/4920abc8-7fe1-47aa-a43d-2610f8d8a92a",
+      "poster": "",
+      "duration": 238
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_3491946404320073",
+  "collected_at": "2026-10-26T08:31:10.644Z",
+  "relevant": true,
+  "order": 3460,
+  "title": "Antonella Stringaro — Ieri è stata l'ultima volta. Ciao Annibale D'elia"
+}

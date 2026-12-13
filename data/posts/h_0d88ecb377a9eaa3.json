@@ -1,0 +1,32 @@
+{
+  "dom_index": 3,
+  "posinset": null,
+  "author": "eToro",
+  "author_url": "https://www.facebook.com/eToroIT",
+  "time_text": null,
+  "permalink": null,
+  "text": "Grafici, watchlist, avvisi e notizie. Riuniscili in un'unica schermata con etoro edge.",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t45.1600-4/848255808_10240364777911944_374520687606257208_n.jpg?stp=cp0_dst-jpg_fr_q75_sh2.08_spS444_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a6bd0f&_nc_ohc=3q_G7fzDBBIQ7kNvwFOh51R&_nc_oc=AdrwCEU8_ULwnL7378PR-Ugm-xWONAgLBcn3vQyG24aPktL5onzZUIiN--OhBh78EEc&_nc_zt=1&_nc_ht=scontent.ffco4-1.fna&_nc_gid=EU0n-3Dv_iNarMv5oVZqeg&_nc_ss=792a8&oh=00_AQN0RCJHV3v6kPAs3HaLWv2CjMDR71xf6sb8pgcRmkySJA&oe=6AE3937A",
+      "width": 1080,
+      "alt": "Basta passare da una scheda all'altra.",
+      "local_path": "data/media/h_0d88ecb377a9eaa3/01_6476c2da38.jpg",
+      "bytes": 151110
+    }
+  ],
+  "is_ad": false,
+  "id": "h_0d88ecb377a9eaa3",
+  "collected_at": "2026-10-25T08:32:28.116Z",
+  "source": "feed",
+  "relevant": false,
+  "order": 1120,
+  "title": "eToro — Grafici, watchlist, avvisi e notizie. Riuniscili in un'unica schermata c"
+}

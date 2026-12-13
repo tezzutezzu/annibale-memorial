@@ -1,0 +1,32 @@
+{
+  "dom_index": 13,
+  "posinset": null,
+  "source": "feed",
+  "author": null,
+  "author_url": null,
+  "time_text": null,
+  "permalink": "https://www.facebook.com/photo/?fbid=2250374982195187&set=a.119534895279217",
+  "text": "Ognunə di noi deve dare un contributo alle lotte.\nIo provo a darlo così.\nChi è interessato venga, vi aspettiamo",
+  "shared_text": null,
+  "shared_author": null,
+  "reactions": null,
+  "reactions_summary": null,
+  "comments": null,
+  "shares": null,
+  "media": [
+    {
+      "type": "image",
+      "url": "https://scontent.ffco4-1.fna.fbcdn.net/v/t39.99422-6/865370612_2154419295204122_898824672361923077_n.png?stp=dst-jpg_tt6&cstp=mx1080x1549&ctp=s1080x1549&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=evXJlLGpKOoQ7kNvwFYvvaN&_nc_oc=AdrvziyoD3D8DB7Co_nAJwxVIEBpyub8T8V5mfcaLdjovOhI3UdTuXyfzK62pVnde0A&_nc_zt=14&_nc_ht=scontent.ffco4-1.fna&_nc_gid=8fnDySbNZXHsKSTIyNKG7A&_nc_ss=792a8&oh=00_AQOpXOnTnt0xIlnNWivAoZ6MlbdxoKImfAfG-itFy9zZeA&oe=6AE55E90",
+      "width": 1080,
+      "alt": "Potrebbe essere un'immagine raffigurante testo",
+      "local_path": "data/media/fb_2250374982195187/01_3243e9c59b.png",
+      "bytes": 100875
+    }
+  ],
+  "is_ad": false,
+  "id": "fb_2250374982195187",
+  "collected_at": "2026-10-26T18:43:13.724Z",
+  "relevant": false,
+  "order": 4290,
+  "title": "Ognunə di noi deve dare un contributo alle lotte. Io provo a darlo così. Chi è i"
+}
