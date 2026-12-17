@@ -10,16 +10,7 @@
   "reactions_summary": null,
   "comments": null,
   "shares": null,
-  "media": [
-    {
-      "type": "image",
-      "url": "https://scontent.fbri7-1.fna.fbcdn.net/v/t39.30808-6/858649073_10241579038686289_7062314078512376510_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1367&ctp=s2048x1367&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VObv0Fm5_RIQ7kNvwF7tANm&_nc_oc=AdqrkThPOCK6MJ-96HfcwY7DoOa8Ntf4vrAkwmrMDi98CjdoJuHJH1zFPqc-TPKSv9E&_nc_zt=23&_nc_ht=scontent.fbri7-1.fna&_nc_gid=89u-mX69mw4cSgJ75RYO0w&_nc_ss=7b2a8&oh=00_AQMCdblcj36ivnRTZ2d_3pJuWZrM7in35TIl4yMRhLTtew&oe=6AE27ABD",
-      "width": 2048,
-      "alt": "May be an image of one or more people and beard",
-      "local_path": "data/media/fb_10241579038646288/01_e03f814750.jpg",
-      "bytes": 242466
-    }
-  ],
+  "media": [],
   "is_ad": false,
   "id": "fb_10241579038646288",
   "collected_at": "2026-10-24T13:05:04.970Z",
